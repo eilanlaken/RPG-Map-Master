@@ -1,0 +1,58 @@
+theme:
+  texturePackPath:                      assets/texture-packs/user-interface-theme-pack.yml
+  option:
+    optionImageOnPath:                  assets/user-interface-theme/option-on.png
+    optionImageOffPath:                 assets/user-interface-theme/option-off.png
+    optionColorBorder:                  { r: 0.000, g: 0.459, b: 1.000, a: 1.000 }
+    optionColorFill:                    { r: 0.000, g: 0.459, b: 1.000, a: 1.000 }
+    optionSize:                         22.0
+  scrollbar:
+    scrollbarImageBarPath:              null
+    scrollbarImageThumbPath:            null
+    scrollbarColorBar:                  { r: 0.204, g: 0.208, b: 0.220, a: 1.000 }
+    scrollbarColorThumb:                { r: 0.361, g: 0.365, b: 0.369, a: 1.000 }
+    scrollbarThickness:                 10.0
+  group:
+    groupTextureBackgroundPath:         null
+    groupColorBackground:               { r: 0.118, g: 0.122, b: 0.133, a: 1.000 }
+    groupPaddingTop:                    10.0
+    groupPaddingBottom:                 10.0
+    groupPaddingLeft:                   10.0
+    groupPaddingRight:                  10.0
+    groupChildSpacingVertical:          20.0
+    groupChildSpacingHorizontal:        20.0
+    groupCornerRadiusTopLeft:           0.0
+    groupCornerRadiusTopRight:          0.0
+    groupCornerRadiusBottomRight:       0.0
+    groupCornerRadiusBottomLeft:        0.0
+    groupCornerSegmentsTopLeft:         10
+    groupCornerSegmentsTopRight:        10
+    groupCornerSegmentsBottomRight:     10
+    groupCornerSegmentsBottomLeft:      10
+    groupSizeBorder:                    0.0
+    groupColorBorder:                   { r: 0.169, g: 0.169, b: 0.169, a: 1.000 }
+  text:
+    textColor:                          #ffffffff
+    textFontPath:                       null
+    textSize:                           18
+    textAntialiasing:                   true
+    textLineSpacing:                    1.1
+  slider:
+    sliderImageBackgroundPath:          null
+    sliderImageFillPath:                null
+    sliderImageThumbPath:               null
+    sliderLength:                       200.0
+    sliderThickness:                    8.0
+    sliderThumbSize:                    18.0
+    sliderColorBackground:              { r: 0.498, g: 0.498, b: 0.498, a: 1.000 }
+    sliderColorFill:                    { r: 0.000, g: 0.459, b: 1.000, a: 1.000 }
+    sliderColorThumb:                   { r: 0.000, g: 0.459, b: 1.000, a: 1.000 }
+  checkbox:
+    checkboxImageCheckedPath:           assets/user-interface-theme/checkbox-checked.png
+    checkboxImageUncheckedPath:         assets/user-interface-theme/checkbox-unchecked.png
+    checkboxColorBorderChecked:         { r: 0.000, g: 0.459, b: 1.000, a: 1.000 }
+    checkboxColorBorderUnchecked:       { r: 0.463, g: 0.463, b: 0.463, a: 1.000 }
+    checkboxColorCheckmarkBackground:   { r: 0.000, g: 0.459, b: 1.000, a: 1.000 }
+    checkboxColorCheckmark:             { r: 1.000, g: 1.000, b: 1.000, a: 1.000 }
+    checkboxSize:                       27.0
+    checkboxSizeBorder:                 5.0

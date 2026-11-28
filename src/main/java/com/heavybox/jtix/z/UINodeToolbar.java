@@ -35,17 +35,17 @@ public class UINodeToolbar extends UIGroup {
         this.transform.x = 40;
         this.transform.y = -110;
 
-        TexturePack uiIconsPack = Assets.get("assets/texture-packs/user-interface.yml");
+        TexturePack uiIconsPack = Assets.get("assets/texture-packs/user-interface-icons.yml");
 
-        terrain = new UINodeToolbarButton(0, uiIconsPack.getRegion("assets/user-interface/toolbar-icon-terrain.png"), "Terrain", "1");
-        nature = new UINodeToolbarButton(1, uiIconsPack.getRegion("assets/user-interface/toolbar-icon-nature.png"), "Nature", "2");
-        geology = new UINodeToolbarButton(2, uiIconsPack.getRegion("assets/user-interface/toolbar-icon-geology.png"), "Geology", "3");
-        props = new UINodeToolbarButton(3, uiIconsPack.getRegion("assets/user-interface/toolbar-icon-props.png"), "Props", "4");
-        architecture = new UINodeToolbarButton(4, uiIconsPack.getRegion("assets/user-interface/toolbar-icon-architecture.png"), "Architecture", "5");
-        decorations = new UINodeToolbarButton(5, uiIconsPack.getRegion("assets/user-interface/toolbar-icon-decorations.png"), "Decorations", "6");
-        text = new UINodeToolbarButton(6, uiIconsPack.getRegion("assets/user-interface/toolbar-icon-text.png"), "Text", "7");
-        procedural = new UINodeToolbarButton(7, uiIconsPack.getRegion("assets/user-interface/toolbar-icon-procedural.png"), "Procedural", "8");
-        select = new UINodeToolbarButton(8, uiIconsPack.getRegion("assets/user-interface/toolbar-icon-select.png"), "Select", "9");
+        terrain = new UINodeToolbarButton(0, uiIconsPack.getRegion("assets/user-interface-icons/toolbar-icon-terrain.png"), "Terrain", "1");
+        nature = new UINodeToolbarButton(1, uiIconsPack.getRegion("assets/user-interface-icons/toolbar-icon-nature.png"), "Nature", "2");
+        geology = new UINodeToolbarButton(2, uiIconsPack.getRegion("assets/user-interface-icons/toolbar-icon-geology.png"), "Geology", "3");
+        props = new UINodeToolbarButton(3, uiIconsPack.getRegion("assets/user-interface-icons/toolbar-icon-props.png"), "Props", "4");
+        architecture = new UINodeToolbarButton(4, uiIconsPack.getRegion("assets/user-interface-icons/toolbar-icon-architecture.png"), "Architecture", "5");
+        decorations = new UINodeToolbarButton(5, uiIconsPack.getRegion("assets/user-interface-icons/toolbar-icon-decorations.png"), "Decorations", "6");
+        text = new UINodeToolbarButton(6, uiIconsPack.getRegion("assets/user-interface-icons/toolbar-icon-text.png"), "Text", "7");
+        procedural = new UINodeToolbarButton(7, uiIconsPack.getRegion("assets/user-interface-icons/toolbar-icon-procedural.png"), "Procedural", "8");
+        select = new UINodeToolbarButton(8, uiIconsPack.getRegion("assets/user-interface-icons/toolbar-icon-select.png"), "Select", "9");
 
         buttons.addAll(terrain, nature, geology, props, architecture, decorations, text, procedural, select);
 

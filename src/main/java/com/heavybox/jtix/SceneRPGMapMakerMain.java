@@ -47,7 +47,7 @@ public class SceneRPGMapMakerMain implements Scene, SceneRPGMapMaker {
     // tools - refactor immediately after working version
     public Map map;
     public final Tool_new[] tools = new Tool_new[8];
-    public int activeToolIndex = 4;
+    public int activeToolIndex = 0;
     public int activeLayerIndex = 1;
 
     // user-interface
@@ -76,14 +76,14 @@ public class SceneRPGMapMakerMain implements Scene, SceneRPGMapMaker {
             // checkbox
             ToolsThemeGenerator.checkboxImageCheckedPath = "assets/user-interface-theme/checkbox-checked.png";
             ToolsThemeGenerator.checkboxImageUncheckedPath = "assets/user-interface-theme/checkbox-unchecked.png";
-            ToolsThemeGenerator.generateTheme("assets/texture-packs", "theme");
+            ToolsThemeGenerator.generateTheme("assets/texture-packs", "user-interface-theme");
         } catch (Exception e) {
             System.out.println(e.getMessage());
         }
 
         try {
-            ToolsTexturePacker.packTextures("assets/texture-packs", "layer_3", 0, 2, ToolsTexturePacker.TexturePackSize.XX_LARGE_8192, "assets/textures-layer-3", true);
-            ToolsTexturePacker.packTextures("assets/texture-packs", "user-interface", 0, 2, ToolsTexturePacker.TexturePackSize.XX_LARGE_8192, "assets/user-interface", true);
+            ToolsTexturePacker.packTextures("assets/texture-packs", "tokens", 0, 2, ToolsTexturePacker.TexturePackSize.XX_LARGE_8192, "assets/textures-tokens", true);
+            ToolsTexturePacker.packTextures("assets/texture-packs", "user-interface-icons", 0, 2, ToolsTexturePacker.TexturePackSize.XX_LARGE_8192, "assets/user-interface-icons", true);
         } catch (Exception e) {
             System.out.println(e.getMessage());
         }
@@ -129,12 +129,12 @@ public class SceneRPGMapMakerMain implements Scene, SceneRPGMapMaker {
         Assets.loadTexture("assets/textures-layer-0/terrain_liquid_water_3.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
         Assets.loadTexture("assets/textures-layer-0/terrain_liquid_water_4.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
         Assets.loadTexture("assets/textures-layer-0/terrain_material_rock.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        // layer 3
+        // tokens - TODO: remove the layer_3
+        //Assets.loadTexturePack("assets/texture-packs/tokens.yml", Texture.FilterMag.NEAREST, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, 4);
         Assets.loadTexturePack("assets/texture-packs/layer_3.yml", Texture.FilterMag.NEAREST, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, 4);
-
         // user-interface
-        Assets.loadTexturePack("assets/texture-packs/user-interface.yml");
-        Assets.loadTheme("assets/texture-packs/theme.yml");
+        Assets.loadTexturePack("assets/texture-packs/user-interface-icons.yml");
+        Assets.loadTheme("assets/texture-packs/user-interface-theme.yml");
         Assets.finishLoading();
 
         // load saved file
@@ -173,16 +173,16 @@ public class SceneRPGMapMakerMain implements Scene, SceneRPGMapMaker {
         tools[5] = new Tool_6_Decorations_old(this);
         tools[activeToolIndex].activate();
 
-        Theme theme = Assets.get("assets/texture-packs/theme.yml");
+        Theme theme = Assets.get("assets/texture-packs/user-interface-theme.yml");
         UserInterface.setTheme(theme);
         toolbar = new UINodeToolbar();
         topbar = new UINodeTopbar();
         toolOptions = new UINodeToolOptions();
         layers = new UINodeLayers();
-        UserInterface.add(toolbar);
-        UserInterface.add(topbar);
-        UserInterface.add(toolOptions);
-        UserInterface.add(layers);
+//        UserInterface.add(toolbar);
+//        UserInterface.add(topbar);
+//        UserInterface.add(toolOptions);
+//        UserInterface.add(layers);
     }
 
     private SaveLoadData load() throws IOException {
@@ -323,9 +323,9 @@ public class SceneRPGMapMakerMain implements Scene, SceneRPGMapMaker {
         tools[activeToolIndex].renderToolText(renderer2D, Input.mouse.getX() - Graphics.getWindowWidth() * 0.5f, Graphics.getWindowHeight() * 0.5f - Input.mouse.getY());
         renderer2D.end();
 
-        UserInterface.update();
+        //UserInterface.update();
         renderer2D.begin();
-        UserInterface.render(renderer2D);
+        //UserInterface.render(renderer2D);
         renderer2D.end();
     }
 

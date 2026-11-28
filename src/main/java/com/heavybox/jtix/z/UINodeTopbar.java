@@ -26,17 +26,17 @@ public class UINodeTopbar extends UIGroup {
         this.anchor = Anchor.PARENT_TOP_CENTER;
         this.transform.y = -20;
 
-        TexturePack uiIconsPack = Assets.get("assets/texture-packs/user-interface.yml");
+        TexturePack uiIconsPack = Assets.get("assets/texture-packs/user-interface-icons.yml");
 
-        btnNew = new UINodeTopbarButton(uiIconsPack.getRegion("assets/user-interface/topbar-icon-new-map.png"), "New Map");
-        open = new UINodeTopbarButton(uiIconsPack.getRegion("assets/user-interface/topbar-icon-open.png"), "Open");
-        save = new UINodeTopbarButton(uiIconsPack.getRegion("assets/user-interface/topbar-icon-save.png"), "Save");
-        saveAs = new UINodeTopbarButton(uiIconsPack.getRegion("assets/user-interface/topbar-icon-save-as.png"), "Save As");
-        export = new UINodeTopbarButton(uiIconsPack.getRegion("assets/user-interface/topbar-icon-export.png"), "Export");
-        undo = new UINodeTopbarButton(uiIconsPack.getRegion("assets/user-interface/topbar-icon-undo.png"), "Undo");
-        redo = new UINodeTopbarButton(uiIconsPack.getRegion("assets/user-interface/topbar-icon-redo.png"), "Redo");
-        settings = new UINodeTopbarButton(uiIconsPack.getRegion("assets/user-interface/topbar-icon-settings.png"), "Settings");
-        help = new UINodeTopbarButton(uiIconsPack.getRegion("assets/user-interface/topbar-icon-help.png"), "Help");
+        btnNew = new UINodeTopbarButton(uiIconsPack.getRegion("assets/user-interface-icons/topbar-icon-new-map.png"), "New Map");
+        open = new UINodeTopbarButton(uiIconsPack.getRegion("assets/user-interface-icons/topbar-icon-open.png"), "Open");
+        save = new UINodeTopbarButton(uiIconsPack.getRegion("assets/user-interface-icons/topbar-icon-save.png"), "Save");
+        saveAs = new UINodeTopbarButton(uiIconsPack.getRegion("assets/user-interface-icons/topbar-icon-save-as.png"), "Save As");
+        export = new UINodeTopbarButton(uiIconsPack.getRegion("assets/user-interface-icons/topbar-icon-export.png"), "Export");
+        undo = new UINodeTopbarButton(uiIconsPack.getRegion("assets/user-interface-icons/topbar-icon-undo.png"), "Undo");
+        redo = new UINodeTopbarButton(uiIconsPack.getRegion("assets/user-interface-icons/topbar-icon-redo.png"), "Redo");
+        settings = new UINodeTopbarButton(uiIconsPack.getRegion("assets/user-interface-icons/topbar-icon-settings.png"), "Settings");
+        help = new UINodeTopbarButton(uiIconsPack.getRegion("assets/user-interface-icons/topbar-icon-help.png"), "Help");
 
         childAdd(btnNew);
         childAdd(open);
