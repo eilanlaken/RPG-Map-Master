@@ -1,5 +1,5 @@
 regions:
-- name: assets/textures-tokens/decorations_animal_horse_0.png
+- name: assets/textures-map-tokens/decorations_animal_horse_0.png
   offsetX: 20
   offsetY: 0
   originalHeight: 560
@@ -9,7 +9,7 @@ regions:
   textureIndex: 0
   x: 2
   y: 2
-- name: assets/textures-tokens/decorations_animal_horse_1.png
+- name: assets/textures-map-tokens/decorations_animal_horse_1.png
   offsetX: 0
   offsetY: 61
   originalHeight: 560
@@ -19,7 +19,7 @@ regions:
   textureIndex: 0
   x: 986
   y: 2
-- name: assets/textures-tokens/decorations_creature_dragon_4.png
+- name: assets/textures-map-tokens/decorations_creature_dragon_4.png
   offsetX: 0
   offsetY: 0
   originalHeight: 451
@@ -29,7 +29,7 @@ regions:
   textureIndex: 0
   x: 2009
   y: 2
-- name: assets/textures-tokens/decorations_astral_sun_1.png
+- name: assets/textures-map-tokens/decorations_astral_sun_1.png
   offsetX: 0
   offsetY: 0
   originalHeight: 508
@@ -39,7 +39,7 @@ regions:
   textureIndex: 0
   x: 529
   y: 2
-- name: assets/textures-tokens/decorations_creature_dragon_3.png
+- name: assets/textures-map-tokens/decorations_creature_dragon_3.png
   offsetX: 1
   offsetY: 1
   originalHeight: 427
@@ -49,7 +49,7 @@ regions:
   textureIndex: 0
   x: 2590
   y: 2
-- name: assets/textures-tokens/decorations_astral_sun_2.png
+- name: assets/textures-map-tokens/decorations_astral_sun_2.png
   offsetX: 0
   offsetY: 30
   originalHeight: 508
@@ -59,7 +59,7 @@ regions:
   textureIndex: 0
   x: 1553
   y: 2
-- name: assets/textures-tokens/decorations_creature_dragon_0.png
+- name: assets/textures-map-tokens/decorations_creature_dragon_0.png
   offsetX: 0
   offsetY: 0
   originalHeight: 384
@@ -69,7 +69,7 @@ regions:
   textureIndex: 0
   x: 2590
   y: 432
-- name: assets/textures-tokens/decorations_creature_dragon_2.png
+- name: assets/textures-map-tokens/decorations_creature_dragon_2.png
   offsetX: 0
   offsetY: 0
   originalHeight: 394
@@ -79,7 +79,7 @@ regions:
   textureIndex: 0
   x: 3661
   y: 401
-- name: assets/textures-tokens/decorations_astral_sun_6.png
+- name: assets/textures-map-tokens/decorations_astral_sun_6.png
   offsetX: 49
   offsetY: 54
   originalHeight: 508
@@ -89,7 +89,7 @@ regions:
   textureIndex: 0
   x: 3303
   y: 2
-- name: assets/textures-tokens/decorations_ship_2.png
+- name: assets/textures-map-tokens/decorations_ship_2.png
   offsetX: 0
   offsetY: 0
   originalHeight: 332
@@ -99,7 +99,7 @@ regions:
   textureIndex: 0
   x: 3357
   y: 799
-- name: assets/textures-tokens/decorations_astral_sun_5.png
+- name: assets/textures-map-tokens/decorations_astral_sun_5.png
   offsetX: 47
   offsetY: 74
   originalHeight: 508
@@ -109,7 +109,7 @@ regions:
   textureIndex: 0
   x: 529
   y: 514
-- name: assets/textures-tokens/decorations_astral_sun_0.png
+- name: assets/textures-map-tokens/decorations_astral_sun_0.png
   offsetX: 13
   offsetY: 10
   originalHeight: 399
@@ -119,7 +119,7 @@ regions:
   textureIndex: 0
   x: 2009
   y: 457
-- name: assets/textures-tokens/decorations_astral_sun_3.png
+- name: assets/textures-map-tokens/decorations_astral_sun_3.png
   offsetX: 56
   offsetY: 80
   originalHeight: 508
@@ -129,7 +129,7 @@ regions:
   textureIndex: 0
   x: 2
   y: 566
-- name: assets/textures-tokens/decorations_ship_0.png
+- name: assets/textures-map-tokens/decorations_ship_0.png
   offsetX: 0
   offsetY: 0
   originalHeight: 291
@@ -139,7 +139,7 @@ regions:
   textureIndex: 0
   x: 2410
   y: 1126
-- name: assets/textures-tokens/geology_mountain_greystone_0.png
+- name: assets/textures-map-tokens/geology_mountain_greystone_0.png
   offsetX: 46
   offsetY: 336
   originalHeight: 768
@@ -149,7 +149,7 @@ regions:
   textureIndex: 0
   x: 2
   y: 914
-- name: assets/textures-tokens/geology_mountain_greystone_1.png
+- name: assets/textures-map-tokens/geology_mountain_greystone_1.png
   offsetX: 22
   offsetY: 342
   originalHeight: 768
@@ -159,7 +159,7 @@ regions:
   textureIndex: 0
   x: 464
   y: 1181
-- name: assets/textures-tokens/decorations_animal_fish_1.png
+- name: assets/textures-map-tokens/decorations_animal_fish_1.png
   offsetX: 21
   offsetY: 28
   originalHeight: 362
@@ -169,7 +169,7 @@ regions:
   textureIndex: 0
   x: 2
   y: 1215
-- name: assets/textures-tokens/geology_mountain_sandstone_0.png
+- name: assets/textures-map-tokens/geology_mountain_sandstone_0.png
   offsetX: 64
   offsetY: 333
   originalHeight: 768
@@ -179,7 +179,7 @@ regions:
   textureIndex: 0
   x: 2517
   y: 820
-- name: assets/textures-tokens/geology_mountain_sandstone_snow_0.png
+- name: assets/textures-map-tokens/geology_mountain_sandstone_snow_0.png
   offsetX: 64
   offsetY: 333
   originalHeight: 768
@@ -189,7 +189,7 @@ regions:
   textureIndex: 0
   x: 1262
   y: 839
-- name: assets/textures-tokens/decorations_animal_fish_3.png
+- name: assets/textures-map-tokens/decorations_animal_fish_3.png
   offsetX: 84
   offsetY: 14
   originalHeight: 362
@@ -199,7 +199,7 @@ regions:
   textureIndex: 0
   x: 3037
   y: 794
-- name: assets/textures-tokens/geology_mountain_sandstone_3.png
+- name: assets/textures-map-tokens/geology_mountain_sandstone_3.png
   offsetX: 60
   offsetY: 324
   originalHeight: 768
@@ -209,7 +209,7 @@ regions:
   textureIndex: 0
   x: 892
   y: 863
-- name: assets/textures-tokens/geology_mountain_sandstone_snow_3.png
+- name: assets/textures-map-tokens/geology_mountain_sandstone_snow_3.png
   offsetX: 60
   offsetY: 324
   originalHeight: 768
@@ -219,7 +219,7 @@ regions:
   textureIndex: 0
   x: 524
   y: 877
-- name: assets/textures-tokens/decorations_creature_dragon_5.png
+- name: assets/textures-map-tokens/decorations_creature_dragon_5.png
   offsetX: 0
   offsetY: 0
   originalHeight: 373
@@ -229,7 +229,7 @@ regions:
   textureIndex: 0
   x: 1553
   y: 462
-- name: assets/textures-tokens/decorations_creature_bird_owl_0.png
+- name: assets/textures-map-tokens/decorations_creature_bird_owl_0.png
   offsetX: 32
   offsetY: 260
   originalHeight: 600
@@ -239,7 +239,7 @@ regions:
   textureIndex: 0
   x: 3756
   y: 799
-- name: assets/textures-tokens/decorations_creature_dragon_1.png
+- name: assets/textures-map-tokens/decorations_creature_dragon_1.png
   offsetX: 0
   offsetY: 0
   originalHeight: 362
@@ -249,7 +249,7 @@ regions:
   textureIndex: 0
   x: 986
   y: 497
-- name: assets/textures-tokens/geology_mountain_sandstone_1.png
+- name: assets/textures-map-tokens/geology_mountain_sandstone_1.png
   offsetX: 69
   offsetY: 342
   originalHeight: 768
@@ -259,7 +259,7 @@ regions:
   textureIndex: 0
   x: 1594
   y: 1151
-- name: assets/textures-tokens/geology_mountain_sandstone_snow_1.png
+- name: assets/textures-map-tokens/geology_mountain_sandstone_snow_1.png
   offsetX: 69
   offsetY: 342
   originalHeight: 768
@@ -269,7 +269,7 @@ regions:
   textureIndex: 0
   x: 1247
   y: 1145
-- name: assets/textures-tokens/decorations_astral_planet_round_0.png
+- name: assets/textures-map-tokens/decorations_astral_planet_round_0.png
   offsetX: 200
   offsetY: 203
   originalHeight: 707
@@ -279,7 +279,7 @@ regions:
   textureIndex: 0
   x: 1628
   y: 839
-- name: assets/textures-tokens/decorations_astral_planet_round_1.png
+- name: assets/textures-map-tokens/decorations_astral_planet_round_1.png
   offsetX: 201
   offsetY: 201
   originalHeight: 707
@@ -289,7 +289,7 @@ regions:
   textureIndex: 0
   x: 1939
   y: 845
-- name: assets/textures-tokens/geology_mountain_greystone_3.png
+- name: assets/textures-map-tokens/geology_mountain_greystone_3.png
   offsetX: 65
   offsetY: 339
   originalHeight: 768
@@ -299,7 +299,7 @@ regions:
   textureIndex: 0
   x: 2481
   y: 1421
-- name: assets/textures-tokens/geology_mountain_sandstone_4.png
+- name: assets/textures-map-tokens/geology_mountain_sandstone_4.png
   offsetX: 55
   offsetY: 342
   originalHeight: 768
@@ -309,7 +309,7 @@ regions:
   textureIndex: 0
   x: 3021
   y: 1428
-- name: assets/textures-tokens/geology_mountain_sandstone_snow_4.png
+- name: assets/textures-map-tokens/geology_mountain_sandstone_snow_4.png
   offsetX: 55
   offsetY: 342
   originalHeight: 768
@@ -319,7 +319,7 @@ regions:
   textureIndex: 0
   x: 1207
   y: 1430
-- name: assets/textures-tokens/decorations_animal_fish_2.png
+- name: assets/textures-map-tokens/decorations_animal_fish_2.png
   offsetX: 13
   offsetY: 61
   originalHeight: 362
@@ -329,7 +329,7 @@ regions:
   textureIndex: 0
   x: 3049
   y: 1937
-- name: assets/textures-tokens/decorations_effects_smoke_0.png
+- name: assets/textures-map-tokens/decorations_effects_smoke_0.png
   offsetX: 240
   offsetY: 220
   originalHeight: 839
@@ -339,7 +339,7 @@ regions:
   textureIndex: 0
   x: 3661
   y: 2
-- name: assets/textures-tokens/geology_mountain_sandstone_2.png
+- name: assets/textures-map-tokens/geology_mountain_sandstone_2.png
   offsetX: 89
   offsetY: 342
   originalHeight: 768
@@ -349,7 +349,7 @@ regions:
   textureIndex: 0
   x: 3032
   y: 1139
-- name: assets/textures-tokens/geology_mountain_sandstone_snow_2.png
+- name: assets/textures-map-tokens/geology_mountain_sandstone_snow_2.png
   offsetX: 89
   offsetY: 342
   originalHeight: 768
@@ -359,7 +359,7 @@ regions:
   textureIndex: 0
   x: 3357
   y: 1135
-- name: assets/textures-tokens/decorations_astral_sun_4.png
+- name: assets/textures-map-tokens/decorations_astral_sun_4.png
   offsetX: 90
   offsetY: 117
   originalHeight: 508
@@ -369,7 +369,7 @@ regions:
   textureIndex: 0
   x: 2204
   y: 1421
-- name: assets/textures-tokens/geology_mountain_greystone_2.png
+- name: assets/textures-map-tokens/geology_mountain_greystone_2.png
   offsetX: 88
   offsetY: 354
   originalHeight: 768
@@ -379,7 +379,7 @@ regions:
   textureIndex: 0
   x: 3644
   y: 1423
-- name: assets/textures-tokens/geology_mountain_greystone_5.png
+- name: assets/textures-map-tokens/geology_mountain_greystone_5.png
   offsetX: 70
   offsetY: 302
   originalHeight: 768
@@ -389,7 +389,7 @@ regions:
   textureIndex: 0
   x: 962
   y: 1938
-- name: assets/textures-tokens/decorations_character_0.png
+- name: assets/textures-map-tokens/decorations_character_0.png
   offsetX: 0
   offsetY: 0
   originalHeight: 403
@@ -399,7 +399,7 @@ regions:
   textureIndex: 0
   x: 3116
   y: 2
-- name: assets/textures-tokens/decorations_ship_1.png
+- name: assets/textures-map-tokens/decorations_ship_1.png
   offsetX: 0
   offsetY: 0
   originalHeight: 213
@@ -409,7 +409,7 @@ regions:
   textureIndex: 0
   x: 2014
   y: 2166
-- name: assets/textures-tokens/decorations_creature_octopus_0.png
+- name: assets/textures-map-tokens/decorations_creature_octopus_0.png
   offsetX: 0
   offsetY: 0
   originalHeight: 239
@@ -419,7 +419,7 @@ regions:
   textureIndex: 0
   x: 1897
   y: 1695
-- name: assets/textures-tokens/decorations_astral_moon_0.png
+- name: assets/textures-map-tokens/decorations_astral_moon_0.png
   offsetX: 266
   offsetY: 208
   originalHeight: 707
@@ -429,7 +429,7 @@ regions:
   textureIndex: 0
   x: 623
   y: 1464
-- name: assets/textures-tokens/decorations_animal_goat.png
+- name: assets/textures-map-tokens/decorations_animal_goat.png
   offsetX: 0
   offsetY: 196
   originalHeight: 420
@@ -439,7 +439,7 @@ regions:
   textureIndex: 0
   x: 3450
   y: 1941
-- name: assets/textures-tokens/nature_tree_broadleaf_green_3.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_green_3.png
   offsetX: 14
   offsetY: 251
   originalHeight: 512
@@ -449,7 +449,7 @@ regions:
   textureIndex: 0
   x: 3374
   y: 1424
-- name: assets/textures-tokens/nature_tree_broadleaf_red_3.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_red_3.png
   offsetX: 14
   offsetY: 251
   originalHeight: 512
@@ -459,7 +459,7 @@ regions:
   textureIndex: 0
   x: 1941
   y: 1434
-- name: assets/textures-tokens/nature_tree_broadleaf_yellow_3.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_yellow_3.png
   offsetX: 14
   offsetY: 251
   originalHeight: 512
@@ -469,7 +469,7 @@ regions:
   textureIndex: 0
   x: 1560
   y: 1436
-- name: assets/textures-tokens/decorations_effects_smoke_1.png
+- name: assets/textures-map-tokens/decorations_effects_smoke_1.png
   offsetX: 258
   offsetY: 270
   originalHeight: 839
@@ -479,7 +479,7 @@ regions:
   textureIndex: 0
   x: 346
   y: 566
-- name: assets/textures-tokens/nature_tree_broadleaf_green_4.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_green_4.png
   offsetX: 10
   offsetY: 274
   originalHeight: 512
@@ -489,7 +489,7 @@ regions:
   textureIndex: 0
   x: 113
   y: 1749
-- name: assets/textures-tokens/nature_tree_broadleaf_red_4.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_red_4.png
   offsetX: 10
   offsetY: 274
   originalHeight: 512
@@ -499,7 +499,7 @@ regions:
   textureIndex: 0
   x: 1510
   y: 1935
-- name: assets/textures-tokens/nature_tree_broadleaf_yellow_4.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_yellow_4.png
   offsetX: 10
   offsetY: 274
   originalHeight: 512
@@ -509,7 +509,7 @@ regions:
   textureIndex: 0
   x: 2168
   y: 1933
-- name: assets/textures-tokens/nature_tree_broadleaf_green_5.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_green_5.png
   offsetX: 4
   offsetY: 273
   originalHeight: 512
@@ -519,7 +519,7 @@ regions:
   textureIndex: 0
   x: 2776
   y: 1938
-- name: assets/textures-tokens/nature_tree_broadleaf_red_5.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_red_5.png
   offsetX: 4
   offsetY: 273
   originalHeight: 512
@@ -529,7 +529,7 @@ regions:
   textureIndex: 0
   x: 1760
   y: 1938
-- name: assets/textures-tokens/nature_tree_broadleaf_yellow_5.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_yellow_5.png
   offsetX: 4
   offsetY: 273
   originalHeight: 512
@@ -539,7 +539,7 @@ regions:
   textureIndex: 0
   x: 3788
   y: 1938
-- name: assets/textures-tokens/nature_tree_sakura_0.png
+- name: assets/textures-map-tokens/nature_tree_sakura_0.png
   offsetX: 83
   offsetY: 336
   originalHeight: 712
@@ -549,7 +549,7 @@ regions:
   textureIndex: 0
   x: 3788
   y: 1689
-- name: assets/textures-tokens/decorations_effects_flame_1.png
+- name: assets/textures-map-tokens/decorations_effects_flame_1.png
   offsetX: 289
   offsetY: 310
   originalHeight: 839
@@ -559,7 +559,7 @@ regions:
   textureIndex: 0
   x: 3303
   y: 405
-- name: assets/textures-tokens/decorations_creature_bird_flamigo_0.png
+- name: assets/textures-map-tokens/decorations_creature_bird_flamigo_0.png
   offsetX: 16
   offsetY: 256
   originalHeight: 600
@@ -569,7 +569,7 @@ regions:
   textureIndex: 0
   x: 2341
   y: 817
-- name: assets/textures-tokens/nature_tree_broadleaf_green_2.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_green_2.png
   offsetX: 26
   offsetY: 259
   originalHeight: 512
@@ -579,7 +579,7 @@ regions:
   textureIndex: 0
   x: 3581
   y: 1689
-- name: assets/textures-tokens/nature_tree_broadleaf_red_2.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_red_2.png
   offsetX: 26
   offsetY: 259
   originalHeight: 512
@@ -589,7 +589,7 @@ regions:
   textureIndex: 0
   x: 3374
   y: 1685
-- name: assets/textures-tokens/nature_tree_broadleaf_yellow_2.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_yellow_2.png
   offsetX: 26
   offsetY: 259
   originalHeight: 512
@@ -599,7 +599,7 @@ regions:
   textureIndex: 0
   x: 113
   y: 1497
-- name: assets/textures-tokens/nature_tree_sakura_2.png
+- name: assets/textures-map-tokens/nature_tree_sakura_2.png
   offsetX: 70
   offsetY: 346
   originalHeight: 712
@@ -609,7 +609,7 @@ regions:
   textureIndex: 0
   x: 1141
   y: 1693
-- name: assets/textures-tokens/nature_tree_sakura_5.png
+- name: assets/textures-map-tokens/nature_tree_sakura_5.png
   offsetX: 72
   offsetY: 341
   originalHeight: 712
@@ -619,7 +619,7 @@ regions:
   textureIndex: 0
   x: 1510
   y: 1697
-- name: assets/textures-tokens/decorations_effects_thunder_0.png
+- name: assets/textures-map-tokens/decorations_effects_thunder_0.png
   offsetX: 0
   offsetY: 5
   originalHeight: 381
@@ -629,7 +629,7 @@ regions:
   textureIndex: 0
   x: 3116
   y: 409
-- name: assets/textures-tokens/nature_tree_white_0.png
+- name: assets/textures-map-tokens/nature_tree_white_0.png
   offsetX: 54
   offsetY: 347
   originalHeight: 712
@@ -639,7 +639,7 @@ regions:
   textureIndex: 0
   x: 3715
   y: 2167
-- name: assets/textures-tokens/prop_decorations_sword_0.png
+- name: assets/textures-map-tokens/prop_decorations_sword_0.png
   offsetX: 0
   offsetY: 0
   originalHeight: 356
@@ -649,7 +649,7 @@ regions:
   textureIndex: 0
   x: 2341
   y: 457
-- name: assets/textures-tokens/geology_mountain_greystone_4.png
+- name: assets/textures-map-tokens/geology_mountain_greystone_4.png
   offsetX: 80
   offsetY: 351
   originalHeight: 768
@@ -659,7 +659,7 @@ regions:
   textureIndex: 0
   x: 1632
   y: 2553
-- name: assets/textures-tokens/nature_tree_sakura_4.png
+- name: assets/textures-map-tokens/nature_tree_sakura_4.png
   offsetX: 88
   offsetY: 342
   originalHeight: 712
@@ -669,7 +669,7 @@ regions:
   textureIndex: 0
   x: 1294
   y: 1938
-- name: assets/textures-tokens/nature_tree_sakura_1.png
+- name: assets/textures-map-tokens/nature_tree_sakura_1.png
   offsetX: 85
   offsetY: 340
   originalHeight: 712
@@ -679,7 +679,7 @@ regions:
   textureIndex: 0
   x: 623
   y: 1719
-- name: assets/textures-tokens/nature_tree_white_2.png
+- name: assets/textures-map-tokens/nature_tree_white_2.png
   offsetX: 49
   offsetY: 349
   originalHeight: 712
@@ -689,7 +689,7 @@ regions:
   textureIndex: 0
   x: 2549
   y: 2374
-- name: assets/textures-tokens/decorations_creature_bird_flamigo_1.png
+- name: assets/textures-map-tokens/decorations_creature_bird_flamigo_1.png
   offsetX: 39
   offsetY: 254
   originalHeight: 600
@@ -699,7 +699,7 @@ regions:
   textureIndex: 0
   x: 2249
   y: 1125
-- name: assets/textures-tokens/prop_decorations_sword_1.png
+- name: assets/textures-map-tokens/prop_decorations_sword_1.png
   offsetX: 0
   offsetY: 15
   originalHeight: 356
@@ -709,7 +709,7 @@ regions:
   textureIndex: 0
   x: 1391
   y: 497
-- name: assets/textures-tokens/nature_tree_sakura_3.png
+- name: assets/textures-map-tokens/nature_tree_sakura_3.png
   offsetX: 97
   offsetY: 346
   originalHeight: 712
@@ -719,7 +719,7 @@ regions:
   textureIndex: 0
   x: 2577
   y: 1936
-- name: assets/textures-tokens/nature_tree_broadleaf_green_1.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_green_1.png
   offsetX: 19
   offsetY: 266
   originalHeight: 512
@@ -729,7 +729,7 @@ regions:
   textureIndex: 0
   x: 2999
   y: 2167
-- name: assets/textures-tokens/nature_tree_broadleaf_red_1.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_red_1.png
   offsetX: 19
   offsetY: 266
   originalHeight: 512
@@ -739,7 +739,7 @@ regions:
   textureIndex: 0
   x: 2777
   y: 2167
-- name: assets/textures-tokens/nature_tree_broadleaf_yellow_1.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_yellow_1.png
   offsetX: 19
   offsetY: 266
   originalHeight: 512
@@ -749,7 +749,7 @@ regions:
   textureIndex: 0
   x: 2555
   y: 2167
-- name: assets/textures-tokens/geology_mountain_sandstone_5.png
+- name: assets/textures-map-tokens/geology_mountain_sandstone_5.png
   offsetX: 85
   offsetY: 333
   originalHeight: 768
@@ -759,7 +759,7 @@ regions:
   textureIndex: 0
   x: 2582
   y: 2557
-- name: assets/textures-tokens/geology_mountain_sandstone_snow_5.png
+- name: assets/textures-map-tokens/geology_mountain_sandstone_snow_5.png
   offsetX: 85
   offsetY: 333
   originalHeight: 768
@@ -769,7 +769,7 @@ regions:
   textureIndex: 0
   x: 2298
   y: 2557
-- name: assets/textures-tokens/nature_tree_white_5.png
+- name: assets/textures-map-tokens/nature_tree_white_5.png
   offsetX: 69
   offsetY: 344
   originalHeight: 712
@@ -779,7 +779,7 @@ regions:
   textureIndex: 0
   x: 2
   y: 2200
-- name: assets/textures-tokens/decorations_effects_thunder_2.png
+- name: assets/textures-map-tokens/decorations_effects_thunder_2.png
   offsetX: 11
   offsetY: 16
   originalHeight: 381
@@ -789,7 +789,7 @@ regions:
   textureIndex: 0
   x: 1836
   y: 462
-- name: assets/textures-tokens/nature_tree_white_trunk_4.png
+- name: assets/textures-map-tokens/nature_tree_white_trunk_4.png
   offsetX: 76
   offsetY: 339
   originalHeight: 712
@@ -799,7 +799,7 @@ regions:
   textureIndex: 0
   x: 1060
   y: 2168
-- name: assets/textures-tokens/decorations_effects_smoke_2.png
+- name: assets/textures-map-tokens/decorations_effects_smoke_2.png
   offsetX: 265
   offsetY: 307
   originalHeight: 839
@@ -809,7 +809,7 @@ regions:
   textureIndex: 0
   x: 2577
   y: 1693
-- name: assets/textures-tokens/decorations_effects_flame_2.png
+- name: assets/textures-map-tokens/decorations_effects_flame_2.png
   offsetX: 254
   offsetY: 348
   originalHeight: 839
@@ -819,7 +819,7 @@ regions:
   textureIndex: 0
   x: 2883
   y: 1116
-- name: assets/textures-tokens/decorations_character_1.png
+- name: assets/textures-map-tokens/decorations_character_1.png
   offsetX: 0
   offsetY: 0
   originalHeight: 333
@@ -829,7 +829,7 @@ regions:
   textureIndex: 0
   x: 1262
   y: 497
-- name: assets/textures-tokens/nature_tree_white_4.png
+- name: assets/textures-map-tokens/nature_tree_white_4.png
   offsetX: 66
   offsetY: 349
   originalHeight: 712
@@ -839,7 +839,7 @@ regions:
   textureIndex: 0
   x: 1224
   y: 2380
-- name: assets/textures-tokens/nature_tree_white_3.png
+- name: assets/textures-map-tokens/nature_tree_white_3.png
   offsetX: 72
   offsetY: 352
   originalHeight: 712
@@ -849,7 +849,7 @@ regions:
   textureIndex: 0
   x: 2811
   y: 2374
-- name: assets/textures-tokens/nature_tree_white_trunk_5.png
+- name: assets/textures-map-tokens/nature_tree_white_trunk_5.png
   offsetX: 75
   offsetY: 339
   originalHeight: 712
@@ -859,7 +859,7 @@ regions:
   textureIndex: 0
   x: 1468
   y: 2168
-- name: assets/textures-tokens/nature_tree_white_1.png
+- name: assets/textures-map-tokens/nature_tree_white_1.png
   offsetX: 72
   offsetY: 349
   originalHeight: 712
@@ -869,7 +869,7 @@ regions:
   textureIndex: 0
   x: 3560
   y: 2371
-- name: assets/textures-tokens/decorations_creature_bird_flamigo_2.png
+- name: assets/textures-map-tokens/decorations_creature_bird_flamigo_2.png
   offsetX: 40
   offsetY: 261
   originalHeight: 600
@@ -879,7 +879,7 @@ regions:
   textureIndex: 0
   x: 3841
   y: 1129
-- name: assets/textures-tokens/decorations_animal_fish_0.png
+- name: assets/textures-map-tokens/decorations_animal_fish_0.png
   offsetX: 0
   offsetY: 0
   originalHeight: 180
@@ -889,7 +889,7 @@ regions:
   textureIndex: 0
   x: 2332
   y: 2372
-- name: assets/textures-tokens/nature_tree_blue_3.png
+- name: assets/textures-map-tokens/nature_tree_blue_3.png
   offsetX: 91
   offsetY: 361
   originalHeight: 712
@@ -899,7 +899,7 @@ regions:
   textureIndex: 0
   x: 725
   y: 2160
-- name: assets/textures-tokens/decorations_effects_thunder_1.png
+- name: assets/textures-map-tokens/decorations_effects_thunder_1.png
   offsetX: 10
   offsetY: 1
   originalHeight: 381
@@ -909,7 +909,7 @@ regions:
   textureIndex: 0
   x: 3444
   y: 405
-- name: assets/textures-tokens/architecture_dwarf_tower_tall_11.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_tall_11.png
   offsetX: 19
   offsetY: 203
   originalHeight: 445
@@ -919,7 +919,7 @@ regions:
   textureIndex: 0
   x: 1352
   y: 1693
-- name: assets/textures-tokens/nature_tree_blue_1.png
+- name: assets/textures-map-tokens/nature_tree_blue_1.png
   offsetX: 95
   offsetY: 361
   originalHeight: 712
@@ -929,7 +929,7 @@ regions:
   textureIndex: 0
   x: 363
   y: 1971
-- name: assets/textures-tokens/nature_tree_white_trunk_0.png
+- name: assets/textures-map-tokens/nature_tree_white_trunk_0.png
   offsetX: 110
   offsetY: 329
   originalHeight: 712
@@ -939,7 +939,7 @@ regions:
   textureIndex: 0
   x: 3396
   y: 2169
-- name: assets/textures-tokens/decorations_creature_bird_crow_0.png
+- name: assets/textures-map-tokens/decorations_creature_bird_crow_0.png
   offsetX: 98
   offsetY: 266
   originalHeight: 600
@@ -949,7 +949,7 @@ regions:
   textureIndex: 0
   x: 1217
   y: 2560
-- name: assets/textures-tokens/nature_tree_blue_0.png
+- name: assets/textures-map-tokens/nature_tree_blue_0.png
   offsetX: 95
   offsetY: 361
   originalHeight: 712
@@ -959,7 +959,7 @@ regions:
   textureIndex: 0
   x: 1294
   y: 2166
-- name: assets/textures-tokens/nature_tree_broadleaf_green_0.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_green_0.png
   offsetX: 26
   offsetY: 269
   originalHeight: 512
@@ -969,7 +969,7 @@ regions:
   textureIndex: 0
   x: 3119
   y: 2555
-- name: assets/textures-tokens/nature_tree_broadleaf_red_0.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_red_0.png
   offsetX: 26
   offsetY: 269
   originalHeight: 512
@@ -979,7 +979,7 @@ regions:
   textureIndex: 0
   x: 902
   y: 2555
-- name: assets/textures-tokens/nature_tree_broadleaf_yellow_0.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_yellow_0.png
   offsetX: 26
   offsetY: 269
   originalHeight: 512
@@ -989,7 +989,7 @@ regions:
   textureIndex: 0
   x: 502
   y: 2556
-- name: assets/textures-tokens/nature_tree_blue_4.png
+- name: assets/textures-map-tokens/nature_tree_blue_4.png
   offsetX: 95
   offsetY: 362
   originalHeight: 712
@@ -999,7 +999,7 @@ regions:
   textureIndex: 0
   x: 72
   y: 1982
-- name: assets/textures-tokens/nature_tree_blue_2.png
+- name: assets/textures-map-tokens/nature_tree_blue_2.png
   offsetX: 96
   offsetY: 361
   originalHeight: 712
@@ -1009,7 +1009,7 @@ regions:
   textureIndex: 0
   x: 3221
   y: 2167
-- name: assets/textures-tokens/architecture_elf_tower_tall_1.png
+- name: assets/textures-map-tokens/architecture_elf_tower_tall_1.png
   offsetX: 55
   offsetY: 253
   originalHeight: 545
@@ -1019,7 +1019,7 @@ regions:
   textureIndex: 0
   x: 2883
   y: 820
-- name: assets/textures-tokens/architecture_human_tower_tall_0.png
+- name: assets/textures-map-tokens/architecture_human_tower_tall_0.png
   offsetX: 54
   offsetY: 267
   originalHeight: 545
@@ -1029,7 +1029,7 @@ regions:
   textureIndex: 0
   x: 3932
   y: 1422
-- name: assets/textures-tokens/nature_tree_blue_5.png
+- name: assets/textures-map-tokens/nature_tree_blue_5.png
   offsetX: 93
   offsetY: 359
   originalHeight: 712
@@ -1039,7 +1039,7 @@ regions:
   textureIndex: 0
   x: 3781
   y: 2371
-- name: assets/textures-tokens/architecture_human_tower_tall_2.png
+- name: assets/textures-map-tokens/architecture_human_tower_tall_2.png
   offsetX: 59
   offsetY: 265
   originalHeight: 545
@@ -1049,7 +1049,7 @@ regions:
   textureIndex: 0
   x: 974
   y: 1167
-- name: assets/textures-tokens/nature_tree_high_4.png
+- name: assets/textures-map-tokens/nature_tree_high_4.png
   offsetX: 0
   offsetY: 360
   originalHeight: 564
@@ -1059,7 +1059,7 @@ regions:
   textureIndex: 0
   x: 539
   y: 2173
-- name: assets/textures-tokens/nature_tree_high_5.png
+- name: assets/textures-map-tokens/nature_tree_high_5.png
   offsetX: 0
   offsetY: 368
   originalHeight: 564
@@ -1069,7 +1069,7 @@ regions:
   textureIndex: 0
   x: 362
   y: 2189
-- name: assets/textures-tokens/nature_tree_high_2.png
+- name: assets/textures-map-tokens/nature_tree_high_2.png
   offsetX: 0
   offsetY: 370
   originalHeight: 564
@@ -1079,7 +1079,7 @@ regions:
   textureIndex: 0
   x: 3396
   y: 2362
-- name: assets/textures-tokens/decorations_ship_3.png
+- name: assets/textures-map-tokens/decorations_ship_3.png
   offsetX: 0
   offsetY: 0
   originalHeight: 159
@@ -1089,7 +1089,7 @@ regions:
   textureIndex: 0
   x: 3357
   y: 2553
-- name: assets/textures-tokens/nature_tree_high_0.png
+- name: assets/textures-map-tokens/nature_tree_high_0.png
   offsetX: 0
   offsetY: 371
   originalHeight: 564
@@ -1099,7 +1099,7 @@ regions:
   textureIndex: 0
   x: 1468
   y: 2365
-- name: assets/textures-tokens/nature_tree_high_1.png
+- name: assets/textures-map-tokens/nature_tree_high_1.png
   offsetX: 0
   offsetY: 371
   originalHeight: 564
@@ -1109,7 +1109,7 @@ regions:
   textureIndex: 0
   x: 526
   y: 2365
-- name: assets/textures-tokens/nature_tree_high_3.png
+- name: assets/textures-map-tokens/nature_tree_high_3.png
   offsetX: 0
   offsetY: 371
   originalHeight: 564
@@ -1119,7 +1119,7 @@ regions:
   textureIndex: 0
   x: 1060
   y: 2365
-- name: assets/textures-tokens/architecture_human_tower_tall_6.png
+- name: assets/textures-map-tokens/architecture_human_tower_tall_6.png
   offsetX: 56
   offsetY: 263
   originalHeight: 545
@@ -1129,7 +1129,7 @@ regions:
   textureIndex: 0
   x: 1092
   y: 1167
-- name: assets/textures-tokens/architecture_human_tower_tall_10.png
+- name: assets/textures-map-tokens/architecture_human_tower_tall_10.png
   offsetX: 58
   offsetY: 263
   originalHeight: 545
@@ -1139,7 +1139,7 @@ regions:
   textureIndex: 0
   x: 3644
   y: 1135
-- name: assets/textures-tokens/architecture_human_house_horizontal_tall_5.png
+- name: assets/textures-map-tokens/architecture_human_house_horizontal_tall_5.png
   offsetX: 31
   offsetY: 215
   originalHeight: 445
@@ -1149,7 +1149,7 @@ regions:
   textureIndex: 0
   x: 908
   y: 2168
-- name: assets/textures-tokens/nature_tree_white_trunk_1.png
+- name: assets/textures-map-tokens/nature_tree_white_trunk_1.png
   offsetX: 95
   offsetY: 344
   originalHeight: 712
@@ -1159,7 +1159,7 @@ regions:
   textureIndex: 0
   x: 2
   y: 2391
-- name: assets/textures-tokens/nature_tree_white_trunk_3.png
+- name: assets/textures-map-tokens/nature_tree_white_trunk_3.png
   offsetX: 102
   offsetY: 342
   originalHeight: 712
@@ -1169,7 +1169,7 @@ regions:
   textureIndex: 0
   x: 2004
   y: 2383
-- name: assets/textures-tokens/architecture_dwarf_tower_tall_8.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_tall_8.png
   offsetX: 51
   offsetY: 195
   originalHeight: 445
@@ -1179,7 +1179,7 @@ regions:
   textureIndex: 0
   x: 3049
   y: 1691
-- name: assets/textures-tokens/decorations_effects_smoke_3.png
+- name: assets/textures-map-tokens/decorations_effects_smoke_3.png
   offsetX: 282
   offsetY: 325
   originalHeight: 839
@@ -1189,7 +1189,7 @@ regions:
   textureIndex: 0
   x: 2418
   y: 2159
-- name: assets/textures-tokens/architecture_elf_house_horizontal_short_3.png
+- name: assets/textures-map-tokens/architecture_elf_house_horizontal_short_3.png
   offsetX: 22
   offsetY: 202
   originalHeight: 445
@@ -1199,7 +1199,7 @@ regions:
   textureIndex: 0
   x: 1217
   y: 2716
-- name: assets/textures-tokens/nature_tree_white_trunk_2.png
+- name: assets/textures-map-tokens/nature_tree_white_trunk_2.png
   offsetX: 99
   offsetY: 343
   originalHeight: 712
@@ -1209,7 +1209,7 @@ regions:
   textureIndex: 0
   x: 242
   y: 2381
-- name: assets/textures-tokens/architecture_elf_tower_tall_8.png
+- name: assets/textures-map-tokens/architecture_elf_tower_tall_8.png
   offsetX: 64
   offsetY: 254
   originalHeight: 545
@@ -1219,7 +1219,7 @@ regions:
   textureIndex: 0
   x: 404
   y: 1464
-- name: assets/textures-tokens/architecture_elf_house_horizontal_short_6.png
+- name: assets/textures-map-tokens/architecture_elf_house_horizontal_short_6.png
   offsetX: 24
   offsetY: 204
   originalHeight: 445
@@ -1229,7 +1229,7 @@ regions:
   textureIndex: 0
   x: 1407
   y: 2717
-- name: assets/textures-tokens/decorations_effects_flame_0.png
+- name: assets/textures-map-tokens/decorations_effects_flame_0.png
   offsetX: 300
   offsetY: 346
   originalHeight: 839
@@ -1239,7 +1239,7 @@ regions:
   textureIndex: 0
   x: 2826
   y: 1411
-- name: assets/textures-tokens/architecture_human_tower_tall_7.png
+- name: assets/textures-map-tokens/architecture_human_tower_tall_7.png
   offsetX: 56
   offsetY: 263
   originalHeight: 545
@@ -1249,7 +1249,7 @@ regions:
   textureIndex: 0
   x: 2935
   y: 1691
-- name: assets/textures-tokens/architecture_elf_tower_tall_7.png
+- name: assets/textures-map-tokens/architecture_elf_tower_tall_7.png
   offsetX: 65
   offsetY: 254
   originalHeight: 545
@@ -1259,7 +1259,7 @@ regions:
   textureIndex: 0
   x: 865
   y: 1448
-- name: assets/textures-tokens/architecture_dwarf_tower_tall_7.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_tall_7.png
   offsetX: 43
   offsetY: 195
   originalHeight: 445
@@ -1269,7 +1269,7 @@ regions:
   textureIndex: 0
   x: 2
   y: 1497
-- name: assets/textures-tokens/architecture_human_tower_tall_5.png
+- name: assets/textures-map-tokens/architecture_human_tower_tall_5.png
   offsetX: 53
   offsetY: 265
   originalHeight: 545
@@ -1279,7 +1279,7 @@ regions:
   textureIndex: 0
   x: 514
   y: 1464
-- name: assets/textures-tokens/architecture_elf_tower_short_3.png
+- name: assets/textures-map-tokens/architecture_elf_tower_short_3.png
   offsetX: 55
   offsetY: 253
   originalHeight: 545
@@ -1289,7 +1289,7 @@ regions:
   textureIndex: 0
   x: 363
   y: 1738
-- name: assets/textures-tokens/architecture_elf_tower_tall_3.png
+- name: assets/textures-map-tokens/architecture_elf_tower_tall_3.png
   offsetX: 63
   offsetY: 255
   originalHeight: 545
@@ -1299,7 +1299,7 @@ regions:
   textureIndex: 0
   x: 1941
   y: 1151
-- name: assets/textures-tokens/decorations_effects_flame_4.png
+- name: assets/textures-map-tokens/decorations_effects_flame_4.png
   offsetX: 299
   offsetY: 350
   originalHeight: 839
@@ -1309,7 +1309,7 @@ regions:
   textureIndex: 0
   x: 1791
   y: 1436
-- name: assets/textures-tokens/architecture_elf_tower_tall_9.png
+- name: assets/textures-map-tokens/architecture_elf_tower_tall_9.png
   offsetX: 55
   offsetY: 253
   originalHeight: 545
@@ -1319,7 +1319,7 @@ regions:
   textureIndex: 0
   x: 2826
   y: 1678
-- name: assets/textures-tokens/decorations_plant_leaf_0.png
+- name: assets/textures-map-tokens/decorations_plant_leaf_0.png
   offsetX: 0
   offsetY: 0
   originalHeight: 161
@@ -1329,7 +1329,7 @@ regions:
   textureIndex: 0
   x: 2007
   y: 2553
-- name: assets/textures-tokens/architecture_elf_tower_tall_0.png
+- name: assets/textures-map-tokens/architecture_elf_tower_tall_0.png
   offsetX: 58
   offsetY: 255
   originalHeight: 545
@@ -1339,7 +1339,7 @@ regions:
   textureIndex: 0
   x: 1724
   y: 1697
-- name: assets/textures-tokens/architecture_dwarf_tower_tall_9.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_tall_9.png
   offsetX: 47
   offsetY: 203
   originalHeight: 445
@@ -1349,7 +1349,7 @@ regions:
   textureIndex: 0
   x: 829
   y: 1940
-- name: assets/textures-tokens/architecture_dwarf_tower_tall_10.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_tall_10.png
   offsetX: 32
   offsetY: 202
   originalHeight: 445
@@ -1359,7 +1359,7 @@ regions:
   textureIndex: 0
   x: 908
   y: 2367
-- name: assets/textures-tokens/architecture_dwarf_tower_tall_6.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_tall_6.png
   offsetX: 58
   offsetY: 197
   originalHeight: 445
@@ -1369,7 +1369,7 @@ regions:
   textureIndex: 0
   x: 974
   y: 1696
-- name: assets/textures-tokens/architecture_human_tower_tall_8.png
+- name: assets/textures-map-tokens/architecture_human_tower_tall_8.png
   offsetX: 53
   offsetY: 263
   originalHeight: 545
@@ -1379,7 +1379,7 @@ regions:
   textureIndex: 0
   x: 879
   y: 1167
-- name: assets/textures-tokens/architecture_dwarf_tower_tall_3.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_tall_3.png
   offsetX: 46
   offsetY: 198
   originalHeight: 445
@@ -1389,7 +1389,7 @@ regions:
   textureIndex: 0
   x: 240
   y: 1982
-- name: assets/textures-tokens/architecture_human_house_horizontal_tall_4.png
+- name: assets/textures-map-tokens/architecture_human_house_horizontal_tall_4.png
   offsetX: 39
   offsetY: 216
   originalHeight: 445
@@ -1399,7 +1399,7 @@ regions:
   textureIndex: 0
   x: 2866
   y: 2557
-- name: assets/textures-tokens/architecture_human_tower_tall_1.png
+- name: assets/textures-map-tokens/architecture_human_tower_tall_1.png
   offsetX: 68
   offsetY: 266
   originalHeight: 545
@@ -1409,7 +1409,7 @@ regions:
   textureIndex: 0
   x: 2113
   y: 1151
-- name: assets/textures-tokens/prop_architecture_wall_tall_0.png
+- name: assets/textures-map-tokens/prop_architecture_wall_tall_0.png
   offsetX: 23
   offsetY: 353
   originalHeight: 731
@@ -1419,7 +1419,7 @@ regions:
   textureIndex: 0
   x: 3547
   y: 405
-- name: assets/textures-tokens/nature_tree_high_trunk_0.png
+- name: assets/textures-map-tokens/nature_tree_high_trunk_0.png
   offsetX: 31
   offsetY: 274
   originalHeight: 564
@@ -1429,7 +1429,7 @@ regions:
   textureIndex: 0
   x: 2168
   y: 1698
-- name: assets/textures-tokens/nature_tree_high_trunk_3.png
+- name: assets/textures-map-tokens/nature_tree_high_trunk_3.png
   offsetX: 22
   offsetY: 274
   originalHeight: 564
@@ -1439,7 +1439,7 @@ regions:
   textureIndex: 0
   x: 2276
   y: 1698
-- name: assets/textures-tokens/architecture_elf_tower_tall_12.png
+- name: assets/textures-map-tokens/architecture_elf_tower_tall_12.png
   offsetX: 65
   offsetY: 253
   originalHeight: 545
@@ -1449,7 +1449,7 @@ regions:
   textureIndex: 0
   x: 974
   y: 1437
-- name: assets/textures-tokens/architecture_human_misc_windmill_0.png
+- name: assets/textures-map-tokens/architecture_human_misc_windmill_0.png
   offsetX: 33
   offsetY: 215
   originalHeight: 445
@@ -1459,7 +1459,7 @@ regions:
   textureIndex: 0
   x: 1462
   y: 2555
-- name: assets/textures-tokens/nature_tree_blue_trunk_2.png
+- name: assets/textures-map-tokens/nature_tree_blue_trunk_2.png
   offsetX: 114
   offsetY: 339
   originalHeight: 712
@@ -1469,7 +1469,7 @@ regions:
   textureIndex: 0
   x: 3953
   y: 2371
-- name: assets/textures-tokens/nature_tree_blue_trunk_1.png
+- name: assets/textures-map-tokens/nature_tree_blue_trunk_1.png
   offsetX: 114
   offsetY: 340
   originalHeight: 712
@@ -1479,7 +1479,7 @@ regions:
   textureIndex: 0
   x: 3119
   y: 2374
-- name: assets/textures-tokens/architecture_elf_tower_tall_11.png
+- name: assets/textures-map-tokens/architecture_elf_tower_tall_11.png
   offsetX: 71
   offsetY: 255
   originalHeight: 545
@@ -1489,7 +1489,7 @@ regions:
   textureIndex: 0
   x: 3756
   y: 1129
-- name: assets/textures-tokens/architecture_elf_tower_tall_2.png
+- name: assets/textures-map-tokens/architecture_elf_tower_tall_2.png
   offsetX: 71
   offsetY: 255
   originalHeight: 545
@@ -1499,7 +1499,7 @@ regions:
   textureIndex: 0
   x: 379
   y: 894
-- name: assets/textures-tokens/prop_architecture_wall_tall_1.png
+- name: assets/textures-map-tokens/prop_architecture_wall_tall_1.png
   offsetX: 22
   offsetY: 351
   originalHeight: 731
@@ -1509,7 +1509,7 @@ regions:
   textureIndex: 0
   x: 2482
   y: 457
-- name: assets/textures-tokens/architecture_dwarf_house_horizontal_tall_6.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_horizontal_tall_6.png
   offsetX: 13
   offsetY: 216
   originalHeight: 445
@@ -1519,7 +1519,7 @@ regions:
   textureIndex: 0
   x: 2272
   y: 2856
-- name: assets/textures-tokens/decorations_effects_flame_3.png
+- name: assets/textures-map-tokens/decorations_effects_flame_3.png
   offsetX: 303
   offsetY: 354
   originalHeight: 839
@@ -1529,7 +1529,7 @@ regions:
   textureIndex: 0
   x: 2932
   y: 1411
-- name: assets/textures-tokens/architecture_dwarf_house_horizontal_tall_3.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_horizontal_tall_3.png
   offsetX: 28
   offsetY: 216
   originalHeight: 445
@@ -1539,7 +1539,7 @@ regions:
   textureIndex: 0
   x: 492
   y: 2721
-- name: assets/textures-tokens/nature_tree_high_trunk_2.png
+- name: assets/textures-map-tokens/nature_tree_high_trunk_2.png
   offsetX: 32
   offsetY: 274
   originalHeight: 564
@@ -1549,7 +1549,7 @@ regions:
   textureIndex: 0
   x: 2481
   y: 1693
-- name: assets/textures-tokens/nature_tree_high_trunk_5.png
+- name: assets/textures-map-tokens/nature_tree_high_trunk_5.png
   offsetX: 33
   offsetY: 274
   originalHeight: 564
@@ -1559,7 +1559,7 @@ regions:
   textureIndex: 0
   x: 3256
   y: 1691
-- name: assets/textures-tokens/architecture_elf_house_horizontal_tall_6.png
+- name: assets/textures-map-tokens/architecture_elf_house_horizontal_tall_6.png
   offsetX: 25
   offsetY: 202
   originalHeight: 445
@@ -1569,7 +1569,7 @@ regions:
   textureIndex: 0
   x: 1971
   y: 2863
-- name: assets/textures-tokens/nature_tree_high_trunk_1.png
+- name: assets/textures-map-tokens/nature_tree_high_trunk_1.png
   offsetX: 31
   offsetY: 274
   originalHeight: 564
@@ -1579,7 +1579,7 @@ regions:
   textureIndex: 0
   x: 864
   y: 1706
-- name: assets/textures-tokens/nature_tree_high_trunk_4.png
+- name: assets/textures-map-tokens/nature_tree_high_trunk_4.png
   offsetX: 32
   offsetY: 274
   originalHeight: 564
@@ -1589,7 +1589,7 @@ regions:
   textureIndex: 0
   x: 514
   y: 1721
-- name: assets/textures-tokens/architecture_elf_house_horizontal_tall_3.png
+- name: assets/textures-map-tokens/architecture_elf_house_horizontal_tall_3.png
   offsetX: 16
   offsetY: 202
   originalHeight: 445
@@ -1599,7 +1599,7 @@ regions:
   textureIndex: 0
   x: 968
   y: 2985
-- name: assets/textures-tokens/architecture_elf_house_horizontal_short_7.png
+- name: assets/textures-map-tokens/architecture_elf_house_horizontal_short_7.png
   offsetX: 23
   offsetY: 204
   originalHeight: 445
@@ -1609,7 +1609,7 @@ regions:
   textureIndex: 0
   x: 2459
   y: 2983
-- name: assets/textures-tokens/architecture_dwarf_house_horizontal_tall_5.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_horizontal_tall_5.png
   offsetX: 30
   offsetY: 216
   originalHeight: 445
@@ -1619,7 +1619,7 @@ regions:
   textureIndex: 0
   x: 2459
   y: 2856
-- name: assets/textures-tokens/architecture_human_tower_short_6.png
+- name: assets/textures-map-tokens/architecture_human_tower_short_6.png
   offsetX: 44
   offsetY: 214
   originalHeight: 445
@@ -1629,7 +1629,7 @@ regions:
   textureIndex: 0
   x: 2181
   y: 2383
-- name: assets/textures-tokens/architecture_human_misc_windmill_1.png
+- name: assets/textures-map-tokens/architecture_human_misc_windmill_1.png
   offsetX: 43
   offsetY: 215
   originalHeight: 445
@@ -1639,7 +1639,7 @@ regions:
   textureIndex: 0
   x: 727
   y: 2556
-- name: assets/textures-tokens/architecture_dwarf_tower_tall_4.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_tall_4.png
   offsetX: 67
   offsetY: 198
   originalHeight: 445
@@ -1649,7 +1649,7 @@ regions:
   textureIndex: 0
   x: 1760
   y: 2167
-- name: assets/textures-tokens/architecture_human_tower_tall_3.png
+- name: assets/textures-map-tokens/architecture_human_tower_tall_3.png
   offsetX: 73
   offsetY: 264
   originalHeight: 545
@@ -1659,7 +1659,7 @@ regions:
   textureIndex: 0
   x: 3982
   y: 1129
-- name: assets/textures-tokens/debug_rect.png
+- name: assets/textures-map-tokens/debug_rect.png
   offsetX: 0
   offsetY: 0
   originalHeight: 100
@@ -1669,7 +1669,7 @@ regions:
   textureIndex: 0
   x: 2349
   y: 3102
-- name: assets/textures-tokens/nature_tree_blue_trunk_0.png
+- name: assets/textures-map-tokens/nature_tree_blue_trunk_0.png
   offsetX: 120
   offsetY: 343
   originalHeight: 712
@@ -1679,7 +1679,7 @@ regions:
   textureIndex: 0
   x: 3781
   y: 2556
-- name: assets/textures-tokens/decorations_effects_flame_5.png
+- name: assets/textures-map-tokens/decorations_effects_flame_5.png
   offsetX: 304
   offsetY: 353
   originalHeight: 839
@@ -1689,7 +1689,7 @@ regions:
   textureIndex: 0
   x: 3170
   y: 1691
-- name: assets/textures-tokens/architecture_elf_house_horizontal_short_2.png
+- name: assets/textures-map-tokens/architecture_elf_house_horizontal_short_2.png
   offsetX: 22
   offsetY: 204
   originalHeight: 445
@@ -1699,7 +1699,7 @@ regions:
   textureIndex: 0
   x: 1161
   y: 2988
-- name: assets/textures-tokens/architecture_human_tower_tall_4.png
+- name: assets/textures-map-tokens/architecture_human_tower_tall_4.png
   offsetX: 75
   offsetY: 265
   originalHeight: 545
@@ -1709,7 +1709,7 @@ regions:
   textureIndex: 0
   x: 2039
   y: 1151
-- name: assets/textures-tokens/architecture_dwarf_tower_tall_0.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_tall_0.png
   offsetX: 69
   offsetY: 203
   originalHeight: 445
@@ -1719,7 +1719,7 @@ regions:
   textureIndex: 0
   x: 2384
   y: 1698
-- name: assets/textures-tokens/architecture_human_house_horizontal_tall_2.png
+- name: assets/textures-map-tokens/architecture_human_house_horizontal_tall_2.png
   offsetX: 54
   offsetY: 218
   originalHeight: 445
@@ -1729,7 +1729,7 @@ regions:
   textureIndex: 0
   x: 2
   y: 2561
-- name: assets/textures-tokens/architecture_elf_tower_tall_10.png
+- name: assets/textures-map-tokens/architecture_elf_tower_tall_10.png
   offsetX: 73
   offsetY: 254
   originalHeight: 545
@@ -1739,7 +1739,7 @@ regions:
   textureIndex: 0
   x: 320
   y: 1497
-- name: assets/textures-tokens/architecture_elf_tower_short_4.png
+- name: assets/textures-map-tokens/architecture_elf_tower_short_4.png
   offsetX: 65
   offsetY: 254
   originalHeight: 545
@@ -1749,7 +1749,7 @@ regions:
   textureIndex: 0
   x: 3594
   y: 2169
-- name: assets/textures-tokens/architecture_dwarf_house_horizontal_tall_1.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_horizontal_tall_1.png
   offsetX: 25
   offsetY: 216
   originalHeight: 445
@@ -1759,7 +1759,7 @@ regions:
   textureIndex: 0
   x: 2
   y: 3104
-- name: assets/textures-tokens/architecture_elf_house_horizontal_tall_1.png
+- name: assets/textures-map-tokens/architecture_elf_house_horizontal_tall_1.png
   offsetX: 49
   offsetY: 204
   originalHeight: 445
@@ -1769,7 +1769,7 @@ regions:
   textureIndex: 0
   x: 3549
   y: 2559
-- name: assets/textures-tokens/architecture_dwarf_tower_short_5.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_short_5.png
   offsetX: 47
   offsetY: 194
   originalHeight: 445
@@ -1779,7 +1779,7 @@ regions:
   textureIndex: 0
   x: 2181
   y: 2552
-- name: assets/textures-tokens/architecture_dwarf_house_horizontal_tall_7.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_horizontal_tall_7.png
   offsetX: 14
   offsetY: 216
   originalHeight: 445
@@ -1789,7 +1789,7 @@ regions:
   textureIndex: 0
   x: 968
   y: 3103
-- name: assets/textures-tokens/decorations_astral_moon_1.png
+- name: assets/textures-map-tokens/decorations_astral_moon_1.png
   offsetX: 0
   offsetY: 0
   originalHeight: 139
@@ -1799,7 +1799,7 @@ regions:
   textureIndex: 0
   x: 2137
   y: 2718
-- name: assets/textures-tokens/architecture_elf_tower_tall_6.png
+- name: assets/textures-map-tokens/architecture_elf_tower_tall_6.png
   offsetX: 71
   offsetY: 253
   originalHeight: 545
@@ -1809,7 +1809,7 @@ regions:
   textureIndex: 0
   x: 2014
   y: 1938
-- name: assets/textures-tokens/architecture_human_house_horizontal_tall_3.png
+- name: assets/textures-map-tokens/architecture_human_house_horizontal_tall_3.png
   offsetX: 54
   offsetY: 218
   originalHeight: 445
@@ -1819,7 +1819,7 @@ regions:
   textureIndex: 0
   x: 3911
   y: 2716
-- name: assets/textures-tokens/nature_tree_conifer_0.png
+- name: assets/textures-map-tokens/nature_tree_conifer_0.png
   offsetX: 92
   offsetY: 251
   originalHeight: 512
@@ -1829,7 +1829,7 @@ regions:
   textureIndex: 0
   x: 690
   y: 2376
-- name: assets/textures-tokens/nature_tree_conifer_3.png
+- name: assets/textures-map-tokens/nature_tree_conifer_3.png
   offsetX: 86
   offsetY: 251
   originalHeight: 512
@@ -1839,7 +1839,7 @@ regions:
   textureIndex: 0
   x: 796
   y: 2376
-- name: assets/textures-tokens/architecture_dwarf_house_horizontal_tall_4.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_horizontal_tall_4.png
   offsetX: 25
   offsetY: 216
   originalHeight: 445
@@ -1849,7 +1849,7 @@ regions:
   textureIndex: 0
   x: 667
   y: 2988
-- name: assets/textures-tokens/nature_tree_blue_trunk_4.png
+- name: assets/textures-map-tokens/nature_tree_blue_trunk_4.png
   offsetX: 120
   offsetY: 339
   originalHeight: 712
@@ -1859,7 +1859,7 @@ regions:
   textureIndex: 0
   x: 2007
   y: 2718
-- name: assets/textures-tokens/nature_tree_blue_trunk_5.png
+- name: assets/textures-map-tokens/nature_tree_blue_trunk_5.png
   offsetX: 115
   offsetY: 339
   originalHeight: 712
@@ -1869,7 +1869,7 @@ regions:
   textureIndex: 0
   x: 727
   y: 2718
-- name: assets/textures-tokens/architecture_elf_house_horizontal_short_4.png
+- name: assets/textures-map-tokens/architecture_elf_house_horizontal_short_4.png
   offsetX: 28
   offsetY: 204
   originalHeight: 445
@@ -1879,7 +1879,7 @@ regions:
   textureIndex: 0
   x: 2349
   y: 3206
-- name: assets/textures-tokens/architecture_human_tower_short_3.png
+- name: assets/textures-map-tokens/architecture_human_tower_short_3.png
   offsetX: 67
   offsetY: 256
   originalHeight: 545
@@ -1889,7 +1889,7 @@ regions:
   textureIndex: 0
   x: 1861
   y: 2167
-- name: assets/textures-tokens/architecture_elf_house_horizontal_tall_4.png
+- name: assets/textures-map-tokens/architecture_elf_house_horizontal_tall_4.png
   offsetX: 30
   offsetY: 203
   originalHeight: 445
@@ -1899,7 +1899,7 @@ regions:
   textureIndex: 0
   x: 2102
   y: 3103
-- name: assets/textures-tokens/nature_tree_regular_2.png
+- name: assets/textures-map-tokens/nature_tree_regular_2.png
   offsetX: 59
   offsetY: 250
   originalHeight: 512
@@ -1909,7 +1909,7 @@ regions:
   textureIndex: 0
   x: 3111
   y: 2854
-- name: assets/textures-tokens/nature_tree_blue_trunk_3.png
+- name: assets/textures-map-tokens/nature_tree_blue_trunk_3.png
   offsetX: 120
   offsetY: 343
   originalHeight: 712
@@ -1919,7 +1919,7 @@ regions:
   textureIndex: 0
   x: 2866
   y: 2718
-- name: assets/textures-tokens/architecture_elf_house_horizontal_tall_2.png
+- name: assets/textures-map-tokens/architecture_elf_house_horizontal_tall_2.png
   offsetX: 21
   offsetY: 204
   originalHeight: 445
@@ -1929,7 +1929,7 @@ regions:
   textureIndex: 0
   x: 398
   y: 3102
-- name: assets/textures-tokens/architecture_elf_tower_short_5.png
+- name: assets/textures-map-tokens/architecture_elf_tower_short_5.png
   offsetX: 64
   offsetY: 253
   originalHeight: 545
@@ -1939,7 +1939,7 @@ regions:
   textureIndex: 0
   x: 3257
   y: 2374
-- name: assets/textures-tokens/nature_tree_regular_0.png
+- name: assets/textures-map-tokens/nature_tree_regular_0.png
   offsetX: 66
   offsetY: 251
   originalHeight: 512
@@ -1949,7 +1949,7 @@ regions:
   textureIndex: 0
   x: 3759
   y: 2718
-- name: assets/textures-tokens/architecture_elf_tower_tall_5.png
+- name: assets/textures-map-tokens/architecture_elf_tower_tall_5.png
   offsetX: 76
   offsetY: 255
   originalHeight: 545
@@ -1959,7 +1959,7 @@ regions:
   textureIndex: 0
   x: 4020
   y: 1683
-- name: assets/textures-tokens/architecture_human_house_horizontal_short_5.png
+- name: assets/textures-map-tokens/architecture_human_house_horizontal_short_5.png
   offsetX: 52
   offsetY: 218
   originalHeight: 445
@@ -1969,7 +1969,7 @@ regions:
   textureIndex: 0
   x: 2665
   y: 2719
-- name: assets/textures-tokens/architecture_human_tower_tall_11.png
+- name: assets/textures-map-tokens/architecture_human_tower_tall_11.png
   offsetX: 75
   offsetY: 263
   originalHeight: 545
@@ -1979,7 +1979,7 @@ regions:
   textureIndex: 0
   x: 1072
   y: 1437
-- name: assets/textures-tokens/architecture_human_tower_short_4.png
+- name: assets/textures-map-tokens/architecture_human_tower_short_4.png
   offsetX: 62
   offsetY: 217
   originalHeight: 445
@@ -1989,7 +1989,7 @@ regions:
   textureIndex: 0
   x: 1632
   y: 2365
-- name: assets/textures-tokens/nature_tree_regular_5.png
+- name: assets/textures-map-tokens/nature_tree_regular_5.png
   offsetX: 64
   offsetY: 254
   originalHeight: 512
@@ -1999,7 +1999,7 @@ regions:
   textureIndex: 0
   x: 857
   y: 2720
-- name: assets/textures-tokens/architecture_human_tower_short_1.png
+- name: assets/textures-map-tokens/architecture_human_tower_short_1.png
   offsetX: 65
   offsetY: 215
   originalHeight: 445
@@ -2009,7 +2009,7 @@ regions:
   textureIndex: 0
   x: 242
   y: 2196
-- name: assets/textures-tokens/architecture_dwarf_house_horizontal_tall_2.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_horizontal_tall_2.png
   offsetX: 33
   offsetY: 216
   originalHeight: 445
@@ -2019,7 +2019,7 @@ regions:
   textureIndex: 0
   x: 1643
   y: 3104
-- name: assets/textures-tokens/architecture_elf_house_horizontal_tall_5.png
+- name: assets/textures-map-tokens/architecture_elf_house_horizontal_tall_5.png
   offsetX: 35
   offsetY: 201
   originalHeight: 445
@@ -2029,7 +2029,7 @@ regions:
   textureIndex: 0
   x: 409
   y: 2987
-- name: assets/textures-tokens/architecture_dwarf_house_horizontal_short_3.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_horizontal_short_3.png
   offsetX: 21
   offsetY: 215
   originalHeight: 445
@@ -2039,7 +2039,7 @@ regions:
   textureIndex: 0
   x: 2553
   y: 3103
-- name: assets/textures-tokens/architecture_dwarf_tower_tall_1.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_tall_1.png
   offsetX: 71
   offsetY: 203
   originalHeight: 445
@@ -2049,7 +2049,7 @@ regions:
   textureIndex: 0
   x: 2332
   y: 2166
-- name: assets/textures-tokens/architecture_elf_tower_short_0.png
+- name: assets/textures-map-tokens/architecture_elf_tower_short_0.png
   offsetX: 55
   offsetY: 210
   originalHeight: 445
@@ -2059,7 +2059,7 @@ regions:
   textureIndex: 0
   x: 3344
   y: 2716
-- name: assets/textures-tokens/architecture_dwarf_tower_tall_2.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_tall_2.png
   offsetX: 71
   offsetY: 203
   originalHeight: 445
@@ -2069,7 +2069,7 @@ regions:
   textureIndex: 0
   x: 3964
   y: 2167
-- name: assets/textures-tokens/nature_tree_broadleaf_trunk_4.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_trunk_4.png
   offsetX: 68
   offsetY: 243
   originalHeight: 512
@@ -2079,7 +2079,7 @@ regions:
   textureIndex: 0
   x: 2154
   y: 2984
-- name: assets/textures-tokens/prop_architecture_branching_trunk.png
+- name: assets/textures-map-tokens/prop_architecture_branching_trunk.png
   offsetX: 77
   offsetY: 205
   originalHeight: 445
@@ -2089,7 +2089,7 @@ regions:
   textureIndex: 0
   x: 1729
   y: 2380
-- name: assets/textures-tokens/architecture_elf_tower_short_10.png
+- name: assets/textures-map-tokens/architecture_elf_tower_short_10.png
   offsetX: 55
   offsetY: 255
   originalHeight: 545
@@ -2099,7 +2099,7 @@ regions:
   textureIndex: 0
   x: 404
   y: 2549
-- name: assets/textures-tokens/nature_tree_broadleaf_fruits_green.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_fruits_green.png
   offsetX: 66
   offsetY: 282
   originalHeight: 512
@@ -2109,7 +2109,7 @@ regions:
   textureIndex: 0
   x: 244
   y: 3102
-- name: assets/textures-tokens/nature_tree_broadleaf_fruits_orange.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_fruits_orange.png
   offsetX: 66
   offsetY: 282
   originalHeight: 512
@@ -2119,7 +2119,7 @@ regions:
   textureIndex: 0
   x: 3795
   y: 3101
-- name: assets/textures-tokens/nature_tree_broadleaf_fruits_red.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_fruits_red.png
   offsetX: 66
   offsetY: 282
   originalHeight: 512
@@ -2129,7 +2129,7 @@ regions:
   textureIndex: 0
   x: 3340
   y: 3101
-- name: assets/textures-tokens/nature_tree_broadleaf_trunk_3.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_trunk_3.png
   offsetX: 75
   offsetY: 243
   originalHeight: 512
@@ -2139,7 +2139,7 @@ regions:
   textureIndex: 0
   x: 2853
   y: 2859
-- name: assets/textures-tokens/architecture_elf_tower_tall_4.png
+- name: assets/textures-map-tokens/architecture_elf_tower_tall_4.png
   offsetX: 79
   offsetY: 255
   originalHeight: 545
@@ -2149,7 +2149,7 @@ regions:
   textureIndex: 0
   x: 2
   y: 1750
-- name: assets/textures-tokens/architecture_human_house_horizontal_short_0.png
+- name: assets/textures-map-tokens/architecture_human_house_horizontal_short_0.png
   offsetX: 34
   offsetY: 217
   originalHeight: 445
@@ -2159,7 +2159,7 @@ regions:
   textureIndex: 0
   x: 1420
   y: 3098
-- name: assets/textures-tokens/architecture_human_house_horizontal_short_3.png
+- name: assets/textures-map-tokens/architecture_human_house_horizontal_short_3.png
   offsetX: 53
   offsetY: 218
   originalHeight: 445
@@ -2169,7 +2169,7 @@ regions:
   textureIndex: 0
   x: 3885
   y: 2864
-- name: assets/textures-tokens/nature_tree_conifer_4.png
+- name: assets/textures-map-tokens/nature_tree_conifer_4.png
   offsetX: 86
   offsetY: 249
   originalHeight: 512
@@ -2179,7 +2179,7 @@ regions:
   textureIndex: 0
   x: 3457
   y: 2716
-- name: assets/textures-tokens/architecture_human_house_horizontal_tall_6.png
+- name: assets/textures-map-tokens/architecture_human_house_horizontal_tall_6.png
   offsetX: 34
   offsetY: 217
   originalHeight: 445
@@ -2189,7 +2189,7 @@ regions:
   textureIndex: 0
   x: 1274
   y: 3098
-- name: assets/textures-tokens/nature_tree_broadleaf_trunk_0.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_trunk_0.png
   offsetX: 80
   offsetY: 249
   originalHeight: 512
@@ -2199,7 +2199,7 @@ regions:
   textureIndex: 0
   x: 3759
   y: 2859
-- name: assets/textures-tokens/architecture_elf_house_horizontal_tall_0.png
+- name: assets/textures-map-tokens/architecture_elf_house_horizontal_tall_0.png
   offsetX: 27
   offsetY: 205
   originalHeight: 445
@@ -2209,7 +2209,7 @@ regions:
   textureIndex: 0
   x: 1956
   y: 3099
-- name: assets/textures-tokens/decorations_plant_fruit_0.png
+- name: assets/textures-map-tokens/decorations_plant_fruit_0.png
   offsetX: 22
   offsetY: 16
   originalHeight: 161
@@ -2219,7 +2219,7 @@ regions:
   textureIndex: 0
   x: 435
   y: 2854
-- name: assets/textures-tokens/nature_tree_conifer_1.png
+- name: assets/textures-map-tokens/nature_tree_conifer_1.png
   offsetX: 92
   offsetY: 251
   originalHeight: 512
@@ -2229,7 +2229,7 @@ regions:
   textureIndex: 0
   x: 3563
   y: 2716
-- name: assets/textures-tokens/nature_tree_broadleaf_trunk_5.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_trunk_5.png
   offsetX: 80
   offsetY: 243
   originalHeight: 512
@@ -2239,7 +2239,7 @@ regions:
   textureIndex: 0
   x: 1595
   y: 2858
-- name: assets/textures-tokens/architecture_dwarf_tower_short_6.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_short_6.png
   offsetX: 56
   offsetY: 194
   originalHeight: 445
@@ -2249,7 +2249,7 @@ regions:
   textureIndex: 0
   x: 1678
   y: 2719
-- name: assets/textures-tokens/architecture_human_house_diagonal_tall_3.png
+- name: assets/textures-map-tokens/architecture_human_house_diagonal_tall_3.png
   offsetX: 53
   offsetY: 189
   originalHeight: 445
@@ -2259,7 +2259,7 @@ regions:
   textureIndex: 0
   x: 1582
   y: 2985
-- name: assets/textures-tokens/architecture_human_house_diagonal_tall_4.png
+- name: assets/textures-map-tokens/architecture_human_house_diagonal_tall_4.png
   offsetX: 53
   offsetY: 189
   originalHeight: 445
@@ -2269,7 +2269,7 @@ regions:
   textureIndex: 0
   x: 2292
   y: 2984
-- name: assets/textures-tokens/architecture_human_house_diagonal_tall_5.png
+- name: assets/textures-map-tokens/architecture_human_house_diagonal_tall_5.png
   offsetX: 53
   offsetY: 189
   originalHeight: 445
@@ -2279,7 +2279,7 @@ regions:
   textureIndex: 0
   x: 2648
   y: 2985
-- name: assets/textures-tokens/architecture_human_tower_short_5.png
+- name: assets/textures-map-tokens/architecture_human_tower_short_5.png
   offsetX: 61
   offsetY: 217
   originalHeight: 445
@@ -2289,7 +2289,7 @@ regions:
   textureIndex: 0
   x: 3673
   y: 2559
-- name: assets/textures-tokens/nature_tree_high_fruits_green.png
+- name: assets/textures-map-tokens/nature_tree_high_fruits_green.png
   offsetX: 29
   offsetY: 393
   originalHeight: 564
@@ -2299,7 +2299,7 @@ regions:
   textureIndex: 0
   x: 1791
   y: 2719
-- name: assets/textures-tokens/nature_tree_high_fruits_orange.png
+- name: assets/textures-map-tokens/nature_tree_high_fruits_orange.png
   offsetX: 29
   offsetY: 393
   originalHeight: 564
@@ -2309,7 +2309,7 @@ regions:
   textureIndex: 0
   x: 2385
   y: 2719
-- name: assets/textures-tokens/nature_tree_high_fruits_red.png
+- name: assets/textures-map-tokens/nature_tree_high_fruits_red.png
   offsetX: 29
   offsetY: 393
   originalHeight: 564
@@ -2319,7 +2319,7 @@ regions:
   textureIndex: 0
   x: 2272
   y: 2719
-- name: assets/textures-tokens/prop_architecture_wall_short_1.png
+- name: assets/textures-map-tokens/prop_architecture_wall_short_1.png
   offsetX: 77
   offsetY: 209
   originalHeight: 445
@@ -2329,7 +2329,7 @@ regions:
   textureIndex: 0
   x: 3715
   y: 1941
-- name: assets/textures-tokens/nature_tree_regular_1.png
+- name: assets/textures-map-tokens/nature_tree_regular_1.png
   offsetX: 68
   offsetY: 250
   originalHeight: 512
@@ -2339,7 +2339,7 @@ regions:
   textureIndex: 0
   x: 724
   y: 2863
-- name: assets/textures-tokens/architecture_elf_house_horizontal_short_0.png
+- name: assets/textures-map-tokens/architecture_elf_house_horizontal_short_0.png
   offsetX: 35
   offsetY: 202
   originalHeight: 445
@@ -2349,7 +2349,7 @@ regions:
   textureIndex: 0
   x: 225
   y: 3299
-- name: assets/textures-tokens/architecture_elf_house_horizontal_tall_7.png
+- name: assets/textures-map-tokens/architecture_elf_house_horizontal_tall_7.png
   offsetX: 35
   offsetY: 204
   originalHeight: 445
@@ -2359,7 +2359,7 @@ regions:
   textureIndex: 0
   x: 3777
   y: 3300
-- name: assets/textures-tokens/nature_tree_regular_3.png
+- name: assets/textures-map-tokens/nature_tree_regular_3.png
   offsetX: 79
   offsetY: 244
   originalHeight: 512
@@ -2369,7 +2369,7 @@ regions:
   textureIndex: 0
   x: 987
   y: 2720
-- name: assets/textures-tokens/architecture_dwarf_house_diagonal_tall_7.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_diagonal_tall_7.png
   offsetX: 49
   offsetY: 187
   originalHeight: 445
@@ -2379,7 +2379,7 @@ regions:
   textureIndex: 0
   x: 2853
   y: 2985
-- name: assets/textures-tokens/architecture_dwarf_house_horizontal_short_2.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_horizontal_short_2.png
   offsetX: 30
   offsetY: 215
   originalHeight: 445
@@ -2389,7 +2389,7 @@ regions:
   textureIndex: 0
   x: 3777
   y: 3207
-- name: assets/textures-tokens/architecture_human_tower_short_7.png
+- name: assets/textures-map-tokens/architecture_human_tower_short_7.png
   offsetX: 66
   offsetY: 214
   originalHeight: 445
@@ -2399,7 +2399,7 @@ regions:
   textureIndex: 0
   x: 1127
   y: 2555
-- name: assets/textures-tokens/architecture_elf_house_diagonal_tall_2.png
+- name: assets/textures-map-tokens/architecture_elf_house_diagonal_tall_2.png
   offsetX: 55
   offsetY: 189
   originalHeight: 445
@@ -2409,7 +2409,7 @@ regions:
   textureIndex: 0
   x: 1407
   y: 2867
-- name: assets/textures-tokens/architecture_human_house_diagonal_tall_1.png
+- name: assets/textures-map-tokens/architecture_human_house_diagonal_tall_1.png
   offsetX: 55
   offsetY: 189
   originalHeight: 445
@@ -2419,7 +2419,7 @@ regions:
   textureIndex: 0
   x: 122
   y: 2865
-- name: assets/textures-tokens/architecture_human_house_diagonal_tall_2.png
+- name: assets/textures-map-tokens/architecture_human_house_diagonal_tall_2.png
   offsetX: 55
   offsetY: 189
   originalHeight: 445
@@ -2429,7 +2429,7 @@ regions:
   textureIndex: 0
   x: 2
   y: 2865
-- name: assets/textures-tokens/architecture_dwarf_house_diagonal_tall_2.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_diagonal_tall_2.png
   offsetX: 51
   offsetY: 187
   originalHeight: 445
@@ -2439,7 +2439,7 @@ regions:
   textureIndex: 0
   x: 2982
   y: 2869
-- name: assets/textures-tokens/architecture_human_house_diagonal_tall_6.png
+- name: assets/textures-map-tokens/architecture_human_house_diagonal_tall_6.png
   offsetX: 55
   offsetY: 189
   originalHeight: 445
@@ -2449,7 +2449,7 @@ regions:
   textureIndex: 0
   x: 1210
   y: 2868
-- name: assets/textures-tokens/architecture_human_house_diagonal_tall_7.png
+- name: assets/textures-map-tokens/architecture_human_house_diagonal_tall_7.png
   offsetX: 55
   offsetY: 189
   originalHeight: 445
@@ -2459,7 +2459,7 @@ regions:
   textureIndex: 0
   x: 3339
   y: 2867
-- name: assets/textures-tokens/geology_hills_brown_3.png
+- name: assets/textures-map-tokens/geology_hills_brown_3.png
   offsetX: 4
   offsetY: 41
   originalHeight: 128
@@ -2469,7 +2469,7 @@ regions:
   textureIndex: 0
   x: 739
   y: 3385
-- name: assets/textures-tokens/geology_hills_green_3.png
+- name: assets/textures-map-tokens/geology_hills_green_3.png
   offsetX: 4
   offsetY: 41
   originalHeight: 128
@@ -2479,7 +2479,7 @@ regions:
   textureIndex: 0
   x: 1212
   y: 3385
-- name: assets/textures-tokens/architecture_human_tower_short_2.png
+- name: assets/textures-map-tokens/architecture_human_tower_short_2.png
   offsetX: 68
   offsetY: 213
   originalHeight: 445
@@ -2489,7 +2489,7 @@ regions:
   textureIndex: 0
   x: 3953
   y: 2553
-- name: assets/textures-tokens/architecture_elf_house_diagonal_tall_0.png
+- name: assets/textures-map-tokens/architecture_elf_house_diagonal_tall_0.png
   offsetX: 56
   offsetY: 189
   originalHeight: 445
@@ -2499,7 +2499,7 @@ regions:
   textureIndex: 0
   x: 1714
   y: 2986
-- name: assets/textures-tokens/architecture_elf_house_diagonal_tall_1.png
+- name: assets/textures-map-tokens/architecture_elf_house_diagonal_tall_1.png
   offsetX: 55
   offsetY: 189
   originalHeight: 445
@@ -2509,7 +2509,7 @@ regions:
   textureIndex: 0
   x: 847
   y: 2986
-- name: assets/textures-tokens/architecture_elf_house_diagonal_tall_3.png
+- name: assets/textures-map-tokens/architecture_elf_house_diagonal_tall_3.png
   offsetX: 56
   offsetY: 189
   originalHeight: 445
@@ -2519,7 +2519,7 @@ regions:
   textureIndex: 0
   x: 3674
   y: 2985
-- name: assets/textures-tokens/architecture_elf_house_diagonal_tall_4.png
+- name: assets/textures-map-tokens/architecture_elf_house_diagonal_tall_4.png
   offsetX: 55
   offsetY: 189
   originalHeight: 445
@@ -2529,7 +2529,7 @@ regions:
   textureIndex: 0
   x: 123
   y: 2986
-- name: assets/textures-tokens/architecture_elf_house_diagonal_tall_5.png
+- name: assets/textures-map-tokens/architecture_elf_house_diagonal_tall_5.png
   offsetX: 55
   offsetY: 189
   originalHeight: 445
@@ -2539,7 +2539,7 @@ regions:
   textureIndex: 0
   x: 1835
   y: 2986
-- name: assets/textures-tokens/architecture_human_house_diagonal_tall_0.png
+- name: assets/textures-map-tokens/architecture_human_house_diagonal_tall_0.png
   offsetX: 55
   offsetY: 189
   originalHeight: 445
@@ -2549,7 +2549,7 @@ regions:
   textureIndex: 0
   x: 2
   y: 2986
-- name: assets/textures-tokens/architecture_dwarf_house_diagonal_tall_0.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_diagonal_tall_0.png
   offsetX: 49
   offsetY: 187
   originalHeight: 445
@@ -2559,7 +2559,7 @@ regions:
   textureIndex: 0
   x: 3211
   y: 2986
-- name: assets/textures-tokens/architecture_dwarf_house_diagonal_tall_3.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_diagonal_tall_3.png
   offsetX: 49
   offsetY: 187
   originalHeight: 445
@@ -2569,7 +2569,7 @@ regions:
   textureIndex: 0
   x: 3919
   y: 2987
-- name: assets/textures-tokens/architecture_dwarf_house_diagonal_tall_4.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_diagonal_tall_4.png
   offsetX: 49
   offsetY: 187
   originalHeight: 445
@@ -2579,7 +2579,7 @@ regions:
   textureIndex: 0
   x: 3795
   y: 2987
-- name: assets/textures-tokens/architecture_dwarf_house_diagonal_tall_5.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_diagonal_tall_5.png
   offsetX: 49
   offsetY: 187
   originalHeight: 445
@@ -2589,7 +2589,7 @@ regions:
   textureIndex: 0
   x: 3335
   y: 2987
-- name: assets/textures-tokens/architecture_dwarf_house_diagonal_tall_6.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_diagonal_tall_6.png
   offsetX: 49
   offsetY: 187
   originalHeight: 445
@@ -2599,7 +2599,7 @@ regions:
   textureIndex: 0
   x: 3459
   y: 2987
-- name: assets/textures-tokens/architecture_elf_tower_short_8.png
+- name: assets/textures-map-tokens/architecture_elf_tower_short_8.png
   offsetX: 72
   offsetY: 253
   originalHeight: 545
@@ -2609,7 +2609,7 @@ regions:
   textureIndex: 0
   x: 404
   y: 2381
-- name: assets/textures-tokens/architecture_human_tower_tall_9.png
+- name: assets/textures-map-tokens/architecture_human_tower_tall_9.png
   offsetX: 78
   offsetY: 259
   originalHeight: 545
@@ -2619,7 +2619,7 @@ regions:
   textureIndex: 0
   x: 539
   y: 1955
-- name: assets/textures-tokens/architecture_dwarf_tower_tall_5.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_tall_5.png
   offsetX: 74
   offsetY: 206
   originalHeight: 445
@@ -2629,7 +2629,7 @@ regions:
   textureIndex: 0
   x: 3042
   y: 2374
-- name: assets/textures-tokens/architecture_dwarf_house_horizontal_short_1.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_horizontal_short_1.png
   offsetX: 40
   offsetY: 215
   originalHeight: 445
@@ -2639,7 +2639,7 @@ regions:
   textureIndex: 0
   x: 2654
   y: 3302
-- name: assets/textures-tokens/architecture_human_house_horizontal_short_7.png
+- name: assets/textures-map-tokens/architecture_human_house_horizontal_short_7.png
   offsetX: 54
   offsetY: 218
   originalHeight: 445
@@ -2649,7 +2649,7 @@ regions:
   textureIndex: 0
   x: 3211
   y: 3101
-- name: assets/textures-tokens/architecture_dwarf_house_diagonal_tall_1.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_diagonal_tall_1.png
   offsetX: 52
   offsetY: 187
   originalHeight: 445
@@ -2659,7 +2659,7 @@ regions:
   textureIndex: 0
   x: 244
   y: 2988
-- name: assets/textures-tokens/architecture_human_tower_short_8.png
+- name: assets/textures-map-tokens/architecture_human_tower_short_8.png
   offsetX: 69
   offsetY: 214
   originalHeight: 445
@@ -2669,7 +2669,7 @@ regions:
   textureIndex: 0
   x: 179
   y: 2557
-- name: assets/textures-tokens/architecture_dwarf_tower_short_3.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_short_3.png
   offsetX: 70
   offsetY: 203
   originalHeight: 445
@@ -2679,7 +2679,7 @@ regions:
   textureIndex: 0
   x: 264
   y: 2557
-- name: assets/textures-tokens/architecture_dwarf_house_horizontal_short_4.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_horizontal_short_4.png
   offsetX: 38
   offsetY: 214
   originalHeight: 445
@@ -2689,7 +2689,7 @@ regions:
   textureIndex: 0
   x: 2052
   y: 3303
-- name: assets/textures-tokens/architecture_dwarf_tower_short_7.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_short_7.png
   offsetX: 63
   offsetY: 194
   originalHeight: 445
@@ -2699,7 +2699,7 @@ regions:
   textureIndex: 0
   x: 3026
   y: 2713
-- name: assets/textures-tokens/architecture_elf_tower_short_7.png
+- name: assets/textures-map-tokens/architecture_elf_tower_short_7.png
   offsetX: 71
   offsetY: 255
   originalHeight: 545
@@ -2709,7 +2709,7 @@ regions:
   textureIndex: 0
   x: 3026
   y: 2557
-- name: assets/textures-tokens/architecture_dwarf_house_horizontal_tall_0.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_horizontal_tall_0.png
   offsetX: 40
   offsetY: 216
   originalHeight: 445
@@ -2719,7 +2719,7 @@ regions:
   textureIndex: 0
   x: 2961
   y: 3302
-- name: assets/textures-tokens/architecture_elf_tower_short_2.png
+- name: assets/textures-map-tokens/architecture_elf_tower_short_2.png
   offsetX: 72
   offsetY: 253
   originalHeight: 545
@@ -2729,7 +2729,7 @@ regions:
   textureIndex: 0
   x: 3673
   y: 2715
-- name: assets/textures-tokens/architecture_elf_house_horizontal_short_1.png
+- name: assets/textures-map-tokens/architecture_elf_house_horizontal_short_1.png
   offsetX: 34
   offsetY: 204
   originalHeight: 445
@@ -2739,7 +2739,7 @@ regions:
   textureIndex: 0
   x: 561
   y: 3384
-- name: assets/textures-tokens/architecture_dwarf_house_horizontal_short_0.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_horizontal_short_0.png
   offsetX: 40
   offsetY: 215
   originalHeight: 445
@@ -2749,7 +2749,7 @@ regions:
   textureIndex: 0
   x: 397
   y: 3305
-- name: assets/textures-tokens/architecture_elf_tower_short_1.png
+- name: assets/textures-map-tokens/architecture_elf_tower_short_1.png
   offsetX: 68
   offsetY: 209
   originalHeight: 445
@@ -2759,7 +2759,7 @@ regions:
   textureIndex: 0
   x: 349
   y: 2716
-- name: assets/textures-tokens/architecture_elf_house_horizontal_short_5.png
+- name: assets/textures-map-tokens/architecture_elf_house_horizontal_short_5.png
   offsetX: 22
   offsetY: 204
   originalHeight: 445
@@ -2769,7 +2769,7 @@ regions:
   textureIndex: 0
   x: 1777
   y: 3385
-- name: assets/textures-tokens/architecture_dwarf_tower_short_9.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_short_9.png
   offsetX: 63
   offsetY: 194
   originalHeight: 445
@@ -2779,7 +2779,7 @@ regions:
   textureIndex: 0
   x: 264
   y: 2716
-- name: assets/textures-tokens/architecture_dwarf_misc_bridge_0.png
+- name: assets/textures-map-tokens/architecture_dwarf_misc_bridge_0.png
   offsetX: 32
   offsetY: 199
   originalHeight: 445
@@ -2789,7 +2789,7 @@ regions:
   textureIndex: 0
   x: 1886
   y: 3305
-- name: assets/textures-tokens/architecture_elf_misc_bridge_0.png
+- name: assets/textures-map-tokens/architecture_elf_misc_bridge_0.png
   offsetX: 32
   offsetY: 214
   originalHeight: 445
@@ -2799,7 +2799,7 @@ regions:
   textureIndex: 0
   x: 1233
   y: 3305
-- name: assets/textures-tokens/architecture_human_misc_bridge_0.png
+- name: assets/textures-map-tokens/architecture_human_misc_bridge_0.png
   offsetX: 32
   offsetY: 214
   originalHeight: 445
@@ -2809,7 +2809,7 @@ regions:
   textureIndex: 0
   x: 1524
   y: 3305
-- name: assets/textures-tokens/nature_tree_broadleaf_trunk_2.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_trunk_2.png
   offsetX: 86
   offsetY: 248
   originalHeight: 512
@@ -2819,7 +2819,7 @@ regions:
   textureIndex: 0
   x: 3104
   y: 2986
-- name: assets/textures-tokens/architecture_dwarf_tower_short_0.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_short_0.png
   offsetX: 67
   offsetY: 203
   originalHeight: 445
@@ -2829,7 +2829,7 @@ regions:
   textureIndex: 0
   x: 1904
   y: 2719
-- name: assets/textures-tokens/architecture_human_tower_short_0.png
+- name: assets/textures-map-tokens/architecture_human_tower_short_0.png
   offsetX: 69
   offsetY: 213
   originalHeight: 445
@@ -2839,7 +2839,7 @@ regions:
   textureIndex: 0
   x: 2
   y: 2717
-- name: assets/textures-tokens/architecture_human_tower_short_9.png
+- name: assets/textures-map-tokens/architecture_human_tower_short_9.png
   offsetX: 69
   offsetY: 214
   originalHeight: 445
@@ -2849,7 +2849,7 @@ regions:
   textureIndex: 0
   x: 87
   y: 2717
-- name: assets/textures-tokens/prop_architecture_wall_short_0.png
+- name: assets/textures-map-tokens/prop_architecture_wall_short_0.png
   offsetX: 77
   offsetY: 209
   originalHeight: 445
@@ -2859,7 +2859,7 @@ regions:
   textureIndex: 0
   x: 1861
   y: 2376
-- name: assets/textures-tokens/architecture_dwarf_house_diagonal_short_5.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_diagonal_short_5.png
   offsetX: 53
   offsetY: 186
   originalHeight: 445
@@ -2869,7 +2869,7 @@ regions:
   textureIndex: 0
   x: 2837
   y: 3103
-- name: assets/textures-tokens/decorations_plant_fruit_1.png
+- name: assets/textures-map-tokens/decorations_plant_fruit_1.png
   offsetX: 27
   offsetY: 25
   originalHeight: 161
@@ -2879,7 +2879,7 @@ regions:
   textureIndex: 0
   x: 559
   y: 2987
-- name: assets/textures-tokens/nature_tree_cypress_5.png
+- name: assets/textures-map-tokens/nature_tree_cypress_5.png
   offsetX: 108
   offsetY: 249
   originalHeight: 512
@@ -2889,7 +2889,7 @@ regions:
   textureIndex: 0
   x: 4042
   y: 1919
-- name: assets/textures-tokens/architecture_elf_house_diagonal_short_5.png
+- name: assets/textures-map-tokens/architecture_elf_house_diagonal_short_5.png
   offsetX: 56
   offsetY: 189
   originalHeight: 445
@@ -2899,7 +2899,7 @@ regions:
   textureIndex: 0
   x: 824
   y: 3104
-- name: assets/textures-tokens/architecture_dwarf_tower_short_2.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_short_2.png
   offsetX: 68
   offsetY: 201
   originalHeight: 445
@@ -2909,7 +2909,7 @@ regions:
   textureIndex: 0
   x: 172
   y: 2719
-- name: assets/textures-tokens/nature_tree_cypress_0.png
+- name: assets/textures-map-tokens/nature_tree_cypress_0.png
   offsetX: 107
   offsetY: 249
   originalHeight: 512
@@ -2919,7 +2919,7 @@ regions:
   textureIndex: 0
   x: 612
   y: 1953
-- name: assets/textures-tokens/nature_tree_cypress_4.png
+- name: assets/textures-map-tokens/nature_tree_cypress_4.png
   offsetX: 108
   offsetY: 249
   originalHeight: 512
@@ -2929,7 +2929,7 @@ regions:
   textureIndex: 0
   x: 2418
   y: 1932
-- name: assets/textures-tokens/nature_tree_cypress_1.png
+- name: assets/textures-map-tokens/nature_tree_cypress_1.png
   offsetX: 108
   offsetY: 249
   originalHeight: 512
@@ -2939,7 +2939,7 @@ regions:
   textureIndex: 0
   x: 2099
   y: 1938
-- name: assets/textures-tokens/architecture_elf_tower_short_6.png
+- name: assets/textures-map-tokens/architecture_elf_tower_short_6.png
   offsetX: 78
   offsetY: 255
   originalHeight: 545
@@ -2949,7 +2949,7 @@ regions:
   textureIndex: 0
   x: 1932
   y: 2376
-- name: assets/textures-tokens/nature_tree_conifer_5.png
+- name: assets/textures-map-tokens/nature_tree_conifer_5.png
   offsetX: 89
   offsetY: 266
   originalHeight: 512
@@ -2959,7 +2959,7 @@ regions:
   textureIndex: 0
   x: 1111
   y: 2857
-- name: assets/textures-tokens/architecture_dwarf_house_diagonal_short_1.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_diagonal_short_1.png
   offsetX: 50
   offsetY: 186
   originalHeight: 445
@@ -2969,7 +2969,7 @@ regions:
   textureIndex: 0
   x: 2
   y: 3207
-- name: assets/textures-tokens/architecture_dwarf_house_diagonal_short_3.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_diagonal_short_3.png
   offsetX: 50
   offsetY: 186
   originalHeight: 445
@@ -2979,7 +2979,7 @@ regions:
   textureIndex: 0
   x: 2837
   y: 3206
-- name: assets/textures-tokens/architecture_dwarf_house_diagonal_short_6.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_diagonal_short_6.png
   offsetX: 50
   offsetY: 186
   originalHeight: 445
@@ -2989,7 +2989,7 @@ regions:
   textureIndex: 0
   x: 3551
   y: 3206
-- name: assets/textures-tokens/architecture_dwarf_house_diagonal_short_7.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_diagonal_short_7.png
   offsetX: 50
   offsetY: 186
   originalHeight: 445
@@ -2999,7 +2999,7 @@ regions:
   textureIndex: 0
   x: 1420
   y: 3206
-- name: assets/textures-tokens/nature_tree_conifer_2.png
+- name: assets/textures-map-tokens/nature_tree_conifer_2.png
   offsetX: 96
   offsetY: 266
   originalHeight: 512
@@ -3009,7 +3009,7 @@ regions:
   textureIndex: 0
   x: 2154
   y: 2861
-- name: assets/textures-tokens/architecture_dwarf_house_diagonal_short_2.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_diagonal_short_2.png
   offsetX: 51
   offsetY: 186
   originalHeight: 445
@@ -3019,7 +3019,7 @@ regions:
   textureIndex: 0
   x: 521
   y: 3207
-- name: assets/textures-tokens/architecture_dwarf_house_diagonal_short_8.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_diagonal_short_8.png
   offsetX: 51
   offsetY: 186
   originalHeight: 445
@@ -3029,7 +3029,7 @@ regions:
   textureIndex: 0
   x: 398
   y: 3207
-- name: assets/textures-tokens/architecture_human_house_diagonal_short_3.png
+- name: assets/textures-map-tokens/architecture_human_house_diagonal_short_3.png
   offsetX: 51
   offsetY: 196
   originalHeight: 445
@@ -3039,7 +3039,7 @@ regions:
   textureIndex: 0
   x: 1811
   y: 3104
-- name: assets/textures-tokens/nature_tree_cypress_3.png
+- name: assets/textures-map-tokens/nature_tree_cypress_3.png
   offsetX: 108
   offsetY: 249
   originalHeight: 512
@@ -3049,7 +3049,7 @@ regions:
   textureIndex: 0
   x: 669
   y: 1953
-- name: assets/textures-tokens/architecture_elf_house_diagonal_short_2.png
+- name: assets/textures-map-tokens/architecture_elf_house_diagonal_short_2.png
   offsetX: 55
   offsetY: 189
   originalHeight: 445
@@ -3059,7 +3059,7 @@ regions:
   textureIndex: 0
   x: 1811
   y: 3203
-- name: assets/textures-tokens/architecture_human_house_diagonal_short_1.png
+- name: assets/textures-map-tokens/architecture_human_house_diagonal_short_1.png
   offsetX: 51
   offsetY: 197
   originalHeight: 445
@@ -3069,7 +3069,7 @@ regions:
   textureIndex: 0
   x: 3077
   y: 3203
-- name: assets/textures-tokens/architecture_human_house_diagonal_short_2.png
+- name: assets/textures-map-tokens/architecture_human_house_diagonal_short_2.png
   offsetX: 51
   offsetY: 197
   originalHeight: 445
@@ -3079,7 +3079,7 @@ regions:
   textureIndex: 0
   x: 3077
   y: 3104
-- name: assets/textures-tokens/architecture_human_house_diagonal_short_6.png
+- name: assets/textures-map-tokens/architecture_human_house_diagonal_short_6.png
   offsetX: 51
   offsetY: 197
   originalHeight: 445
@@ -3089,7 +3089,7 @@ regions:
   textureIndex: 0
   x: 824
   y: 3205
-- name: assets/textures-tokens/architecture_dwarf_house_diagonal_short_0.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_diagonal_short_0.png
   offsetX: 53
   offsetY: 186
   originalHeight: 445
@@ -3099,7 +3099,7 @@ regions:
   textureIndex: 0
   x: 1544
   y: 3207
-- name: assets/textures-tokens/architecture_dwarf_house_diagonal_short_4.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_diagonal_short_4.png
   offsetX: 53
   offsetY: 186
   originalHeight: 445
@@ -3109,7 +3109,7 @@ regions:
   textureIndex: 0
   x: 1274
   y: 3207
-- name: assets/textures-tokens/architecture_human_house_diagonal_short_0.png
+- name: assets/textures-map-tokens/architecture_human_house_diagonal_short_0.png
   offsetX: 51
   offsetY: 197
   originalHeight: 445
@@ -3119,7 +3119,7 @@ regions:
   textureIndex: 0
   x: 944
   y: 3207
-- name: assets/textures-tokens/architecture_human_house_diagonal_short_4.png
+- name: assets/textures-map-tokens/architecture_human_house_diagonal_short_4.png
   offsetX: 51
   offsetY: 197
   originalHeight: 445
@@ -3129,7 +3129,7 @@ regions:
   textureIndex: 0
   x: 1931
   y: 3207
-- name: assets/textures-tokens/architecture_human_house_diagonal_short_5.png
+- name: assets/textures-map-tokens/architecture_human_house_diagonal_short_5.png
   offsetX: 51
   offsetY: 197
   originalHeight: 445
@@ -3139,7 +3139,7 @@ regions:
   textureIndex: 0
   x: 1665
   y: 3207
-- name: assets/textures-tokens/architecture_dwarf_tower_short_8.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_short_8.png
   offsetX: 63
   offsetY: 194
   originalHeight: 445
@@ -3149,7 +3149,7 @@ regions:
   textureIndex: 0
   x: 2498
   y: 2719
-- name: assets/textures-tokens/architecture_elf_house_diagonal_short_0.png
+- name: assets/textures-map-tokens/architecture_elf_house_diagonal_short_0.png
   offsetX: 55
   offsetY: 189
   originalHeight: 445
@@ -3159,7 +3159,7 @@ regions:
   textureIndex: 0
   x: 3340
   y: 3207
-- name: assets/textures-tokens/architecture_elf_house_diagonal_short_1.png
+- name: assets/textures-map-tokens/architecture_elf_house_diagonal_short_1.png
   offsetX: 56
   offsetY: 189
   originalHeight: 445
@@ -3169,7 +3169,7 @@ regions:
   textureIndex: 0
   x: 2173
   y: 3207
-- name: assets/textures-tokens/architecture_elf_house_diagonal_short_3.png
+- name: assets/textures-map-tokens/architecture_elf_house_diagonal_short_3.png
   offsetX: 56
   offsetY: 189
   originalHeight: 445
@@ -3179,7 +3179,7 @@ regions:
   textureIndex: 0
   x: 2533
   y: 3207
-- name: assets/textures-tokens/architecture_elf_house_diagonal_short_4.png
+- name: assets/textures-map-tokens/architecture_elf_house_diagonal_short_4.png
   offsetX: 56
   offsetY: 189
   originalHeight: 445
@@ -3189,7 +3189,7 @@ regions:
   textureIndex: 0
   x: 2052
   y: 3207
-- name: assets/textures-tokens/architecture_human_house_horizontal_tall_1.png
+- name: assets/textures-map-tokens/architecture_human_house_horizontal_tall_1.png
   offsetX: 40
   offsetY: 218
   originalHeight: 445
@@ -3199,7 +3199,7 @@ regions:
   textureIndex: 0
   x: 801
   y: 3304
-- name: assets/textures-tokens/architecture_elf_tower_short_11.png
+- name: assets/textures-map-tokens/architecture_elf_tower_short_11.png
   offsetX: 79
   offsetY: 253
   originalHeight: 545
@@ -3209,7 +3209,7 @@ regions:
   textureIndex: 0
   x: 1937
   y: 2553
-- name: assets/textures-tokens/architecture_dwarf_misc_altar_0.png
+- name: assets/textures-map-tokens/architecture_dwarf_misc_altar_0.png
   offsetX: 71
   offsetY: 192
   originalHeight: 445
@@ -3219,7 +3219,7 @@ regions:
   textureIndex: 0
   x: 1595
   y: 2719
-- name: assets/textures-tokens/nature_tree_regular_4.png
+- name: assets/textures-map-tokens/nature_tree_regular_4.png
   offsetX: 81
   offsetY: 253
   originalHeight: 512
@@ -3229,7 +3229,7 @@ regions:
   textureIndex: 0
   x: 1351
   y: 2988
-- name: assets/textures-tokens/nature_tree_cypress_2.png
+- name: assets/textures-map-tokens/nature_tree_cypress_2.png
   offsetX: 109
   offsetY: 249
   originalHeight: 512
@@ -3239,7 +3239,7 @@ regions:
   textureIndex: 0
   x: 2474
   y: 1938
-- name: assets/textures-tokens/architecture_dwarf_tower_short_4.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_short_4.png
   offsetX: 71
   offsetY: 202
   originalHeight: 445
@@ -3249,7 +3249,7 @@ regions:
   textureIndex: 0
   x: 2583
   y: 2719
-- name: assets/textures-tokens/geology_hills_brown_1.png
+- name: assets/textures-map-tokens/geology_hills_brown_1.png
   offsetX: 5
   offsetY: 51
   originalHeight: 128
@@ -3259,7 +3259,7 @@ regions:
   textureIndex: 0
   x: 534
   y: 3458
-- name: assets/textures-tokens/geology_hills_green_1.png
+- name: assets/textures-map-tokens/geology_hills_green_1.png
   offsetX: 5
   offsetY: 51
   originalHeight: 128
@@ -3269,7 +3269,7 @@ regions:
   textureIndex: 0
   x: 3461
   y: 3457
-- name: assets/textures-tokens/prop_architecture_windmill_4.png
+- name: assets/textures-map-tokens/prop_architecture_windmill_4.png
   offsetX: 4
   offsetY: 53
   originalHeight: 158
@@ -3279,7 +3279,7 @@ regions:
   textureIndex: 0
   x: 2977
   y: 3098
-- name: assets/textures-tokens/prop_architecture_windmill_5.png
+- name: assets/textures-map-tokens/prop_architecture_windmill_5.png
   offsetX: 4
   offsetY: 52
   originalHeight: 158
@@ -3289,7 +3289,7 @@ regions:
   textureIndex: 0
   x: 667
   y: 3100
-- name: assets/textures-tokens/nature_tree_broadleaf_trunk_1.png
+- name: assets/textures-map-tokens/nature_tree_broadleaf_trunk_1.png
   offsetX: 91
   offsetY: 248
   originalHeight: 512
@@ -3299,7 +3299,7 @@ regions:
   textureIndex: 0
   x: 1454
   y: 2988
-- name: assets/textures-tokens/architecture_dwarf_tower_short_1.png
+- name: assets/textures-map-tokens/architecture_dwarf_tower_short_1.png
   offsetX: 71
   offsetY: 203
   originalHeight: 445
@@ -3309,7 +3309,7 @@ regions:
   textureIndex: 0
   x: 968
   y: 2855
-- name: assets/textures-tokens/architecture_dwarf_house_horizontal_short_5.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_horizontal_short_5.png
   offsetX: 41
   offsetY: 215
   originalHeight: 445
@@ -3319,7 +3319,7 @@ regions:
   textureIndex: 0
   x: 2499
   y: 3384
-- name: assets/textures-tokens/nature_tree_bush_0.png
+- name: assets/textures-map-tokens/nature_tree_bush_0.png
   offsetX: 84
   offsetY: 232
   originalHeight: 512
@@ -3329,7 +3329,7 @@ regions:
   textureIndex: 0
   x: 2961
   y: 3206
-- name: assets/textures-tokens/architecture_human_house_horizontal_tall_0.png
+- name: assets/textures-map-tokens/architecture_human_house_horizontal_tall_0.png
   offsetX: 54
   offsetY: 218
   originalHeight: 445
@@ -3339,7 +3339,7 @@ regions:
   textureIndex: 0
   x: 2818
   y: 3304
-- name: assets/textures-tokens/architecture_human_house_horizontal_tall_7.png
+- name: assets/textures-map-tokens/architecture_human_house_horizontal_tall_7.png
   offsetX: 54
   offsetY: 218
   originalHeight: 445
@@ -3349,7 +3349,7 @@ regions:
   textureIndex: 0
   x: 1395
   y: 3304
-- name: assets/textures-tokens/prop_architecture_windmill_1.png
+- name: assets/textures-map-tokens/prop_architecture_windmill_1.png
   offsetX: 4
   offsetY: 50
   originalHeight: 158
@@ -3359,7 +3359,7 @@ regions:
   textureIndex: 0
   x: 2977
   y: 2988
-- name: assets/textures-tokens/geology_hills_brown_0.png
+- name: assets/textures-map-tokens/geology_hills_brown_0.png
   offsetX: 27
   offsetY: 59
   originalHeight: 128
@@ -3369,7 +3369,7 @@ regions:
   textureIndex: 0
   x: 1990
   y: 3454
-- name: assets/textures-tokens/geology_hills_green_0.png
+- name: assets/textures-map-tokens/geology_hills_green_0.png
   offsetX: 27
   offsetY: 59
   originalHeight: 128
@@ -3379,7 +3379,7 @@ regions:
   textureIndex: 0
   x: 2897
   y: 3455
-- name: assets/textures-tokens/architecture_elf_tower_short_9.png
+- name: assets/textures-map-tokens/architecture_elf_tower_short_9.png
   offsetX: 78
   offsetY: 255
   originalHeight: 545
@@ -3389,7 +3389,7 @@ regions:
   textureIndex: 0
   x: 1127
   y: 2717
-- name: assets/textures-tokens/nature_tree_bush_3.png
+- name: assets/textures-map-tokens/nature_tree_bush_3.png
   offsetX: 88
   offsetY: 237
   originalHeight: 512
@@ -3399,7 +3399,7 @@ regions:
   textureIndex: 0
   x: 3675
   y: 3206
-- name: assets/textures-tokens/prop_farmland_boxes_4.png
+- name: assets/textures-map-tokens/prop_farmland_boxes_4.png
   offsetX: 18
   offsetY: 20
   originalHeight: 128
@@ -3409,7 +3409,7 @@ regions:
   textureIndex: 0
   x: 126
   y: 3207
-- name: assets/textures-tokens/nature_tree_bush_1.png
+- name: assets/textures-map-tokens/nature_tree_bush_1.png
   offsetX: 78
   offsetY: 244
   originalHeight: 512
@@ -3419,7 +3419,7 @@ regions:
   textureIndex: 0
   x: 1139
   y: 3208
-- name: assets/textures-tokens/nature_tree_bush_2.png
+- name: assets/textures-map-tokens/nature_tree_bush_2.png
   offsetX: 82
   offsetY: 245
   originalHeight: 512
@@ -3429,7 +3429,7 @@ regions:
   textureIndex: 0
   x: 3197
   y: 3208
-- name: assets/textures-tokens/nature_tree_bush_4.png
+- name: assets/textures-map-tokens/nature_tree_bush_4.png
   offsetX: 88
   offsetY: 235
   originalHeight: 512
@@ -3439,7 +3439,7 @@ regions:
   textureIndex: 0
   x: 644
   y: 3298
-- name: assets/textures-tokens/geology_hills_brown_4.png
+- name: assets/textures-map-tokens/geology_hills_brown_4.png
   offsetX: 30
   offsetY: 57
   originalHeight: 128
@@ -3449,7 +3449,7 @@ regions:
   textureIndex: 0
   x: 2395
   y: 3457
-- name: assets/textures-tokens/geology_hills_green_4.png
+- name: assets/textures-map-tokens/geology_hills_green_4.png
   offsetX: 30
   offsetY: 57
   originalHeight: 128
@@ -3459,7 +3459,7 @@ regions:
   textureIndex: 0
   x: 3304
   y: 3457
-- name: assets/textures-tokens/nature_tree_bush_5.png
+- name: assets/textures-map-tokens/nature_tree_bush_5.png
   offsetX: 84
   offsetY: 242
   originalHeight: 512
@@ -3469,7 +3469,7 @@ regions:
   textureIndex: 0
   x: 225
   y: 3208
-- name: assets/textures-tokens/prop_architecture_windmill_0.png
+- name: assets/textures-map-tokens/prop_architecture_windmill_0.png
   offsetX: 4
   offsetY: 54
   originalHeight: 158
@@ -3479,7 +3479,7 @@ regions:
   textureIndex: 0
   x: 3675
   y: 3302
-- name: assets/textures-tokens/prop_farmland_hut_1.png
+- name: assets/textures-map-tokens/prop_farmland_hut_1.png
   offsetX: 39
   offsetY: 196
   originalHeight: 445
@@ -3489,7 +3489,7 @@ regions:
   textureIndex: 0
   x: 1786
   y: 3302
-- name: assets/textures-tokens/prop_architecture_windmill_2.png
+- name: assets/textures-map-tokens/prop_architecture_windmill_2.png
   offsetX: 4
   offsetY: 50
   originalHeight: 158
@@ -3499,7 +3499,7 @@ regions:
   textureIndex: 0
   x: 3197
   y: 3296
-- name: assets/textures-tokens/prop_architecture_windmill_3.png
+- name: assets/textures-map-tokens/prop_architecture_windmill_3.png
   offsetX: 4
   offsetY: 50
   originalHeight: 158
@@ -3509,7 +3509,7 @@ regions:
   textureIndex: 0
   x: 1139
   y: 3296
-- name: assets/textures-tokens/nature_tree_circular_2.png
+- name: assets/textures-map-tokens/nature_tree_circular_2.png
   offsetX: 104
   offsetY: 255
   originalHeight: 512
@@ -3519,7 +3519,7 @@ regions:
   textureIndex: 0
   x: 3640
   y: 3103
-- name: assets/textures-tokens/nature_tree_circular_0.png
+- name: assets/textures-map-tokens/nature_tree_circular_0.png
   offsetX: 107
   offsetY: 255
   originalHeight: 512
@@ -3529,7 +3529,7 @@ regions:
   textureIndex: 0
   x: 244
   y: 2869
-- name: assets/textures-tokens/architecture_human_house_horizontal_short_2.png
+- name: assets/textures-map-tokens/architecture_human_house_horizontal_short_2.png
   offsetX: 43
   offsetY: 218
   originalHeight: 445
@@ -3539,7 +3539,7 @@ regions:
   textureIndex: 0
   x: 394
   y: 3456
-- name: assets/textures-tokens/geology_hills_brown_5.png
+- name: assets/textures-map-tokens/geology_hills_brown_5.png
   offsetX: 49
   offsetY: 54
   originalHeight: 128
@@ -3549,7 +3549,7 @@ regions:
   textureIndex: 0
   x: 3755
   y: 3388
-- name: assets/textures-tokens/geology_hills_green_5.png
+- name: assets/textures-map-tokens/geology_hills_green_5.png
   offsetX: 49
   offsetY: 54
   originalHeight: 128
@@ -3559,7 +3559,7 @@ regions:
   textureIndex: 0
   x: 270
   y: 3388
-- name: assets/textures-tokens/architecture_dwarf_house_vertical_tall_1.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_vertical_tall_1.png
   offsetX: 80
   offsetY: 187
   originalHeight: 445
@@ -3569,7 +3569,7 @@ regions:
   textureIndex: 0
   x: 2725
   y: 2854
-- name: assets/textures-tokens/architecture_dwarf_house_vertical_tall_7.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_vertical_tall_7.png
   offsetX: 80
   offsetY: 188
   originalHeight: 445
@@ -3579,7 +3579,7 @@ regions:
   textureIndex: 0
   x: 2665
   y: 2854
-- name: assets/textures-tokens/architecture_dwarf_house_vertical_tall_0.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_vertical_tall_0.png
   offsetX: 80
   offsetY: 188
   originalHeight: 445
@@ -3589,7 +3589,7 @@ regions:
   textureIndex: 0
   x: 1911
   y: 2856
-- name: assets/textures-tokens/architecture_dwarf_house_vertical_tall_2.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_vertical_tall_2.png
   offsetX: 80
   offsetY: 188
   originalHeight: 445
@@ -3599,7 +3599,7 @@ regions:
   textureIndex: 0
   x: 1851
   y: 2856
-- name: assets/textures-tokens/architecture_dwarf_house_vertical_tall_3.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_vertical_tall_3.png
   offsetX: 80
   offsetY: 188
   originalHeight: 445
@@ -3609,7 +3609,7 @@ regions:
   textureIndex: 0
   x: 1791
   y: 2856
-- name: assets/textures-tokens/architecture_dwarf_house_vertical_tall_5.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_vertical_tall_5.png
   offsetX: 80
   offsetY: 188
   originalHeight: 445
@@ -3619,7 +3619,7 @@ regions:
   textureIndex: 0
   x: 1051
   y: 2855
-- name: assets/textures-tokens/nature_tree_circular_1.png
+- name: assets/textures-map-tokens/nature_tree_circular_1.png
   offsetX: 106
   offsetY: 256
   originalHeight: 512
@@ -3629,7 +3629,7 @@ regions:
   textureIndex: 0
   x: 1569
   y: 3103
-- name: assets/textures-tokens/architecture_elf_house_vertical_tall_0.png
+- name: assets/textures-map-tokens/architecture_elf_house_vertical_tall_0.png
   offsetX: 82
   offsetY: 211
   originalHeight: 445
@@ -3639,7 +3639,7 @@ regions:
   textureIndex: 0
   x: 4041
   y: 2694
-- name: assets/textures-tokens/architecture_human_house_vertical_tall_2.png
+- name: assets/textures-map-tokens/architecture_human_house_vertical_tall_2.png
   offsetX: 82
   offsetY: 211
   originalHeight: 445
@@ -3649,7 +3649,7 @@ regions:
   textureIndex: 0
   x: 435
   y: 2716
-- name: assets/textures-tokens/architecture_elf_house_vertical_tall_2.png
+- name: assets/textures-map-tokens/architecture_elf_house_vertical_tall_2.png
   offsetX: 82
   offsetY: 212
   originalHeight: 445
@@ -3659,7 +3659,7 @@ regions:
   textureIndex: 0
   x: 3225
   y: 2720
-- name: assets/textures-tokens/architecture_elf_house_vertical_tall_3.png
+- name: assets/textures-map-tokens/architecture_elf_house_vertical_tall_3.png
   offsetX: 82
   offsetY: 212
   originalHeight: 445
@@ -3669,7 +3669,7 @@ regions:
   textureIndex: 0
   x: 3168
   y: 2720
-- name: assets/textures-tokens/architecture_elf_house_vertical_tall_4.png
+- name: assets/textures-map-tokens/architecture_elf_house_vertical_tall_4.png
   offsetX: 82
   offsetY: 212
   originalHeight: 445
@@ -3679,7 +3679,7 @@ regions:
   textureIndex: 0
   x: 2796
   y: 2719
-- name: assets/textures-tokens/architecture_elf_house_vertical_tall_5.png
+- name: assets/textures-map-tokens/architecture_elf_house_vertical_tall_5.png
   offsetX: 82
   offsetY: 212
   originalHeight: 445
@@ -3689,7 +3689,7 @@ regions:
   textureIndex: 0
   x: 3111
   y: 2720
-- name: assets/textures-tokens/architecture_elf_house_vertical_tall_1.png
+- name: assets/textures-map-tokens/architecture_elf_house_vertical_tall_1.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -3699,7 +3699,7 @@ regions:
   textureIndex: 0
   x: 668
   y: 2721
-- name: assets/textures-tokens/architecture_human_house_vertical_tall_0.png
+- name: assets/textures-map-tokens/architecture_human_house_vertical_tall_0.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -3709,7 +3709,7 @@ regions:
   textureIndex: 0
   x: 3282
   y: 2720
-- name: assets/textures-tokens/architecture_human_house_vertical_tall_1.png
+- name: assets/textures-map-tokens/architecture_human_house_vertical_tall_1.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -3719,7 +3719,7 @@ regions:
   textureIndex: 0
   x: 3282
   y: 2853
-- name: assets/textures-tokens/architecture_human_house_vertical_tall_3.png
+- name: assets/textures-map-tokens/architecture_human_house_vertical_tall_3.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -3729,7 +3729,7 @@ regions:
   textureIndex: 0
   x: 667
   y: 2854
-- name: assets/textures-tokens/architecture_human_house_vertical_tall_4.png
+- name: assets/textures-map-tokens/architecture_human_house_vertical_tall_4.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -3739,7 +3739,7 @@ regions:
   textureIndex: 0
   x: 610
   y: 2854
-- name: assets/textures-tokens/architecture_human_house_vertical_tall_5.png
+- name: assets/textures-map-tokens/architecture_human_house_vertical_tall_5.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -3749,7 +3749,7 @@ regions:
   textureIndex: 0
   x: 2796
   y: 2853
-- name: assets/textures-tokens/architecture_human_house_vertical_tall_6.png
+- name: assets/textures-map-tokens/architecture_human_house_vertical_tall_6.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -3759,7 +3759,7 @@ regions:
   textureIndex: 0
   x: 553
   y: 2854
-- name: assets/textures-tokens/architecture_human_house_vertical_tall_7.png
+- name: assets/textures-map-tokens/architecture_human_house_vertical_tall_7.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -3769,7 +3769,7 @@ regions:
   textureIndex: 0
   x: 4040
   y: 2829
-- name: assets/textures-tokens/architecture_human_house_horizontal_short_1.png
+- name: assets/textures-map-tokens/architecture_human_house_horizontal_short_1.png
   offsetX: 54
   offsetY: 218
   originalHeight: 445
@@ -3779,7 +3779,7 @@ regions:
   textureIndex: 0
   x: 2645
   y: 3455
-- name: assets/textures-tokens/architecture_human_house_horizontal_short_4.png
+- name: assets/textures-map-tokens/architecture_human_house_horizontal_short_4.png
   offsetX: 54
   offsetY: 218
   originalHeight: 445
@@ -3789,7 +3789,7 @@ regions:
   textureIndex: 0
   x: 1411
   y: 3456
-- name: assets/textures-tokens/architecture_human_house_horizontal_short_6.png
+- name: assets/textures-map-tokens/architecture_human_house_horizontal_short_6.png
   offsetX: 54
   offsetY: 218
   originalHeight: 445
@@ -3799,7 +3799,7 @@ regions:
   textureIndex: 0
   x: 1540
   y: 3456
-- name: assets/textures-tokens/prop_farmland_pile_0.png
+- name: assets/textures-map-tokens/prop_farmland_pile_0.png
   offsetX: 18
   offsetY: 47
   originalHeight: 128
@@ -3809,7 +3809,7 @@ regions:
   textureIndex: 0
   x: 3461
   y: 3299
-- name: assets/textures-tokens/architecture_dwarf_house_vertical_tall_4.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_vertical_tall_4.png
   offsetX: 82
   offsetY: 188
   originalHeight: 445
@@ -3819,7 +3819,7 @@ regions:
   textureIndex: 0
   x: 857
   y: 2855
-- name: assets/textures-tokens/prop_farmland_boxes_5.png
+- name: assets/textures-map-tokens/prop_farmland_boxes_5.png
   offsetX: 30
   offsetY: 24
   originalHeight: 128
@@ -3829,7 +3829,7 @@ regions:
   textureIndex: 0
   x: 3461
   y: 3207
-- name: assets/textures-tokens/architecture_dwarf_house_vertical_short_0.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_vertical_short_0.png
   offsetX: 80
   offsetY: 188
   originalHeight: 445
@@ -3839,7 +3839,7 @@ regions:
   textureIndex: 0
   x: 3459
   y: 2867
-- name: assets/textures-tokens/architecture_dwarf_house_vertical_short_3.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_vertical_short_3.png
   offsetX: 80
   offsetY: 187
   originalHeight: 445
@@ -3849,7 +3849,7 @@ regions:
   textureIndex: 0
   x: 349
   y: 2868
-- name: assets/textures-tokens/architecture_dwarf_house_vertical_tall_6.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_vertical_tall_6.png
   offsetX: 83
   offsetY: 188
   originalHeight: 445
@@ -3859,7 +3859,7 @@ regions:
   textureIndex: 0
   x: 913
   y: 2855
-- name: assets/textures-tokens/nature_tree_circular_3.png
+- name: assets/textures-map-tokens/nature_tree_circular_3.png
   offsetX: 104
   offsetY: 255
   originalHeight: 512
@@ -3869,7 +3869,7 @@ regions:
   textureIndex: 0
   x: 1065
   y: 3207
-- name: assets/textures-tokens/prop_farmland_boxes_3.png
+- name: assets/textures-map-tokens/prop_farmland_boxes_3.png
   offsetX: 26
   offsetY: 24
   originalHeight: 128
@@ -3879,7 +3879,7 @@ regions:
   textureIndex: 0
   x: 644
   y: 3208
-- name: assets/textures-tokens/nature_tree_circular_4.png
+- name: assets/textures-map-tokens/nature_tree_circular_4.png
   offsetX: 110
   offsetY: 256
   originalHeight: 512
@@ -3889,7 +3889,7 @@ regions:
   textureIndex: 0
   x: 4006
   y: 3101
-- name: assets/textures-tokens/architecture_elf_hut_diagonal_0.png
+- name: assets/textures-map-tokens/architecture_elf_hut_diagonal_0.png
   offsetX: 74
   offsetY: 200
   originalHeight: 445
@@ -3899,7 +3899,7 @@ regions:
   textureIndex: 0
   x: 1684
   y: 3383
-- name: assets/textures-tokens/architecture_elf_hut_diagonal_1.png
+- name: assets/textures-map-tokens/architecture_elf_hut_diagonal_1.png
   offsetX: 74
   offsetY: 200
   originalHeight: 445
@@ -3909,7 +3909,7 @@ regions:
   textureIndex: 0
   x: 1119
   y: 3383
-- name: assets/textures-tokens/architecture_elf_hut_diagonal_2.png
+- name: assets/textures-map-tokens/architecture_elf_hut_diagonal_2.png
   offsetX: 74
   offsetY: 200
   originalHeight: 445
@@ -3919,7 +3919,7 @@ regions:
   textureIndex: 0
   x: 2417
   y: 3308
-- name: assets/textures-tokens/architecture_elf_hut_diagonal_3.png
+- name: assets/textures-map-tokens/architecture_elf_hut_diagonal_3.png
   offsetX: 74
   offsetY: 200
   originalHeight: 445
@@ -3929,7 +3929,7 @@ regions:
   textureIndex: 0
   x: 944
   y: 3383
-- name: assets/textures-tokens/decorations_astral_star_small_symbolic_0.png
+- name: assets/textures-map-tokens/decorations_astral_star_small_symbolic_0.png
   offsetX: 0
   offsetY: 0
   originalHeight: 78
@@ -3939,7 +3939,7 @@ regions:
   textureIndex: 0
   x: 126
   y: 3302
-- name: assets/textures-tokens/decorations_astral_star_small_symbolic_1.png
+- name: assets/textures-map-tokens/decorations_astral_star_small_symbolic_1.png
   offsetX: 0
   offsetY: 0
   originalHeight: 78
@@ -3949,7 +3949,7 @@ regions:
   textureIndex: 0
   x: 4003
   y: 3302
-- name: assets/textures-tokens/architecture_dwarf_house_vertical_short_1.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_vertical_short_1.png
   offsetX: 82
   offsetY: 187
   originalHeight: 445
@@ -3959,7 +3959,7 @@ regions:
   textureIndex: 0
   x: 3563
   y: 2864
-- name: assets/textures-tokens/architecture_dwarf_house_vertical_short_4.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_vertical_short_4.png
   offsetX: 82
   offsetY: 188
   originalHeight: 445
@@ -3969,7 +3969,7 @@ regions:
   textureIndex: 0
   x: 1330
   y: 2868
-- name: assets/textures-tokens/architecture_dwarf_house_vertical_short_5.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_vertical_short_5.png
   offsetX: 83
   offsetY: 187
   originalHeight: 445
@@ -3979,7 +3979,7 @@ regions:
   textureIndex: 0
   x: 1527
   y: 2867
-- name: assets/textures-tokens/architecture_dwarf_house_vertical_short_2.png
+- name: assets/textures-map-tokens/architecture_dwarf_house_vertical_short_2.png
   offsetX: 82
   offsetY: 188
   originalHeight: 445
@@ -3989,7 +3989,7 @@ regions:
   textureIndex: 0
   x: 3619
   y: 2868
-- name: assets/textures-tokens/nature_tree_bush_fruits_green.png
+- name: assets/textures-map-tokens/nature_tree_bush_fruits_green.png
   offsetX: 66
   offsetY: 221
   originalHeight: 445
@@ -3999,7 +3999,7 @@ regions:
   textureIndex: 0
   x: 1411
   y: 3385
-- name: assets/textures-tokens/nature_tree_bush_fruits_orange.png
+- name: assets/textures-map-tokens/nature_tree_bush_fruits_orange.png
   offsetX: 66
   offsetY: 221
   originalHeight: 445
@@ -4009,7 +4009,7 @@ regions:
   textureIndex: 0
   x: 4003
   y: 3384
-- name: assets/textures-tokens/nature_tree_bush_fruits_red.png
+- name: assets/textures-map-tokens/nature_tree_bush_fruits_red.png
   offsetX: 66
   offsetY: 221
   originalHeight: 445
@@ -4019,7 +4019,7 @@ regions:
   textureIndex: 0
   x: 397
   y: 3385
-- name: assets/textures-tokens/prop_farmland_hut_5.png
+- name: assets/textures-map-tokens/prop_farmland_hut_5.png
   offsetX: 31
   offsetY: 208
   originalHeight: 445
@@ -4029,7 +4029,7 @@ regions:
   textureIndex: 0
   x: 737
   y: 3458
-- name: assets/textures-tokens/prop_architecture_elf_observatory.png
+- name: assets/textures-map-tokens/prop_architecture_elf_observatory.png
   offsetX: 44
   offsetY: 169
   originalHeight: 356
@@ -4039,7 +4039,7 @@ regions:
   textureIndex: 0
   x: 1718
   y: 2857
-- name: assets/textures-tokens/architecture_human_house_vertical_short_4.png
+- name: assets/textures-map-tokens/architecture_human_house_vertical_short_4.png
   offsetX: 82
   offsetY: 212
   originalHeight: 445
@@ -4049,7 +4049,7 @@ regions:
   textureIndex: 0
   x: 2780
   y: 2986
-- name: assets/textures-tokens/architecture_human_house_vertical_short_0.png
+- name: assets/textures-map-tokens/architecture_human_house_vertical_short_0.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -4059,7 +4059,7 @@ regions:
   textureIndex: 0
   x: 1956
   y: 2989
-- name: assets/textures-tokens/architecture_human_house_vertical_short_1.png
+- name: assets/textures-map-tokens/architecture_human_house_vertical_short_1.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -4069,7 +4069,7 @@ regions:
   textureIndex: 0
   x: 3583
   y: 2988
-- name: assets/textures-tokens/architecture_human_house_vertical_short_2.png
+- name: assets/textures-map-tokens/architecture_human_house_vertical_short_2.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -4079,7 +4079,7 @@ regions:
   textureIndex: 0
   x: 1161
   y: 3098
-- name: assets/textures-tokens/architecture_human_house_vertical_short_3.png
+- name: assets/textures-map-tokens/architecture_human_house_vertical_short_3.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -4089,7 +4089,7 @@ regions:
   textureIndex: 0
   x: 2780
   y: 3097
-- name: assets/textures-tokens/architecture_human_house_vertical_short_5.png
+- name: assets/textures-map-tokens/architecture_human_house_vertical_short_5.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -4099,7 +4099,7 @@ regions:
   textureIndex: 0
   x: 2070
   y: 2989
-- name: assets/textures-tokens/architecture_human_house_vertical_short_7.png
+- name: assets/textures-map-tokens/architecture_human_house_vertical_short_7.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -4109,7 +4109,7 @@ regions:
   textureIndex: 0
   x: 2013
   y: 2989
-- name: assets/textures-tokens/nature_tree_circular_5.png
+- name: assets/textures-map-tokens/nature_tree_circular_5.png
   offsetX: 108
   offsetY: 255
   originalHeight: 512
@@ -4119,7 +4119,7 @@ regions:
   textureIndex: 0
   x: 2654
   y: 3207
-- name: assets/textures-tokens/prop_farmland_boxes_2.png
+- name: assets/textures-map-tokens/prop_farmland_boxes_2.png
   offsetX: 30
   offsetY: 24
   originalHeight: 128
@@ -4129,7 +4129,7 @@ regions:
   textureIndex: 0
   x: 3548
   y: 3304
-- name: assets/textures-tokens/architecture_elf_house_vertical_short_4.png
+- name: assets/textures-map-tokens/architecture_elf_house_vertical_short_4.png
   offsetX: 82
   offsetY: 210
   originalHeight: 445
@@ -4139,7 +4139,7 @@ regions:
   textureIndex: 0
   x: 3583
   y: 3098
-- name: assets/textures-tokens/architecture_human_house_vertical_short_6.png
+- name: assets/textures-map-tokens/architecture_human_house_vertical_short_6.png
   offsetX: 83
   offsetY: 213
   originalHeight: 445
@@ -4149,7 +4149,7 @@ regions:
   textureIndex: 0
   x: 1218
   y: 3098
-- name: assets/textures-tokens/architecture_dwarf_hut_diagonal_0.png
+- name: assets/textures-map-tokens/architecture_dwarf_hut_diagonal_0.png
   offsetX: 79
   offsetY: 187
   originalHeight: 445
@@ -4159,7 +4159,7 @@ regions:
   textureIndex: 0
   x: 3170
   y: 3383
-- name: assets/textures-tokens/architecture_dwarf_hut_diagonal_1.png
+- name: assets/textures-map-tokens/architecture_dwarf_hut_diagonal_1.png
   offsetX: 79
   offsetY: 187
   originalHeight: 445
@@ -4169,7 +4169,7 @@ regions:
   textureIndex: 0
   x: 2417
   y: 3383
-- name: assets/textures-tokens/architecture_elf_house_vertical_short_0.png
+- name: assets/textures-map-tokens/architecture_elf_house_vertical_short_0.png
   offsetX: 82
   offsetY: 211
   originalHeight: 445
@@ -4179,7 +4179,7 @@ regions:
   textureIndex: 0
   x: 767
   y: 3100
-- name: assets/textures-tokens/architecture_elf_house_vertical_short_1.png
+- name: assets/textures-map-tokens/architecture_elf_house_vertical_short_1.png
   offsetX: 82
   offsetY: 212
   originalHeight: 445
@@ -4189,7 +4189,7 @@ regions:
   textureIndex: 0
   x: 3494
   y: 3101
-- name: assets/textures-tokens/architecture_elf_house_vertical_short_5.png
+- name: assets/textures-map-tokens/architecture_elf_house_vertical_short_5.png
   offsetX: 82
   offsetY: 212
   originalHeight: 445
@@ -4199,7 +4199,7 @@ regions:
   textureIndex: 0
   x: 3949
   y: 3101
-- name: assets/textures-tokens/architecture_dwarf_hut_diagonal_2.png
+- name: assets/textures-map-tokens/architecture_dwarf_hut_diagonal_2.png
   offsetX: 79
   offsetY: 187
   originalHeight: 445
@@ -4209,7 +4209,7 @@ regions:
   textureIndex: 0
   x: 100
   y: 3384
-- name: assets/textures-tokens/architecture_dwarf_hut_diagonal_3.png
+- name: assets/textures-map-tokens/architecture_dwarf_hut_diagonal_3.png
   offsetX: 79
   offsetY: 187
   originalHeight: 445
@@ -4219,7 +4219,7 @@ regions:
   textureIndex: 0
   x: 1037
   y: 3384
-- name: assets/textures-tokens/nature_tree_regular_trunk_0.png
+- name: assets/textures-map-tokens/nature_tree_regular_trunk_0.png
   offsetX: 104
   offsetY: 248
   originalHeight: 512
@@ -4229,7 +4229,7 @@ regions:
   textureIndex: 0
   x: 2719
   y: 3202
-- name: assets/textures-tokens/architecture_elf_house_vertical_short_2.png
+- name: assets/textures-map-tokens/architecture_elf_house_vertical_short_2.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -4239,7 +4239,7 @@ regions:
   textureIndex: 0
   x: 2292
   y: 3102
-- name: assets/textures-tokens/architecture_elf_house_vertical_short_3.png
+- name: assets/textures-map-tokens/architecture_elf_house_vertical_short_3.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -4249,7 +4249,7 @@ regions:
   textureIndex: 0
   x: 571
   y: 3102
-- name: assets/textures-tokens/prop_architecture_water_wheel.png
+- name: assets/textures-map-tokens/prop_architecture_water_wheel.png
   offsetX: 73
   offsetY: 235
   originalHeight: 480
@@ -4259,7 +4259,7 @@ regions:
   textureIndex: 0
   x: 2341
   y: 3308
-- name: assets/textures-tokens/nature_tree_globose_3.png
+- name: assets/textures-map-tokens/nature_tree_globose_3.png
   offsetX: 112
   offsetY: 258
   originalHeight: 512
@@ -4269,7 +4269,7 @@ regions:
   textureIndex: 0
   x: 2719
   y: 3103
-- name: assets/textures-tokens/prop_architecture_giant_bird_house.png
+- name: assets/textures-map-tokens/prop_architecture_giant_bird_house.png
   offsetX: 86
   offsetY: 205
   originalHeight: 445
@@ -4279,7 +4279,7 @@ regions:
   textureIndex: 0
   x: 3934
   y: 3207
-- name: assets/textures-tokens/prop_architecture_dwarf_pillar.png
+- name: assets/textures-map-tokens/prop_architecture_dwarf_pillar.png
   offsetX: 47
   offsetY: 172
   originalHeight: 356
@@ -4289,7 +4289,7 @@ regions:
   textureIndex: 0
   x: 4041
   y: 2553
-- name: assets/textures-tokens/nature_tree_regular_fruits_green.png
+- name: assets/textures-map-tokens/nature_tree_regular_fruits_green.png
   offsetX: 90
   offsetY: 271
   originalHeight: 512
@@ -4299,7 +4299,7 @@ regions:
   textureIndex: 0
   x: 1684
   y: 3305
-- name: assets/textures-tokens/nature_tree_regular_fruits_orange.png
+- name: assets/textures-map-tokens/nature_tree_regular_fruits_orange.png
   offsetX: 90
   offsetY: 271
   originalHeight: 512
@@ -4309,7 +4309,7 @@ regions:
   textureIndex: 0
   x: 561
   y: 3305
-- name: assets/textures-tokens/nature_tree_regular_fruits_red.png
+- name: assets/textures-map-tokens/nature_tree_regular_fruits_red.png
   offsetX: 90
   offsetY: 271
   originalHeight: 512
@@ -4319,7 +4319,7 @@ regions:
   textureIndex: 0
   x: 944
   y: 3305
-- name: assets/textures-tokens/nature_tree_globose_2.png
+- name: assets/textures-map-tokens/nature_tree_globose_2.png
   offsetX: 112
   offsetY: 257
   originalHeight: 512
@@ -4329,7 +4329,7 @@ regions:
   textureIndex: 0
   x: 3719
   y: 3103
-- name: assets/textures-tokens/geology_boulder_1.png
+- name: assets/textures-map-tokens/geology_boulder_1.png
   offsetX: 0
   offsetY: 39
   originalHeight: 111
@@ -4339,7 +4339,7 @@ regions:
   textureIndex: 0
   x: 3068
   y: 3456
-- name: assets/textures-tokens/nature_tree_globose_4.png
+- name: assets/textures-map-tokens/nature_tree_globose_4.png
   offsetX: 112
   offsetY: 258
   originalHeight: 512
@@ -4349,7 +4349,7 @@ regions:
   textureIndex: 0
   x: 4006
   y: 3206
-- name: assets/textures-tokens/architecture_human_hut_diagonal_0.png
+- name: assets/textures-map-tokens/architecture_human_hut_diagonal_0.png
   offsetX: 73
   offsetY: 207
   originalHeight: 445
@@ -4359,7 +4359,7 @@ regions:
   textureIndex: 0
   x: 2318
   y: 3385
-- name: assets/textures-tokens/architecture_human_hut_diagonal_1.png
+- name: assets/textures-map-tokens/architecture_human_hut_diagonal_1.png
   offsetX: 73
   offsetY: 207
   originalHeight: 445
@@ -4369,7 +4369,7 @@ regions:
   textureIndex: 0
   x: 2038
   y: 3386
-- name: assets/textures-tokens/architecture_human_hut_diagonal_2.png
+- name: assets/textures-map-tokens/architecture_human_hut_diagonal_2.png
   offsetX: 73
   offsetY: 207
   originalHeight: 445
@@ -4379,7 +4379,7 @@ regions:
   textureIndex: 0
   x: 2818
   y: 3385
-- name: assets/textures-tokens/architecture_human_hut_diagonal_3.png
+- name: assets/textures-map-tokens/architecture_human_hut_diagonal_3.png
   offsetX: 73
   offsetY: 207
   originalHeight: 445
@@ -4389,7 +4389,7 @@ regions:
   textureIndex: 0
   x: 3675
   y: 3385
-- name: assets/textures-tokens/nature_tree_globose_1.png
+- name: assets/textures-map-tokens/nature_tree_globose_1.png
   offsetX: 113
   offsetY: 258
   originalHeight: 512
@@ -4399,7 +4399,7 @@ regions:
   textureIndex: 0
   x: 767
   y: 3207
-- name: assets/textures-tokens/prop_farmland_hut_0.png
+- name: assets/textures-map-tokens/prop_farmland_hut_0.png
   offsetX: 51
   offsetY: 203
   originalHeight: 445
@@ -4409,7 +4409,7 @@ regions:
   textureIndex: 0
   x: 2118
   y: 3386
-- name: assets/textures-tokens/geology_hills_brown_2.png
+- name: assets/textures-map-tokens/geology_hills_brown_2.png
   offsetX: 34
   offsetY: 64
   originalHeight: 128
@@ -4419,7 +4419,7 @@ regions:
   textureIndex: 0
   x: 534
   y: 3513
-- name: assets/textures-tokens/geology_hills_green_2.png
+- name: assets/textures-map-tokens/geology_hills_green_2.png
   offsetX: 34
   offsetY: 64
   originalHeight: 128
@@ -4429,7 +4429,7 @@ regions:
   textureIndex: 0
   x: 3461
   y: 3512
-- name: assets/textures-tokens/prop_architecture_tent_red_0.png
+- name: assets/textures-map-tokens/prop_architecture_tent_red_0.png
   offsetX: 36
   offsetY: 55
   originalHeight: 133
@@ -4439,7 +4439,7 @@ regions:
   textureIndex: 0
   x: 3443
   y: 3384
-- name: assets/textures-tokens/prop_farmland_boxes_1.png
+- name: assets/textures-map-tokens/prop_farmland_boxes_1.png
   offsetX: 31
   offsetY: 33
   originalHeight: 128
@@ -4449,7 +4449,7 @@ regions:
   textureIndex: 0
   x: 1967
   y: 3385
-- name: assets/textures-tokens/prop_architecture_tent_red_3.png
+- name: assets/textures-map-tokens/prop_architecture_tent_red_3.png
   offsetX: 34
   offsetY: 55
   originalHeight: 133
@@ -4459,7 +4459,7 @@ regions:
   textureIndex: 0
   x: 2318
   y: 3453
-- name: assets/textures-tokens/prop_architecture_tent_red_4.png
+- name: assets/textures-map-tokens/prop_architecture_tent_red_4.png
   offsetX: 28
   offsetY: 54
   originalHeight: 133
@@ -4469,7 +4469,7 @@ regions:
   textureIndex: 0
   x: 2552
   y: 3457
-- name: assets/textures-tokens/decorations_astral_tarot_yellow_black_0.png
+- name: assets/textures-map-tokens/decorations_astral_tarot_yellow_black_0.png
   offsetX: 0
   offsetY: 0
   originalHeight: 64
@@ -4479,7 +4479,7 @@ regions:
   textureIndex: 0
   x: 2194
   y: 3386
-- name: assets/textures-tokens/decorations_astral_tarot_yellow_black_1.png
+- name: assets/textures-map-tokens/decorations_astral_tarot_yellow_black_1.png
   offsetX: 0
   offsetY: 0
   originalHeight: 64
@@ -4489,7 +4489,7 @@ regions:
   textureIndex: 0
   x: 2645
   y: 3387
-- name: assets/textures-tokens/decorations_astral_tarot_yellow_black_2.png
+- name: assets/textures-map-tokens/decorations_astral_tarot_yellow_black_2.png
   offsetX: 0
   offsetY: 0
   originalHeight: 64
@@ -4499,7 +4499,7 @@ regions:
   textureIndex: 0
   x: 2714
   y: 3387
-- name: assets/textures-tokens/decorations_astral_tarot_yellow_black_3.png
+- name: assets/textures-map-tokens/decorations_astral_tarot_yellow_black_3.png
   offsetX: 0
   offsetY: 0
   originalHeight: 64
@@ -4509,7 +4509,7 @@ regions:
   textureIndex: 0
   x: 2898
   y: 3387
-- name: assets/textures-tokens/decorations_astral_tarot_yellow_black_4.png
+- name: assets/textures-map-tokens/decorations_astral_tarot_yellow_black_4.png
   offsetX: 0
   offsetY: 0
   originalHeight: 64
@@ -4519,7 +4519,7 @@ regions:
   textureIndex: 0
   x: 2967
   y: 3387
-- name: assets/textures-tokens/nature_tree_regular_trunk_2.png
+- name: assets/textures-map-tokens/nature_tree_regular_trunk_2.png
   offsetX: 108
   offsetY: 253
   originalHeight: 512
@@ -4529,7 +4529,7 @@ regions:
   textureIndex: 0
   x: 59
   y: 3305
-- name: assets/textures-tokens/prop_farmland_hut_3.png
+- name: assets/textures-map-tokens/prop_farmland_hut_3.png
   offsetX: 67
   offsetY: 202
   originalHeight: 445
@@ -4539,7 +4539,7 @@ regions:
   textureIndex: 0
   x: 193
   y: 3104
-- name: assets/textures-tokens/prop_farmland_hut_4.png
+- name: assets/textures-map-tokens/prop_farmland_hut_4.png
   offsetX: 55
   offsetY: 208
   originalHeight: 445
@@ -4549,7 +4549,7 @@ regions:
   textureIndex: 0
   x: 869
   y: 3458
-- name: assets/textures-tokens/architecture_elf_hut_vertical_2.png
+- name: assets/textures-map-tokens/architecture_elf_hut_vertical_2.png
   offsetX: 82
   offsetY: 211
   originalHeight: 445
@@ -4559,7 +4559,7 @@ regions:
   textureIndex: 0
   x: 2533
   y: 3303
-- name: assets/textures-tokens/architecture_elf_hut_vertical_1.png
+- name: assets/textures-map-tokens/architecture_elf_hut_vertical_1.png
   offsetX: 82
   offsetY: 212
   originalHeight: 445
@@ -4569,7 +4569,7 @@ regions:
   textureIndex: 0
   x: 3333
   y: 3303
-- name: assets/textures-tokens/prop_architecture_tent_red_2.png
+- name: assets/textures-map-tokens/prop_architecture_tent_red_2.png
   offsetX: 38
   offsetY: 54
   originalHeight: 133
@@ -4579,7 +4579,7 @@ regions:
   textureIndex: 0
   x: 270
   y: 3452
-- name: assets/textures-tokens/nature_tree_regular_trunk_5.png
+- name: assets/textures-map-tokens/nature_tree_regular_trunk_5.png
   offsetX: 103
   offsetY: 249
   originalHeight: 512
@@ -4589,7 +4589,7 @@ regions:
   textureIndex: 0
   x: 2294
   y: 3207
-- name: assets/textures-tokens/architecture_elf_hut_vertical_0.png
+- name: assets/textures-map-tokens/architecture_elf_hut_vertical_0.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -4599,7 +4599,7 @@ regions:
   textureIndex: 0
   x: 2
   y: 3305
-- name: assets/textures-tokens/architecture_elf_hut_vertical_3.png
+- name: assets/textures-map-tokens/architecture_elf_hut_vertical_3.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -4609,7 +4609,7 @@ regions:
   textureIndex: 0
   x: 3390
   y: 3303
-- name: assets/textures-tokens/nature_tree_circular_trunk_1.png
+- name: assets/textures-map-tokens/nature_tree_circular_trunk_1.png
   offsetX: 115
   offsetY: 249
   originalHeight: 512
@@ -4619,7 +4619,7 @@ regions:
   textureIndex: 0
   x: 3116
   y: 3302
-- name: assets/textures-tokens/nature_tree_circular_trunk_4.png
+- name: assets/textures-map-tokens/nature_tree_circular_trunk_4.png
   offsetX: 115
   offsetY: 249
   originalHeight: 512
@@ -4629,7 +4629,7 @@ regions:
   textureIndex: 0
   x: 1065
   y: 3302
-- name: assets/textures-tokens/nature_tree_circular_trunk_0.png
+- name: assets/textures-map-tokens/nature_tree_circular_trunk_0.png
   offsetX: 113
   offsetY: 249
   originalHeight: 512
@@ -4639,7 +4639,7 @@ regions:
   textureIndex: 0
   x: 3950
   y: 3298
-- name: assets/textures-tokens/nature_tree_circular_trunk_2.png
+- name: assets/textures-map-tokens/nature_tree_circular_trunk_2.png
   offsetX: 116
   offsetY: 249
   originalHeight: 512
@@ -4649,7 +4649,7 @@ regions:
   textureIndex: 0
   x: 748
   y: 3301
-- name: assets/textures-tokens/geology_boulder_3.png
+- name: assets/textures-map-tokens/geology_boulder_3.png
   offsetX: 8
   offsetY: 37
   originalHeight: 111
@@ -4659,7 +4659,7 @@ regions:
   textureIndex: 0
   x: 100
   y: 3457
-- name: assets/textures-tokens/architecture_dwarf_hut_vertical_1.png
+- name: assets/textures-map-tokens/architecture_dwarf_hut_vertical_1.png
   offsetX: 80
   offsetY: 211
   originalHeight: 445
@@ -4669,7 +4669,7 @@ regions:
   textureIndex: 0
   x: 489
   y: 3385
-- name: assets/textures-tokens/prop_architecture_tent_red_1.png
+- name: assets/textures-map-tokens/prop_architecture_tent_red_1.png
   offsetX: 35
   offsetY: 55
   originalHeight: 133
@@ -4679,7 +4679,7 @@ regions:
   textureIndex: 0
   x: 2161
   y: 3454
-- name: assets/textures-tokens/nature_tree_regular_trunk_4.png
+- name: assets/textures-map-tokens/nature_tree_regular_trunk_4.png
   offsetX: 100
   offsetY: 251
   originalHeight: 512
@@ -4689,7 +4689,7 @@ regions:
   textureIndex: 0
   x: 2212
   y: 3303
-- name: assets/textures-tokens/prop_farmland_hut_2.png
+- name: assets/textures-map-tokens/prop_farmland_hut_2.png
   offsetX: 64
   offsetY: 202
   originalHeight: 445
@@ -4699,7 +4699,7 @@ regions:
   textureIndex: 0
   x: 2263
   y: 3381
-- name: assets/textures-tokens/nature_tree_globose_5.png
+- name: assets/textures-map-tokens/nature_tree_globose_5.png
   offsetX: 111
   offsetY: 261
   originalHeight: 512
@@ -4709,7 +4709,7 @@ regions:
   textureIndex: 0
   x: 2590
   y: 3303
-- name: assets/textures-tokens/architecture_dwarf_hut_vertical_2.png
+- name: assets/textures-map-tokens/architecture_dwarf_hut_vertical_2.png
   offsetX: 82
   offsetY: 212
   originalHeight: 445
@@ -4719,7 +4719,7 @@ regions:
   textureIndex: 0
   x: 1559
   y: 3385
-- name: assets/textures-tokens/architecture_dwarf_hut_vertical_3.png
+- name: assets/textures-map-tokens/architecture_dwarf_hut_vertical_3.png
   offsetX: 82
   offsetY: 212
   originalHeight: 445
@@ -4729,7 +4729,7 @@ regions:
   textureIndex: 0
   x: 1503
   y: 3385
-- name: assets/textures-tokens/nature_tree_circular_trunk_3.png
+- name: assets/textures-map-tokens/nature_tree_circular_trunk_3.png
   offsetX: 116
   offsetY: 249
   originalHeight: 512
@@ -4739,7 +4739,7 @@ regions:
   textureIndex: 0
   x: 3390
   y: 3382
-- name: assets/textures-tokens/nature_tree_circular_trunk_5.png
+- name: assets/textures-map-tokens/nature_tree_circular_trunk_5.png
   offsetX: 116
   offsetY: 249
   originalHeight: 512
@@ -4749,7 +4749,7 @@ regions:
   textureIndex: 0
   x: 3950
   y: 3381
-- name: assets/textures-tokens/nature_tree_globose_0.png
+- name: assets/textures-map-tokens/nature_tree_globose_0.png
   offsetX: 117
   offsetY: 259
   originalHeight: 512
@@ -4759,7 +4759,7 @@ regions:
   textureIndex: 0
   x: 2780
   y: 3207
-- name: assets/textures-tokens/decorations_flower_rose_0.png
+- name: assets/textures-map-tokens/decorations_flower_rose_0.png
   offsetX: 0
   offsetY: 80
   originalHeight: 160
@@ -4769,7 +4769,7 @@ regions:
   textureIndex: 0
   x: 2294
   y: 3294
-- name: assets/textures-tokens/architecture_dwarf_hut_vertical_0.png
+- name: assets/textures-map-tokens/architecture_dwarf_hut_vertical_0.png
   offsetX: 82
   offsetY: 212
   originalHeight: 445
@@ -4779,7 +4779,7 @@ regions:
   textureIndex: 0
   x: 1615
   y: 3385
-- name: assets/textures-tokens/nature_tree_circular_fruits_green.png
+- name: assets/textures-map-tokens/nature_tree_circular_fruits_green.png
   offsetX: 112
   offsetY: 265
   originalHeight: 512
@@ -4789,7 +4789,7 @@ regions:
   textureIndex: 0
   x: 3877
   y: 3452
-- name: assets/textures-tokens/nature_tree_circular_fruits_orange.png
+- name: assets/textures-map-tokens/nature_tree_circular_fruits_orange.png
   offsetX: 112
   offsetY: 265
   originalHeight: 512
@@ -4799,7 +4799,7 @@ regions:
   textureIndex: 0
   x: 3816
   y: 3452
-- name: assets/textures-tokens/nature_tree_circular_fruits_red.png
+- name: assets/textures-map-tokens/nature_tree_circular_fruits_red.png
   offsetX: 112
   offsetY: 265
   originalHeight: 512
@@ -4809,7 +4809,7 @@ regions:
   textureIndex: 0
   x: 3755
   y: 3452
-- name: assets/textures-tokens/prop_architecture_human_crystal.png
+- name: assets/textures-map-tokens/prop_architecture_human_crystal.png
   offsetX: 47
   offsetY: 171
   originalHeight: 356
@@ -4819,7 +4819,7 @@ regions:
   textureIndex: 0
   x: 3626
   y: 3382
-- name: assets/textures-tokens/prop_farmland_scarecrow_1.png
+- name: assets/textures-map-tokens/prop_farmland_scarecrow_1.png
   offsetX: 11
   offsetY: 46
   originalHeight: 128
@@ -4829,7 +4829,7 @@ regions:
   textureIndex: 0
   x: 3626
   y: 3304
-- name: assets/textures-tokens/architecture_human_hut_vertical_3.png
+- name: assets/textures-map-tokens/architecture_human_hut_vertical_3.png
   offsetX: 82
   offsetY: 212
   originalHeight: 445
@@ -4839,7 +4839,7 @@ regions:
   textureIndex: 0
   x: 2783
   y: 3453
-- name: assets/textures-tokens/architecture_human_hut_vertical_0.png
+- name: assets/textures-map-tokens/architecture_human_hut_vertical_0.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -4849,7 +4849,7 @@ regions:
   textureIndex: 0
   x: 2840
   y: 3453
-- name: assets/textures-tokens/architecture_human_hut_vertical_1.png
+- name: assets/textures-map-tokens/architecture_human_hut_vertical_1.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -4859,7 +4859,7 @@ regions:
   textureIndex: 0
   x: 1777
   y: 3454
-- name: assets/textures-tokens/architecture_human_hut_vertical_2.png
+- name: assets/textures-map-tokens/architecture_human_hut_vertical_2.png
   offsetX: 82
   offsetY: 213
   originalHeight: 445
@@ -4869,7 +4869,7 @@ regions:
   textureIndex: 0
   x: 3675
   y: 3453
-- name: assets/textures-tokens/prop_farmland_scarecrow_3.png
+- name: assets/textures-map-tokens/prop_farmland_scarecrow_3.png
   offsetX: 12
   offsetY: 46
   originalHeight: 128
@@ -4879,7 +4879,7 @@ regions:
   textureIndex: 0
   x: 3548
   y: 3383
-- name: assets/textures-tokens/prop_farmland_scarecrow_5.png
+- name: assets/textures-map-tokens/prop_farmland_scarecrow_5.png
   offsetX: 13
   offsetY: 46
   originalHeight: 128
@@ -4889,7 +4889,7 @@ regions:
   textureIndex: 0
   x: 3332
   y: 3383
-- name: assets/textures-tokens/decorations_flower_rose_1.png
+- name: assets/textures-map-tokens/decorations_flower_rose_1.png
   offsetX: 0
   offsetY: 79
   originalHeight: 158
@@ -4899,7 +4899,7 @@ regions:
   textureIndex: 0
   x: 3291
   y: 3296
-- name: assets/textures-tokens/prop_farmland_straw_0.png
+- name: assets/textures-map-tokens/prop_farmland_straw_0.png
   offsetX: 12
   offsetY: 16
   originalHeight: 64
@@ -4909,7 +4909,7 @@ regions:
   textureIndex: 0
   x: 1279
   y: 3504
-- name: assets/textures-tokens/prop_farmland_scarecrow_2.png
+- name: assets/textures-map-tokens/prop_farmland_scarecrow_2.png
   offsetX: 11
   offsetY: 46
   originalHeight: 128
@@ -4919,7 +4919,7 @@ regions:
   textureIndex: 0
   x: 2
   y: 3384
-- name: assets/textures-tokens/prop_farmland_scarecrow_4.png
+- name: assets/textures-map-tokens/prop_farmland_scarecrow_4.png
   offsetX: 13
   offsetY: 46
   originalHeight: 128
@@ -4929,7 +4929,7 @@ regions:
   textureIndex: 0
   x: 3116
   y: 3384
-- name: assets/textures-tokens/nature_flower_daisy_0.png
+- name: assets/textures-map-tokens/nature_flower_daisy_0.png
   offsetX: 33
   offsetY: 105
   originalHeight: 218
@@ -4939,7 +4939,7 @@ regions:
   textureIndex: 0
   x: 182
   y: 3388
-- name: assets/textures-tokens/nature_flower_daisy_1.png
+- name: assets/textures-map-tokens/nature_flower_daisy_1.png
   offsetX: 34
   offsetY: 105
   originalHeight: 218
@@ -4949,7 +4949,7 @@ regions:
   textureIndex: 0
   x: 342
   y: 3452
-- name: assets/textures-tokens/nature_flower_sunflower_1.png
+- name: assets/textures-map-tokens/nature_flower_sunflower_1.png
   offsetX: 35
   offsetY: 105
   originalHeight: 218
@@ -4959,7 +4959,7 @@ regions:
   textureIndex: 0
   x: 182
   y: 3453
-- name: assets/textures-tokens/prop_farmland_scarecrow_0.png
+- name: assets/textures-map-tokens/prop_farmland_scarecrow_0.png
   offsetX: 13
   offsetY: 46
   originalHeight: 128
@@ -4969,7 +4969,7 @@ regions:
   textureIndex: 0
   x: 3036
   y: 3387
-- name: assets/textures-tokens/nature_flower_daisy_5.png
+- name: assets/textures-map-tokens/nature_flower_daisy_5.png
   offsetX: 33
   offsetY: 105
   originalHeight: 218
@@ -4979,7 +4979,7 @@ regions:
   textureIndex: 0
   x: 1834
   y: 3454
-- name: assets/textures-tokens/geology_boulder_4.png
+- name: assets/textures-map-tokens/geology_boulder_4.png
   offsetX: 14
   offsetY: 38
   originalHeight: 111
@@ -4989,7 +4989,7 @@ regions:
   textureIndex: 0
   x: 1279
   y: 3458
-- name: assets/textures-tokens/geology_boulder_5.png
+- name: assets/textures-map-tokens/geology_boulder_5.png
   offsetX: 13
   offsetY: 38
   originalHeight: 111
@@ -4999,7 +4999,7 @@ regions:
   textureIndex: 0
   x: 1669
   y: 3504
-- name: assets/textures-tokens/nature_flower_daisy_3.png
+- name: assets/textures-map-tokens/nature_flower_daisy_3.png
   offsetX: 32
   offsetY: 105
   originalHeight: 218
@@ -5009,7 +5009,7 @@ regions:
   textureIndex: 0
   x: 1938
   y: 3454
-- name: assets/textures-tokens/nature_flower_sunflower_0.png
+- name: assets/textures-map-tokens/nature_flower_sunflower_0.png
   offsetX: 29
   offsetY: 105
   originalHeight: 218
@@ -5019,7 +5019,7 @@ regions:
   textureIndex: 0
   x: 1886
   y: 3454
-- name: assets/textures-tokens/prop_architecture_flag_yellow.png
+- name: assets/textures-map-tokens/prop_architecture_flag_yellow.png
   offsetX: 105
   offsetY: 234
   originalHeight: 480
@@ -5029,7 +5029,7 @@ regions:
   textureIndex: 0
   x: 3938
   y: 3456
-- name: assets/textures-tokens/nature_flower_daisy_4.png
+- name: assets/textures-map-tokens/nature_flower_daisy_4.png
   offsetX: 36
   offsetY: 105
   originalHeight: 218
@@ -5039,7 +5039,7 @@ regions:
   textureIndex: 0
   x: 3252
   y: 3454
-- name: assets/textures-tokens/prop_architecture_road_signs_0.png
+- name: assets/textures-map-tokens/prop_architecture_road_signs_0.png
   offsetX: 18
   offsetY: 53
   originalHeight: 128
@@ -5049,7 +5049,7 @@ regions:
   textureIndex: 0
   x: 3291
   y: 3379
-- name: assets/textures-tokens/prop_architecture_road_signs_1.png
+- name: assets/textures-map-tokens/prop_architecture_road_signs_1.png
   offsetX: 14
   offsetY: 53
   originalHeight: 128
@@ -5059,7 +5059,7 @@ regions:
   textureIndex: 0
   x: 59
   y: 3383
-- name: assets/textures-tokens/geology_boulder_0.png
+- name: assets/textures-map-tokens/geology_boulder_0.png
   offsetX: 16
   offsetY: 44
   originalHeight: 111
@@ -5069,7 +5069,7 @@ regions:
   textureIndex: 0
   x: 1669
   y: 3458
-- name: assets/textures-tokens/nature_tree_regular_trunk_1.png
+- name: assets/textures-map-tokens/nature_tree_regular_trunk_1.png
   offsetX: 112
   offsetY: 253
   originalHeight: 512
@@ -5079,7 +5079,7 @@ regions:
   textureIndex: 0
   x: 3879
   y: 3388
-- name: assets/textures-tokens/prop_farmland_boxes_0.png
+- name: assets/textures-map-tokens/prop_farmland_boxes_0.png
   offsetX: 41
   offsetY: 39
   originalHeight: 128
@@ -5089,7 +5089,7 @@ regions:
   textureIndex: 0
   x: 4044
   y: 3455
-- name: assets/textures-tokens/nature_flower_daisy_2.png
+- name: assets/textures-map-tokens/nature_flower_daisy_2.png
   offsetX: 30
   offsetY: 105
   originalHeight: 218
@@ -5099,7 +5099,7 @@ regions:
   textureIndex: 0
   x: 3164
   y: 3457
-- name: assets/textures-tokens/nature_flower_sunflower_2.png
+- name: assets/textures-map-tokens/nature_flower_sunflower_2.png
   offsetX: 26
   offsetY: 105
   originalHeight: 218
@@ -5109,7 +5109,7 @@ regions:
   textureIndex: 0
   x: 962
   y: 3458
-- name: assets/textures-tokens/prop_farmland_lodge_2.png
+- name: assets/textures-map-tokens/prop_farmland_lodge_2.png
   offsetX: 15
   offsetY: 13
   originalHeight: 64
@@ -5119,7 +5119,7 @@ regions:
   textureIndex: 0
   x: 737
   y: 3508
-- name: assets/textures-tokens/prop_architecture_orc_banner.png
+- name: assets/textures-map-tokens/prop_architecture_orc_banner.png
   offsetX: 68
   offsetY: 215
   originalHeight: 445
@@ -5129,7 +5129,7 @@ regions:
   textureIndex: 0
   x: 3252
   y: 3383
-- name: assets/textures-tokens/prop_farmland_lodge_1.png
+- name: assets/textures-map-tokens/prop_farmland_lodge_1.png
   offsetX: 15
   offsetY: 13
   originalHeight: 64
@@ -5139,7 +5139,7 @@ regions:
   textureIndex: 0
   x: 801
   y: 3508
-- name: assets/textures-tokens/prop_architecture_elf_tree_branch.png
+- name: assets/textures-map-tokens/prop_architecture_elf_tree_branch.png
   offsetX: 80
   offsetY: 210
   originalHeight: 445
@@ -5149,7 +5149,7 @@ regions:
   textureIndex: 0
   x: 233
   y: 3388
-- name: assets/textures-tokens/nature_flower_sunflower_5.png
+- name: assets/textures-map-tokens/nature_flower_sunflower_5.png
   offsetX: 35
   offsetY: 105
   originalHeight: 218
@@ -5159,7 +5159,7 @@ regions:
   textureIndex: 0
   x: 4003
   y: 3455
-- name: assets/textures-tokens/nature_flower_sunflower_3.png
+- name: assets/textures-map-tokens/nature_flower_sunflower_3.png
   offsetX: 39
   offsetY: 105
   originalHeight: 218
@@ -5169,7 +5169,7 @@ regions:
   textureIndex: 0
   x: 43
   y: 3458
-- name: assets/textures-tokens/prop_architecture_orc_pillar.png
+- name: assets/textures-map-tokens/prop_architecture_orc_pillar.png
   offsetX: 58
   offsetY: 167
   originalHeight: 356
@@ -5179,7 +5179,7 @@ regions:
   textureIndex: 0
   x: 4073
   y: 2962
-- name: assets/textures-tokens/prop_architecture_road_signs_2.png
+- name: assets/textures-map-tokens/prop_architecture_road_signs_2.png
   offsetX: 16
   offsetY: 53
   originalHeight: 128
@@ -5189,7 +5189,7 @@ regions:
   textureIndex: 0
   x: 2
   y: 3456
-- name: assets/textures-tokens/prop_architecture_road_signs_3.png
+- name: assets/textures-map-tokens/prop_architecture_road_signs_3.png
   offsetX: 17
   offsetY: 53
   originalHeight: 128
@@ -5199,7 +5199,7 @@ regions:
   textureIndex: 0
   x: 2233
   y: 3456
-- name: assets/textures-tokens/prop_farmland_straw_1.png
+- name: assets/textures-map-tokens/prop_farmland_straw_1.png
   offsetX: 24
   offsetY: 16
   originalHeight: 64
@@ -5209,7 +5209,7 @@ regions:
   textureIndex: 0
   x: 1356
   y: 3504
-- name: assets/textures-tokens/nature_flower_sunflower_4.png
+- name: assets/textures-map-tokens/nature_flower_sunflower_4.png
   offsetX: 31
   offsetY: 105
   originalHeight: 218
@@ -5219,7 +5219,7 @@ regions:
   textureIndex: 0
   x: 2274
   y: 3456
-- name: assets/textures-tokens/nature_shrub_sparse_2.png
+- name: assets/textures-map-tokens/nature_shrub_sparse_2.png
   offsetX: 9
   offsetY: 31
   originalHeight: 83
@@ -5229,7 +5229,7 @@ regions:
   textureIndex: 0
   x: 1037
   y: 3457
-- name: assets/textures-tokens/nature_tree_regular_trunk_3.png
+- name: assets/textures-map-tokens/nature_tree_regular_trunk_3.png
   offsetX: 121
   offsetY: 252
   originalHeight: 512
@@ -5239,7 +5239,7 @@ regions:
   textureIndex: 0
   x: 2263
   y: 3303
-- name: assets/textures-tokens/nature_shrub_sparse_1.png
+- name: assets/textures-map-tokens/nature_shrub_sparse_1.png
   offsetX: 12
   offsetY: 31
   originalHeight: 83
@@ -5249,7 +5249,7 @@ regions:
   textureIndex: 0
   x: 1078
   y: 3457
-- name: assets/textures-tokens/prop_farmland_barrel.png
+- name: assets/textures-map-tokens/prop_farmland_barrel.png
   offsetX: 8
   offsetY: 47
   originalHeight: 105
@@ -5259,7 +5259,7 @@ regions:
   textureIndex: 0
   x: 1116
   y: 3458
-- name: assets/textures-tokens/nature_flower_scorpion_2.png
+- name: assets/textures-map-tokens/nature_flower_scorpion_2.png
   offsetX: 39
   offsetY: 105
   originalHeight: 218
@@ -5269,7 +5269,7 @@ regions:
   textureIndex: 0
   x: 1158
   y: 3458
-- name: assets/textures-tokens/nature_flower_scorpion_5.png
+- name: assets/textures-map-tokens/nature_flower_scorpion_5.png
   offsetX: 38
   offsetY: 105
   originalHeight: 218
@@ -5279,7 +5279,7 @@ regions:
   textureIndex: 0
   x: 1199
   y: 3458
-- name: assets/textures-tokens/nature_flower_scorpion_0.png
+- name: assets/textures-map-tokens/nature_flower_scorpion_0.png
   offsetX: 38
   offsetY: 105
   originalHeight: 218
@@ -5289,7 +5289,7 @@ regions:
   textureIndex: 0
   x: 1733
   y: 3458
-- name: assets/textures-tokens/nature_flower_scorpion_1.png
+- name: assets/textures-map-tokens/nature_flower_scorpion_1.png
   offsetX: 38
   offsetY: 105
   originalHeight: 218
@@ -5299,7 +5299,7 @@ regions:
   textureIndex: 0
   x: 1348
   y: 3458
-- name: assets/textures-tokens/nature_shrub_sparse_0.png
+- name: assets/textures-map-tokens/nature_shrub_sparse_0.png
   offsetX: 9
   offsetY: 32
   originalHeight: 83
@@ -5309,7 +5309,7 @@ regions:
   textureIndex: 0
   x: 1240
   y: 3458
-- name: assets/textures-tokens/geology_boulder_2.png
+- name: assets/textures-map-tokens/geology_boulder_2.png
   offsetX: 27
   offsetY: 38
   originalHeight: 111
@@ -5319,7 +5319,7 @@ regions:
   textureIndex: 0
   x: 43
   y: 3506
-- name: assets/textures-tokens/nature_flower_scorpion_4.png
+- name: assets/textures-map-tokens/nature_flower_scorpion_4.png
   offsetX: 36
   offsetY: 105
   originalHeight: 218
@@ -5329,7 +5329,7 @@ regions:
   textureIndex: 0
   x: 962
   y: 3506
-- name: assets/textures-tokens/nature_flower_rose_2.png
+- name: assets/textures-map-tokens/nature_flower_rose_2.png
   offsetX: 33
   offsetY: 105
   originalHeight: 218
@@ -5339,7 +5339,7 @@ regions:
   textureIndex: 0
   x: 1158
   y: 3505
-- name: assets/textures-tokens/nature_flower_scorpion_3.png
+- name: assets/textures-map-tokens/nature_flower_scorpion_3.png
   offsetX: 35
   offsetY: 105
   originalHeight: 218
@@ -5349,7 +5349,7 @@ regions:
   textureIndex: 0
   x: 1198
   y: 3505
-- name: assets/textures-tokens/nature_flower_rose_4.png
+- name: assets/textures-map-tokens/nature_flower_rose_4.png
   offsetX: 37
   offsetY: 105
   originalHeight: 218
@@ -5359,7 +5359,7 @@ regions:
   textureIndex: 0
   x: 1116
   y: 3506
-- name: assets/textures-tokens/prop_architecture_road_signs_4.png
+- name: assets/textures-map-tokens/prop_architecture_road_signs_4.png
   offsetX: 20
   offsetY: 53
   originalHeight: 128
@@ -5369,7 +5369,7 @@ regions:
   textureIndex: 0
   x: 234
   y: 3453
-- name: assets/textures-tokens/prop_architecture_road_signs_5.png
+- name: assets/textures-map-tokens/prop_architecture_road_signs_5.png
   offsetX: 17
   offsetY: 53
   originalHeight: 128
@@ -5379,7 +5379,7 @@ regions:
   textureIndex: 0
   x: 234
   y: 3498
-- name: assets/textures-tokens/nature_flower_tulip_4.png
+- name: assets/textures-map-tokens/nature_flower_tulip_4.png
   offsetX: 38
   offsetY: 105
   originalHeight: 218
@@ -5389,7 +5389,7 @@ regions:
   textureIndex: 0
   x: 865
   y: 3508
-- name: assets/textures-tokens/nature_flower_tulip_5.png
+- name: assets/textures-map-tokens/nature_flower_tulip_5.png
   offsetX: 45
   offsetY: 105
   originalHeight: 218
@@ -5399,7 +5399,7 @@ regions:
   textureIndex: 0
   x: 1238
   y: 3505
-- name: assets/textures-tokens/prop_architecture_torch.png
+- name: assets/textures-map-tokens/prop_architecture_torch.png
   offsetX: 78
   offsetY: 214
   originalHeight: 445
@@ -5409,7 +5409,7 @@ regions:
   textureIndex: 0
   x: 3595
   y: 3383
-- name: assets/textures-tokens/nature_flower_rose_0.png
+- name: assets/textures-map-tokens/nature_flower_rose_0.png
   offsetX: 39
   offsetY: 104
   originalHeight: 218
@@ -5419,7 +5419,7 @@ regions:
   textureIndex: 0
   x: 1739
   y: 3504
-- name: assets/textures-tokens/nature_shrub_sparse_4.png
+- name: assets/textures-map-tokens/nature_shrub_sparse_4.png
   offsetX: 10
   offsetY: 34
   originalHeight: 83
@@ -5429,7 +5429,7 @@ regions:
   textureIndex: 0
   x: 86
   y: 3511
-- name: assets/textures-tokens/nature_shrub_sparse_5.png
+- name: assets/textures-map-tokens/nature_shrub_sparse_5.png
   offsetX: 8
   offsetY: 34
   originalHeight: 83
@@ -5439,7 +5439,7 @@ regions:
   textureIndex: 0
   x: 126
   y: 3511
-- name: assets/textures-tokens/prop_farmland_lodge_0.png
+- name: assets/textures-map-tokens/prop_farmland_lodge_0.png
   offsetX: 19
   offsetY: 20
   originalHeight: 64
@@ -5449,7 +5449,7 @@ regions:
   textureIndex: 0
   x: 2667
   y: 3513
-- name: assets/textures-tokens/nature_shrub_sparse_3.png
+- name: assets/textures-map-tokens/nature_shrub_sparse_3.png
   offsetX: 14
   offsetY: 31
   originalHeight: 83
@@ -5459,7 +5459,7 @@ regions:
   textureIndex: 0
   x: 906
   y: 3508
-- name: assets/textures-tokens/prop_farmland_pile_1.png
+- name: assets/textures-map-tokens/prop_farmland_pile_1.png
   offsetX: 42
   offsetY: 49
   originalHeight: 128
@@ -5469,7 +5469,7 @@ regions:
   textureIndex: 0
   x: 2080
   y: 3513
-- name: assets/textures-tokens/nature_flower_rose_5.png
+- name: assets/textures-map-tokens/nature_flower_rose_5.png
   offsetX: 44
   offsetY: 105
   originalHeight: 218
@@ -5479,7 +5479,7 @@ regions:
   textureIndex: 0
   x: 1071
   y: 3511
-- name: assets/textures-tokens/nature_flower_tulip_3.png
+- name: assets/textures-map-tokens/nature_flower_tulip_3.png
   offsetX: 41
   offsetY: 105
   originalHeight: 218
@@ -5489,7 +5489,7 @@ regions:
   textureIndex: 0
   x: 2274
   y: 3511
-- name: assets/textures-tokens/nature_flower_tulip_0.png
+- name: assets/textures-map-tokens/nature_flower_tulip_0.png
   offsetX: 39
   offsetY: 105
   originalHeight: 218
@@ -5499,7 +5499,7 @@ regions:
   textureIndex: 0
   x: 1036
   y: 3511
-- name: assets/textures-tokens/nature_flower_tulip_2.png
+- name: assets/textures-map-tokens/nature_flower_tulip_2.png
   offsetX: 36
   offsetY: 105
   originalHeight: 218
@@ -5509,7 +5509,7 @@ regions:
   textureIndex: 0
   x: 2
   y: 3512
-- name: assets/textures-tokens/nature_flower_rose_1.png
+- name: assets/textures-map-tokens/nature_flower_rose_1.png
   offsetX: 43
   offsetY: 105
   originalHeight: 218
@@ -5519,7 +5519,7 @@ regions:
   textureIndex: 0
   x: 3219
   y: 3457
-- name: assets/textures-tokens/nature_flower_rose_3.png
+- name: assets/textures-map-tokens/nature_flower_rose_3.png
   offsetX: 41
   offsetY: 105
   originalHeight: 218
@@ -5529,7 +5529,7 @@ regions:
   textureIndex: 0
   x: 3938
   y: 3511
-- name: assets/textures-tokens/nature_flower_tulip_1.png
+- name: assets/textures-map-tokens/nature_flower_tulip_1.png
   offsetX: 41
   offsetY: 104
   originalHeight: 218
@@ -5539,7 +5539,7 @@ regions:
   textureIndex: 0
   x: 3164
   y: 3509
-- name: assets/textures-tokens/prop_architecture_bridge_part.png
+- name: assets/textures-map-tokens/prop_architecture_bridge_part.png
   offsetX: 0
   offsetY: 0
   originalHeight: 19
@@ -5549,7 +5549,7 @@ regions:
   textureIndex: 0
   x: 394
   y: 3514
-- name: assets/textures-tokens/prop_farmland_fence_bar.png
+- name: assets/textures-map-tokens/prop_farmland_fence_bar.png
   offsetX: 43
   offsetY: 38
   originalHeight: 95
@@ -5559,7 +5559,7 @@ regions:
   textureIndex: 0
   x: 448
   y: 3514
-- name: assets/textures-tokens/prop_architecture_stairs_part.png
+- name: assets/textures-map-tokens/prop_architecture_stairs_part.png
   offsetX: 0
   offsetY: 1
   originalHeight: 19
@@ -5569,7 +5569,7 @@ regions:
   textureIndex: 0
   x: 1408
   y: 3514
-- name: assets/textures-tokens/decorations_astral_planet_small_0.png
+- name: assets/textures-map-tokens/decorations_astral_planet_small_0.png
   offsetX: 0
   offsetY: 0
   originalHeight: 25
@@ -5579,7 +5579,7 @@ regions:
   textureIndex: 0
   x: 691
   y: 3513
-- name: assets/textures-tokens/decorations_astral_planet_small_1.png
+- name: assets/textures-map-tokens/decorations_astral_planet_small_1.png
   offsetX: 0
   offsetY: 0
   originalHeight: 25
@@ -5589,7 +5589,7 @@ regions:
   textureIndex: 0
   x: 2050
   y: 3513
-- name: assets/textures-tokens/decorations_astral_planet_small_2.png
+- name: assets/textures-map-tokens/decorations_astral_planet_small_2.png
   offsetX: 0
   offsetY: 0
   originalHeight: 25
@@ -5599,7 +5599,7 @@ regions:
   textureIndex: 0
   x: 2020
   y: 3513
-- name: assets/textures-tokens/decorations_astral_planet_small_4.png
+- name: assets/textures-map-tokens/decorations_astral_planet_small_4.png
   offsetX: 0
   offsetY: 0
   originalHeight: 25
@@ -5609,7 +5609,7 @@ regions:
   textureIndex: 0
   x: 1990
   y: 3513
-- name: assets/textures-tokens/nature_tree_cypress_trunk_3.png
+- name: assets/textures-map-tokens/nature_tree_cypress_trunk_3.png
   offsetX: 124
   offsetY: 245
   originalHeight: 512
@@ -5619,7 +5619,7 @@ regions:
   textureIndex: 0
   x: 2233
   y: 3512
-- name: assets/textures-tokens/nature_tree_cypress_trunk_0.png
+- name: assets/textures-map-tokens/nature_tree_cypress_trunk_0.png
   offsetX: 124
   offsetY: 245
   originalHeight: 512
@@ -5629,7 +5629,7 @@ regions:
   textureIndex: 0
   x: 2552
   y: 3512
-- name: assets/textures-tokens/nature_tree_cypress_trunk_1.png
+- name: assets/textures-map-tokens/nature_tree_cypress_trunk_1.png
   offsetX: 124
   offsetY: 245
   originalHeight: 512
@@ -5639,7 +5639,7 @@ regions:
   textureIndex: 0
   x: 2602
   y: 3512
-- name: assets/textures-tokens/nature_tree_cypress_trunk_2.png
+- name: assets/textures-map-tokens/nature_tree_cypress_trunk_2.png
   offsetX: 124
   offsetY: 245
   originalHeight: 512
@@ -5649,7 +5649,7 @@ regions:
   textureIndex: 0
   x: 2577
   y: 3512
-- name: assets/textures-tokens/nature_tree_cypress_trunk_4.png
+- name: assets/textures-map-tokens/nature_tree_cypress_trunk_4.png
   offsetX: 124
   offsetY: 245
   originalHeight: 512
@@ -5659,7 +5659,7 @@ regions:
   textureIndex: 0
   x: 3618
   y: 3512
-- name: assets/textures-tokens/nature_tree_cypress_trunk_5.png
+- name: assets/textures-map-tokens/nature_tree_cypress_trunk_5.png
   offsetX: 124
   offsetY: 245
   originalHeight: 512
@@ -5669,7 +5669,7 @@ regions:
   textureIndex: 0
   x: 4044
   y: 3512
-- name: assets/textures-tokens/prop_farmland_sack.png
+- name: assets/textures-map-tokens/prop_farmland_sack.png
   offsetX: 0
   offsetY: 0
   originalHeight: 23
@@ -5679,7 +5679,7 @@ regions:
   textureIndex: 0
   x: 4069
   y: 3512
-- name: assets/textures-tokens/prop_architecture_tombstone.png
+- name: assets/textures-map-tokens/prop_architecture_tombstone.png
   offsetX: 0
   offsetY: 23
   originalHeight: 54
@@ -5689,7 +5689,7 @@ regions:
   textureIndex: 0
   x: 3196
   y: 3509
-- name: assets/textures-tokens/nature_tree_conifer_trunk_0.png
+- name: assets/textures-map-tokens/nature_tree_conifer_trunk_0.png
   offsetX: 133
   offsetY: 251
   originalHeight: 512
@@ -5699,7 +5699,7 @@ regions:
   textureIndex: 0
   x: 3732
   y: 3493
-- name: assets/textures-tokens/nature_tree_conifer_trunk_1.png
+- name: assets/textures-map-tokens/nature_tree_conifer_trunk_1.png
   offsetX: 133
   offsetY: 251
   originalHeight: 512
@@ -5709,7 +5709,7 @@ regions:
   textureIndex: 0
   x: 3235
   y: 3497
-- name: assets/textures-tokens/nature_tree_conifer_trunk_2.png
+- name: assets/textures-map-tokens/nature_tree_conifer_trunk_2.png
   offsetX: 133
   offsetY: 251
   originalHeight: 512
@@ -5719,7 +5719,7 @@ regions:
   textureIndex: 0
   x: 1020
   y: 3498
-- name: assets/textures-tokens/nature_tree_conifer_trunk_3.png
+- name: assets/textures-map-tokens/nature_tree_conifer_trunk_3.png
   offsetX: 133
   offsetY: 251
   originalHeight: 512
@@ -5729,7 +5729,7 @@ regions:
   textureIndex: 0
   x: 3732
   y: 3453
-- name: assets/textures-tokens/nature_tree_conifer_trunk_4.png
+- name: assets/textures-map-tokens/nature_tree_conifer_trunk_4.png
   offsetX: 133
   offsetY: 251
   originalHeight: 512
@@ -5739,7 +5739,7 @@ regions:
   textureIndex: 0
   x: 1020
   y: 3458
-- name: assets/textures-tokens/nature_tree_conifer_trunk_5.png
+- name: assets/textures-map-tokens/nature_tree_conifer_trunk_5.png
   offsetX: 133
   offsetY: 251
   originalHeight: 512
@@ -5749,7 +5749,7 @@ regions:
   textureIndex: 0
   x: 3219
   y: 3497
-- name: assets/textures-tokens/nature_tree_globose_trunk_0.png
+- name: assets/textures-map-tokens/nature_tree_globose_trunk_0.png
   offsetX: 131
   offsetY: 250
   originalHeight: 512
@@ -5759,7 +5759,7 @@ regions:
   textureIndex: 0
   x: 2627
   y: 3513
-- name: assets/textures-tokens/nature_tree_globose_trunk_1.png
+- name: assets/textures-map-tokens/nature_tree_globose_trunk_1.png
   offsetX: 131
   offsetY: 250
   originalHeight: 512
@@ -5769,7 +5769,7 @@ regions:
   textureIndex: 0
   x: 2647
   y: 3513
-- name: assets/textures-tokens/nature_tree_globose_trunk_2.png
+- name: assets/textures-map-tokens/nature_tree_globose_trunk_2.png
   offsetX: 131
   offsetY: 250
   originalHeight: 512
@@ -5779,7 +5779,7 @@ regions:
   textureIndex: 0
   x: 942
   y: 3508
-- name: assets/textures-tokens/nature_tree_globose_trunk_3.png
+- name: assets/textures-map-tokens/nature_tree_globose_trunk_3.png
   offsetX: 131
   offsetY: 250
   originalHeight: 512
@@ -5789,7 +5789,7 @@ regions:
   textureIndex: 0
   x: 3974
   y: 3511
-- name: assets/textures-tokens/nature_tree_globose_trunk_4.png
+- name: assets/textures-map-tokens/nature_tree_globose_trunk_4.png
   offsetX: 131
   offsetY: 250
   originalHeight: 512
@@ -5799,7 +5799,7 @@ regions:
   textureIndex: 0
   x: 3643
   y: 3512
-- name: assets/textures-tokens/nature_tree_globose_trunk_5.png
+- name: assets/textures-map-tokens/nature_tree_globose_trunk_5.png
   offsetX: 131
   offsetY: 250
   originalHeight: 512
@@ -5809,7 +5809,7 @@ regions:
   textureIndex: 0
   x: 2130
   y: 3513
-- name: assets/textures-tokens/prop_farmland_chopped_trunk_0.png
+- name: assets/textures-map-tokens/prop_farmland_chopped_trunk_0.png
   offsetX: 131
   offsetY: 250
   originalHeight: 512
@@ -5819,7 +5819,7 @@ regions:
   textureIndex: 0
   x: 2150
   y: 3513
-- name: assets/textures-tokens/prop_farmland_chopped_trunk_1.png
+- name: assets/textures-map-tokens/prop_farmland_chopped_trunk_1.png
   offsetX: 131
   offsetY: 250
   originalHeight: 512
@@ -5829,7 +5829,7 @@ regions:
   textureIndex: 0
   x: 2170
   y: 3513
-- name: assets/textures-tokens/prop_farmland_chopped_trunk_2.png
+- name: assets/textures-map-tokens/prop_farmland_chopped_trunk_2.png
   offsetX: 131
   offsetY: 250
   originalHeight: 512
@@ -5839,7 +5839,7 @@ regions:
   textureIndex: 0
   x: 2190
   y: 3513
-- name: assets/textures-tokens/prop_farmland_fence_post.png
+- name: assets/textures-map-tokens/prop_farmland_fence_post.png
   offsetX: 23
   offsetY: 20
   originalHeight: 64
@@ -5849,7 +5849,7 @@ regions:
   textureIndex: 0
   x: 2210
   y: 3513
-- name: assets/textures-tokens/prop_architecture_fence_high_3.png
+- name: assets/textures-map-tokens/prop_architecture_fence_high_3.png
   offsetX: 13
   offsetY: 38
   originalHeight: 86
@@ -5859,7 +5859,7 @@ regions:
   textureIndex: 0
   x: 2774
   y: 3455
-- name: assets/textures-tokens/prop_architecture_fence_high_4.png
+- name: assets/textures-map-tokens/prop_architecture_fence_high_4.png
   offsetX: 13
   offsetY: 38
   originalHeight: 86
@@ -5869,7 +5869,7 @@ regions:
   textureIndex: 0
   x: 3994
   y: 3456
-- name: assets/textures-tokens/prop_architecture_fence_high_5.png
+- name: assets/textures-map-tokens/prop_architecture_fence_high_5.png
   offsetX: 13
   offsetY: 38
   originalHeight: 86
@@ -5879,7 +5879,7 @@ regions:
   textureIndex: 0
   x: 3664
   y: 3457
-- name: assets/textures-tokens/prop_architecture_fence_high_0.png
+- name: assets/textures-map-tokens/prop_architecture_fence_high_0.png
   offsetX: 13
   offsetY: 38
   originalHeight: 86
@@ -5889,7 +5889,7 @@ regions:
   textureIndex: 0
   x: 2774
   y: 3494
-- name: assets/textures-tokens/prop_architecture_fence_high_1.png
+- name: assets/textures-map-tokens/prop_architecture_fence_high_1.png
   offsetX: 13
   offsetY: 38
   originalHeight: 86
@@ -5899,7 +5899,7 @@ regions:
   textureIndex: 0
   x: 3994
   y: 3494
-- name: assets/textures-tokens/prop_architecture_fence_high_2.png
+- name: assets/textures-map-tokens/prop_architecture_fence_high_2.png
   offsetX: 13
   offsetY: 38
   originalHeight: 86
@@ -5910,7 +5910,7 @@ regions:
   x: 3664
   y: 3495
 textures:
-- file: tokens_0.png
+- file: map-tokens_0.png
   height: 4096
   width: 4096
 options:

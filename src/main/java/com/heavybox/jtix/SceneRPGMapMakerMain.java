@@ -82,7 +82,7 @@ public class SceneRPGMapMakerMain implements Scene, SceneRPGMapMaker {
         }
 
         try {
-            ToolsTexturePacker.packTextures("assets/texture-packs", "tokens", 0, 2, ToolsTexturePacker.TexturePackSize.XX_LARGE_8192, "assets/textures-tokens", true);
+            ToolsTexturePacker.packTextures("assets/texture-packs", "map-tokens", 0, 2, ToolsTexturePacker.TexturePackSize.XX_LARGE_8192, "assets/textures-map-tokens", true);
             ToolsTexturePacker.packTextures("assets/texture-packs", "user-interface-icons", 0, 2, ToolsTexturePacker.TexturePackSize.XX_LARGE_8192, "assets/user-interface-icons", true);
         } catch (Exception e) {
             System.out.println(e.getMessage());
