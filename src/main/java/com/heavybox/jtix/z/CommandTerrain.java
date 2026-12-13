@@ -11,6 +11,7 @@ public class CommandTerrain extends Command {
     public float tint = Color.WHITE.toFloatBits();
     public Tool_1_Terrain_old.Target target;
     public Tool_new.Mode mode;
+    public boolean add = true;
     public int groundIndex;
     public int liquidIndex;
     public int brushIndex;

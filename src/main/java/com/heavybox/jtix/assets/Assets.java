@@ -368,16 +368,18 @@ public final class Assets {
         return directory.exists() && directory.isDirectory();
     }
 
-    // TODO: test
-    public static Array<String> getDirectoryFiles(final String dirpath, final boolean recursive, final String ...extensions) {
-        if (!directoryExists(dirpath)) throw new IllegalArgumentException("Path: " + dirpath + " does not exist or is not a directory.");
+    public static Array<String> getDirectoryFiles(final String directoryPath, final boolean recursive, final String... extensions) {
+        if (!directoryExists(directoryPath)) throw new IllegalArgumentException("Path: " + directoryPath + " does not exist or is not a directory.");
+
         Array<String> paths = new Array<>();
-        File directory = new File(dirpath);
+        File directory = new File(directoryPath);
         File[] children = directory.listFiles();
         assert children != null;
         for (File child : children) {
-            if (child.isFile() && hasExtension(child, extensions)) paths.add(child.getPath());
-            else if (child.isDirectory() && recursive) getDirectoryFiles(child.getPath(), extensions, paths);
+            if (child.isFile() && hasExtension(child, extensions))
+                paths.add(child.getPath().replace('\\', '/'));
+            else if (child.isDirectory() && recursive)
+                getDirectoryFiles(child.getPath(), extensions, paths);
         }
         return paths;
     }
@@ -387,7 +389,7 @@ public final class Assets {
         File[] children = directory.listFiles();
         assert children != null;
         for (File child : children) {
-            if (child.isFile() && hasExtension(child, extensions)) collector.add(child.getPath());
+            if (child.isFile() && hasExtension(child, extensions)) collector.add(child.getPath().replace('\\', '/'));
             else if (child.isDirectory()) getDirectoryFiles(child.getPath(), extensions, collector);
         }
     }

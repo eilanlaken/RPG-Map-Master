@@ -9,6 +9,7 @@ import org.lwjgl.opengl.GL11;
 
 import static org.lwjgl.opengl.GL11.*;
 
+@Deprecated
 public class MapSurface_0_Terrain implements MapSurface {
 
     public int width, height;
@@ -22,8 +23,6 @@ public class MapSurface_0_Terrain implements MapSurface {
 
     private int groundBaseTextureIndex = 0;
     private int liquidBaseTextureIndex = 2;
-    private float uvScaleFactorGround = 1; // TODO
-    private float uvScaleFactorLiquid = 1; // TODO
     private final Texture[] terrainGrounds = new Texture[12];
     private final Texture[] terrainLiquids = new Texture[5];
 
@@ -68,26 +67,26 @@ public class MapSurface_0_Terrain implements MapSurface {
 
         camera = new Camera(Camera.Mode.ORTHOGRAPHIC, width, height, 1, 0, 100, 75);
 
-        terrainGrounds[0] = Assets.get("assets/textures-layer-0/terrain_land_grass_0.jpg");
-        terrainGrounds[1] = Assets.get("assets/textures-layer-0/terrain_land_grass_1.jpg");
-        terrainGrounds[2] = Assets.get("assets/textures-layer-0/terrain_land_grass_2.jpg");
-        terrainGrounds[3] = Assets.get("assets/textures-layer-0/terrain_land_sand_0.jpg");
-        terrainGrounds[4] = Assets.get("assets/textures-layer-0/terrain_land_stone_0.jpg");
-        terrainGrounds[5] = Assets.get("assets/textures-layer-0/terrain_land_stone_1.jpg");
-        terrainGrounds[6] = Assets.get("assets/textures-layer-0/terrain_land_dirt_0.jpg");
-        terrainGrounds[7] = Assets.get("assets/textures-layer-0/terrain_land_dirt_1.jpg");
-        terrainGrounds[8] = Assets.get("assets/textures-layer-0/terrain_land_road_0.jpg");
-        terrainGrounds[9] = Assets.get("assets/textures-layer-0/terrain_land_rocks_0.jpg");
-        terrainGrounds[10] = Assets.get("assets/textures-layer-0/terrain_land_parchment_0.jpg");
-        terrainGrounds[11] = Assets.get("assets/textures-layer-0/terrain_land_parchment_1.jpg");
+        terrainGrounds[0] = Assets.get("assets/textures-map-terrain/terrain_land_grass_0.jpg");
+        terrainGrounds[1] = Assets.get("assets/textures-map-terrain/terrain_land_grass_1.jpg");
+        terrainGrounds[2] = Assets.get("assets/textures-map-terrain/terrain_land_grass_2.jpg");
+        terrainGrounds[3] = Assets.get("assets/textures-map-terrain/terrain_land_sand_0.jpg");
+        terrainGrounds[4] = Assets.get("assets/textures-map-terrain/terrain_land_stone_0.jpg");
+        terrainGrounds[5] = Assets.get("assets/textures-map-terrain/terrain_land_stone_1.jpg");
+        terrainGrounds[6] = Assets.get("assets/textures-map-terrain/terrain_land_dirt_0.jpg");
+        terrainGrounds[7] = Assets.get("assets/textures-map-terrain/terrain_land_dirt_1.jpg");
+        terrainGrounds[8] = Assets.get("assets/textures-map-terrain/terrain_land_road_0.jpg");
+        terrainGrounds[9] = Assets.get("assets/textures-map-terrain/terrain_land_rocks_0.jpg");
+        terrainGrounds[10] = Assets.get("assets/textures-map-terrain/terrain_land_parchment_0.jpg");
+        terrainGrounds[11] = Assets.get("assets/textures-map-terrain/terrain_land_parchment_1.jpg");
 
-        terrainLiquids[0] = Assets.get("assets/textures-layer-0/terrain_liquid_water_0.jpg");
-        terrainLiquids[1] = Assets.get("assets/textures-layer-0/terrain_liquid_water_1.jpg");
-        terrainLiquids[2] = Assets.get("assets/textures-layer-0/terrain_liquid_water_2.jpg");
-        terrainLiquids[3] = Assets.get("assets/textures-layer-0/terrain_liquid_water_3.jpg");
-        terrainLiquids[4] = Assets.get("assets/textures-layer-0/terrain_liquid_water_4.jpg");
+        terrainLiquids[0] = Assets.get("assets/textures-map-terrain/terrain_liquid_water_0.jpg");
+        terrainLiquids[1] = Assets.get("assets/textures-map-terrain/terrain_liquid_water_1.jpg");
+        terrainLiquids[2] = Assets.get("assets/textures-map-terrain/terrain_liquid_water_2.jpg");
+        terrainLiquids[3] = Assets.get("assets/textures-map-terrain/terrain_liquid_water_3.jpg");
+        terrainLiquids[4] = Assets.get("assets/textures-map-terrain/terrain_liquid_water_4.jpg");
 
-        terrainSteepness = Assets.get("assets/textures-layer-0/terrain_material_rock.jpg");
+        terrainSteepness = Assets.get("assets/textures-map-terrain/terrain_material_rock.jpg");
 
         brushesAdd[0] = Assets.get("assets/brushes/brush_terrain_add_0.png");
         brushesAdd[1] = Assets.get("assets/brushes/brush_terrain_add_1.png");
@@ -156,8 +155,8 @@ public class MapSurface_0_Terrain implements MapSurface {
             int groundIndex = cmd.groundIndex % terrainGrounds.length;
             Texture groundSrcImg = terrainGrounds[groundIndex];
             renderer2D.setShaderUniform("u_texture_reveal", groundSrcImg);
-            renderer2D.setShaderUniform("u_width", uvScaleFactorGround * groundSrcImg.width);
-            renderer2D.setShaderUniform("u_height", uvScaleFactorGround * groundSrcImg.height);
+            renderer2D.setShaderUniform("u_width", groundSrcImg.width);
+            renderer2D.setShaderUniform("u_height", groundSrcImg.height);
             renderer2D.setColor(cmd.tint);
             renderer2D.drawTexture(brushesAdd[cmd.brushIndex], cmd.x, cmd.y, cmd.deg, cmd.sclX, cmd.sclY);
         }
@@ -173,8 +172,8 @@ public class MapSurface_0_Terrain implements MapSurface {
             int liquidIndex = cmd.liquidIndex % terrainLiquids.length;
             Texture liquidSrcImg = terrainLiquids[liquidIndex];
             renderer2D.setShaderUniform("u_texture_reveal", liquidSrcImg);
-            renderer2D.setShaderUniform("u_width", uvScaleFactorLiquid * liquidSrcImg.width);
-            renderer2D.setShaderUniform("u_height", uvScaleFactorLiquid * liquidSrcImg.height);
+            renderer2D.setShaderUniform("u_width", liquidSrcImg.width);
+            renderer2D.setShaderUniform("u_height", liquidSrcImg.height);
             renderer2D.setColor(cmd.tint);
             renderer2D.drawTexture(brushesAdd[cmd.brushIndex],cmd.x,cmd.y,cmd.deg,cmd.sclX,cmd.sclY);
         }
@@ -198,10 +197,10 @@ public class MapSurface_0_Terrain implements MapSurface {
         renderer2D.begin(camera);
         renderer2D.blendingSet(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA, GL_ONE, GL_ONE_MINUS_SRC_ALPHA);
         renderer2D.setShader(shader_terrain);
-        renderer2D.setShaderUniform("u_width_groundBase", uvScaleFactorGround * terrainGrounds[groundBaseTextureIndex].width);
-        renderer2D.setShaderUniform("u_height_groundBase", uvScaleFactorGround * terrainGrounds[groundBaseTextureIndex].height);
-        renderer2D.setShaderUniform("u_width_liquidBase", uvScaleFactorLiquid * terrainLiquids[liquidBaseTextureIndex].width);
-        renderer2D.setShaderUniform("u_height_liquidBase", uvScaleFactorLiquid * terrainLiquids[liquidBaseTextureIndex].height);
+        renderer2D.setShaderUniform("u_width_groundBase", terrainGrounds[groundBaseTextureIndex].width);
+        renderer2D.setShaderUniform("u_height_groundBase", terrainGrounds[groundBaseTextureIndex].height);
+        renderer2D.setShaderUniform("u_width_liquidBase", terrainLiquids[liquidBaseTextureIndex].width);
+        renderer2D.setShaderUniform("u_height_liquidBase", terrainLiquids[liquidBaseTextureIndex].height);
         renderer2D.setShaderUniform("u_texture_ground_base", terrainGrounds[groundBaseTextureIndex]);
         renderer2D.setShaderUniform("u_texture_ground", ground.getDefaultColorAttachment());
         renderer2D.setShaderUniform("u_texture_liquid_base", terrainLiquids[liquidBaseTextureIndex]);

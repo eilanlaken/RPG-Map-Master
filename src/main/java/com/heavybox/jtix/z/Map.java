@@ -28,21 +28,17 @@ public class Map {
     public int width; // 1920
     public int height; // 1080
 
-    public MapSurface_0_Terrain surface_0_terrain; // Terrain and farmlands layer
-    public MapSurface_1_Tokens mapSurface_1_tokens; // Token layer
+    //public MapSurface_0_Terrain surface_0_terrain; // Terrain and farmlands layer
+    //public MapSurface_1_Tokens mapSurface_1_tokens; // Token layer
+    public MapTerrain mapTerrain;
+    public MapTokens mapTokens;
 
-    // Decorations layer
-
-    // Text layer
 
     public FrameBuffer mapFinal;
-
     private int commandsIndex = 0;
     public Array<Command> commandsHistory = new Array<>(true, 10);
     public Array<Command> commandsQueue = new Array<>(true, 10);
-
     private final Camera camera;
-
 
     private boolean needsRedraw = false;
 
@@ -50,8 +46,10 @@ public class Map {
         this.width = width;
         this.height = height;
         camera = new Camera(Camera.Mode.ORTHOGRAPHIC, width, height, 1, 0, 100, 75);
-        surface_0_terrain = new MapSurface_0_Terrain(width, height);
-        mapSurface_1_tokens = new MapSurface_1_Tokens(width, height);
+//        surface_0_terrain = new MapSurface_0_Terrain(width, height);
+//        mapSurface_1_tokens = new MapSurface_1_Tokens(width, height);
+        mapTerrain = new MapTerrain(width, height);
+        mapTokens = new MapTokens(width, height);
         mapFinal = new FrameBuffer(width, height);
     }
 
@@ -60,21 +58,23 @@ public class Map {
         this.width = width;
         this.height = height;
         camera = new Camera(Camera.Mode.ORTHOGRAPHIC, width, height, 1, 0, 100, 75);
-        surface_0_terrain = new MapSurface_0_Terrain(width, height);
-        mapSurface_1_tokens = new MapSurface_1_Tokens(width, height, loadedTokens);
+//        surface_0_terrain = new MapSurface_0_Terrain(width, height);
+//        mapSurface_1_tokens = new MapSurface_1_Tokens(width, height, loadedTokens);
+        mapTerrain = new MapTerrain(width, height);
+        mapTokens = new MapTokens(width, height, loadedTokens);
         mapFinal = new FrameBuffer(width, height);
 
-        Graphics.bindFrameBuffer(surface_0_terrain.ground);
+        Graphics.bindFrameBuffer(mapTerrain.ground);
         renderer2D.begin(camera);
         renderer2D.drawTexture(ground, 0,0,0,1,1);
         renderer2D.end();
 
-        Graphics.bindFrameBuffer(surface_0_terrain.liquid);
+        Graphics.bindFrameBuffer(mapTerrain.liquid);
         renderer2D.begin(camera);
         renderer2D.drawTexture(liquid, 0,0,0,1,1);
         renderer2D.end();
 
-        Graphics.bindFrameBuffer(surface_0_terrain.blendMap);
+        Graphics.bindFrameBuffer(mapTerrain.blendMap);
         renderer2D.begin(camera);
         renderer2D.drawTexture(blendMap, 0,0,0,1,1);
         renderer2D.end();
@@ -96,7 +96,7 @@ public class Map {
         out.clear();
         float r2 = radius * radius;
 
-        for (Token token : mapSurface_1_tokens.allTokens) {
+        for (Token token : mapTokens.allTokens) {
             if (!filter.test(token)) continue;
 
             float dx = token.getX() - centerX;
@@ -110,7 +110,7 @@ public class Map {
 
     public void getAllTokensInCircleByEnumValue(Enum<?> type, float centerX, float centerY, float radius, Set<Token> out) {
         float r2 = radius * radius;
-        for (Token token : mapSurface_1_tokens.allTokens) {
+        for (Token token : mapTokens.allTokens) {
             if (token.tokenType != type) continue;
 
             float dx = token.getX() - centerX;
@@ -124,7 +124,7 @@ public class Map {
 
     public void getAllTokensInCircleByEnumClass(Class<? extends Enum<?>> type, float centerX, float centerY, float radius, Set<Token> out) {
         float r2 = radius * radius;
-        for (Token token : mapSurface_1_tokens.allTokens) {
+        for (Token token : mapTokens.allTokens) {
             if (token.tokenType.getClass() != type) continue;
 
             float dx = token.getX() - centerX;
@@ -138,21 +138,21 @@ public class Map {
 
     public void getAllTokensByRegion(TextureRegion region, Array<Token> out) {
         out.clear();
-        for (Token token : mapSurface_1_tokens.allTokens) {
+        for (Token token : mapTokens.allTokens) {
             if (token.regions[0] == region) out.add(token);
         }
     }
 
     public void getAllTokensByType(Enum<?> type, Array<Token> out) {
         out.clear();
-        for (Token token : mapSurface_1_tokens.allTokens) {
+        for (Token token : mapTokens.allTokens) {
             if (token.tokenType == type) out.add(token);
         }
     }
 
     private void executeCommand(Command command) {
-        if (command.getSurface() == Command.Surface.TERRAIN) surface_0_terrain.executeCommand(command);
-        if (command.getSurface() == Command.Surface.TOKENS)  mapSurface_1_tokens.executeCommand(command);
+        if (command.getSurface() == Command.Surface.TERRAIN) mapTerrain.executeCommand(command);
+        if (command.getSurface() == Command.Surface.TOKENS)  mapTokens.executeCommand(command);
     }
 
     // TODO
@@ -166,8 +166,8 @@ public class Map {
     }
 
     public void render(Renderer2D renderer2D) {
-        surface_0_terrain.applyChanges(renderer2D);
-        mapSurface_1_tokens.applyChanges(renderer2D);
+        mapTerrain.applyChanges(renderer2D);
+        mapTokens.applyChanges(renderer2D);
 
         Graphics.bindFrameBuffer(mapFinal);
         GL11.glClearColor(1.0f,1.0f,1.0f,1);
@@ -176,9 +176,9 @@ public class Map {
         renderer2D.blendingSet(GL_ONE, GL_ONE_MINUS_SRC_ALPHA);
 
         // render layer-0
-        renderer2D.drawTexture(surface_0_terrain.getTexture(), 0, 0, 0, 1,1);
+        renderer2D.drawTexture(mapTerrain.getTexture(), 0, 0, 0, 1,1);
         // render layer-3
-        renderer2D.drawTexture(mapSurface_1_tokens.getTexture(), 0, 0, 0, 1,1);
+        renderer2D.drawTexture(mapTokens.getTexture(), 0, 0, 0, 1,1);
 
         renderer2D.end();
         needsRedraw = false;
@@ -191,9 +191,9 @@ public class Map {
     // TODO: delete
     @Deprecated public void exportLayerAsImage(int layer) {
         Texture texture;
-        if (layer == 0) texture = surface_0_terrain.getTexture();
-        else if (layer == 3) texture = mapSurface_1_tokens.getTexture();
-        else texture = mapSurface_1_tokens.getTexture();
+        if (layer == 0) texture = mapTerrain.getTexture();
+        else if (layer == 3) texture = mapTokens.getTexture();
+        else texture = mapTokens.getTexture();
 
         ByteBuffer buffer = texture.getBytes();
 
@@ -225,7 +225,7 @@ public class Map {
     }
 
     @Deprecated public void exportTerrainAsImage(final String path) {
-        Assets.saveImage(path, surface_0_terrain.getTexture());
+        Assets.saveImage(path, mapTerrain.getTexture());
     }
 
 
@@ -240,7 +240,7 @@ public class Map {
     @Deprecated public JsonElement serializeTokens() {
         JsonObject json = new JsonObject();
         JsonArray tokens = new JsonArray();
-        for (Token token : mapSurface_1_tokens.allTokens) tokens.add(token.serialize());
+        for (Token token : mapTokens.allTokens) tokens.add(token.serialize());
         json.add("tokens", tokens);
         return json;
     }
@@ -252,7 +252,7 @@ public class Map {
             out.putNextEntry(new ZipEntry("tokens.json"));
             JsonObject json = new JsonObject();
             JsonArray tokens = new JsonArray();
-            for (Token token : mapSurface_1_tokens.allTokens) tokens.add(token.serialize());
+            for (Token token : mapTokens.allTokens) tokens.add(token.serialize());
             json.add("tokens", tokens);
             byte[] bytes = json.toString().getBytes(StandardCharsets.UTF_8);
             out.write(bytes);
@@ -260,19 +260,19 @@ public class Map {
 
             // Ground
             out.putNextEntry(new ZipEntry("ground.png"));
-            BufferedImage ground = surface_0_terrain.getGroundTexture().getBufferedImage();
+            BufferedImage ground = mapTerrain.getGroundTexture().getBufferedImage();
             ImageIO.write(ground, "png", out);
             out.closeEntry();
 
             // Liquid
             out.putNextEntry(new ZipEntry("liquid.png"));
-            BufferedImage liquid = surface_0_terrain.getLiquidTexture().getBufferedImage();
+            BufferedImage liquid = mapTerrain.getLiquidTexture().getBufferedImage();
             ImageIO.write(liquid, "png", out);
             out.closeEntry();
 
             // Blend Map
             out.putNextEntry(new ZipEntry("blendMap.png"));
-            BufferedImage blendMap = surface_0_terrain.getBlendMapTexture().getBufferedImage();
+            BufferedImage blendMap = mapTerrain.getBlendMapTexture().getBufferedImage();
             ImageIO.write(blendMap, "png", out);
             out.closeEntry();
 

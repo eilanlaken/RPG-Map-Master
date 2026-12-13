@@ -3,6 +3,7 @@ package com.heavybox.jtix.collections;
 import com.heavybox.jtix.math.MathUtils;
 
 import java.util.*;
+import java.util.function.Predicate;
 
 public class Array<T> implements Iterable<T> {
 
@@ -25,6 +26,13 @@ public class Array<T> implements Iterable<T> {
         capacity = Math.max(1, capacity);
         this.ordered = ordered;
         items = (T[])new Object[capacity];
+    }
+
+    @SafeVarargs
+    public Array(boolean ordered, T... values) {
+        this.ordered = ordered;
+        this.size = values.length;
+        this.items = Arrays.copyOf(values, values.length);
     }
 
     /** Creates a new array with {@link #items} of the specified type.
@@ -235,7 +243,6 @@ public class Array<T> implements Iterable<T> {
         return -1;
     }
 
-    // TODO: test
     public int removeValue(T value, boolean identity) {
         T[] items = this.items;
         if (identity || value == null) {
@@ -257,7 +264,7 @@ public class Array<T> implements Iterable<T> {
     }
 
     public T removeIndex(int index) {
-        if (index >= size) throw new IndexOutOfBoundsException("index can't be >= size: " + index + " >= " + size);
+        if (index < 0 || index >= size) throw new IndexOutOfBoundsException("index can't be >= size or < 0 " + index);
         T[] items = this.items;
         T value = items[index];
         size--;
@@ -269,38 +276,39 @@ public class Array<T> implements Iterable<T> {
         return value;
     }
 
-    public boolean removeAll (Array<? extends T> array, boolean identity) {
-        int size = this.size;
+    public boolean removeAll(Array<? extends T> array, boolean identity) {
         int startSize = size;
-        T[] items = this.items;
+        int arraySize = array.size;
+
         if (identity) {
-            for (int i = 0, n = array.size; i < n; i++) {
+            for (int i = 0; i < arraySize; i++) {
                 T item = array.get(i);
+
                 for (int ii = 0; ii < size; ii++) {
                     if (item == items[ii]) {
                         removeIndex(ii);
-                        size--;
-                        break;
+                        ii--;
                     }
                 }
             }
         } else {
-            for (int i = 0, n = array.size; i < n; i++) {
+            for (int i = 0; i < arraySize; i++) {
                 T item = array.get(i);
+
                 for (int ii = 0; ii < size; ii++) {
-                    if (item.equals(items[ii])) {
+                    if (Objects.equals(item, items[ii])) {
                         removeIndex(ii);
-                        size--;
-                        break;
+                        ii--;
                     }
                 }
             }
         }
+
         return size != startSize;
     }
 
     /** Removes the items between the specified indices, inclusive. */
-    public void removeRange (int start, int end) {
+    public void removeRange(int start, int end) {
         int n = size;
         if (end >= n) throw new IndexOutOfBoundsException("end can't be >= size: " + end + " >= " + size);
         if (start > end) throw new IndexOutOfBoundsException("start can't be > end: " + start + " > " + end);
@@ -315,6 +323,37 @@ public class Array<T> implements Iterable<T> {
         for (int i = lastIndex; i < n; i++)
             items[i] = null;
         size = n - count;
+    }
+
+    /** Removes items based on a predicate. */
+    public void removeIf(Predicate<T> condition) {
+        if (ordered) {
+            int write = 0;
+            for (int read = 0; read < size; read++) {
+                T item = items[read];
+                if (!condition.test(item)) {
+                    items[write++] = item;
+                }
+            }
+            // Clear references to removed elements
+            for (int i = write; i < size; i++) {
+                items[i] = null;
+            }
+            size = write;
+            return;
+        }
+
+        // ordered
+        int i = 0;
+        while (i < size) {
+            T item = items[i];
+            if (condition.test(item)) {
+                items[i] = items[size - 1];
+                size--;
+            } else {
+                i++;
+            }
+        }
     }
 
     public T pop() {

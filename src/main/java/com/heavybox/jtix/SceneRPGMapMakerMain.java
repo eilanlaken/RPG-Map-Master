@@ -46,7 +46,8 @@ public class SceneRPGMapMakerMain implements Scene, SceneRPGMapMaker {
 
     // tools - refactor immediately after working version
     public Map map;
-    public final Tool_new[] tools = new Tool_new[8];
+    //public final Tool_new[] tools = new Tool_new[8];
+    public Array<Tool> tools = new Array<>(true, 10);
     public int activeToolIndex = 0;
     public int activeLayerIndex = 1;
 
@@ -63,6 +64,7 @@ public class SceneRPGMapMakerMain implements Scene, SceneRPGMapMaker {
 
     @Override
     public void start() {
+        // generate theme
         try {
             // option
             ToolsThemeGenerator.optionImageOnPath = "assets/user-interface-theme/option-on.png";
@@ -81,6 +83,7 @@ public class SceneRPGMapMakerMain implements Scene, SceneRPGMapMaker {
             System.out.println(e.getMessage());
         }
 
+        // pack textures (tokens for the default map, ui icons)
         try {
             ToolsTexturePacker.packTextures("assets/texture-packs", "map-tokens", 0, 2, ToolsTexturePacker.TexturePackSize.XX_LARGE_8192, "assets/textures-map-tokens", true);
             ToolsTexturePacker.packTextures("assets/texture-packs", "user-interface-icons", 0, 2, ToolsTexturePacker.TexturePackSize.XX_LARGE_8192, "assets/user-interface-icons", true);
@@ -88,50 +91,20 @@ public class SceneRPGMapMakerMain implements Scene, SceneRPGMapMaker {
             System.out.println(e.getMessage());
         }
 
-        // load async
-        // brushes - add
-        Assets.loadTexture("assets/brushes/brush_terrain_add_0.png", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
-        Assets.loadTexture("assets/brushes/brush_terrain_add_1.png", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
-        Assets.loadTexture("assets/brushes/brush_terrain_add_2.png", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
-        Assets.loadTexture("assets/brushes/brush_terrain_add_3.png", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
-        Assets.loadTexture("assets/brushes/brush_terrain_add_4.png", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
-        Assets.loadTexture("assets/brushes/brush_terrain_add_5.png", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
-        Assets.loadTexture("assets/brushes/brush_terrain_add_6.png", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
-        Assets.loadTexture("assets/brushes/brush_terrain_add_7.png", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
-        Assets.loadTexture("assets/brushes/brush_terrain_add_8.png", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
-        // brushes - sub
-        Assets.loadTexture("assets/brushes/brush_terrain_sub_0.png", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
-        Assets.loadTexture("assets/brushes/brush_terrain_sub_1.png", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
-        Assets.loadTexture("assets/brushes/brush_terrain_sub_2.png", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
-        Assets.loadTexture("assets/brushes/brush_terrain_sub_3.png", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
-        Assets.loadTexture("assets/brushes/brush_terrain_sub_4.png", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
-        Assets.loadTexture("assets/brushes/brush_terrain_sub_5.png", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
-        Assets.loadTexture("assets/brushes/brush_terrain_sub_6.png", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
-        Assets.loadTexture("assets/brushes/brush_terrain_sub_7.png", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
-        Assets.loadTexture("assets/brushes/brush_terrain_sub_8.png", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
-
-        // layer 0 - terrain textures
-        Assets.loadTexture("assets/textures-layer-0/terrain_land_dirt_0.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        Assets.loadTexture("assets/textures-layer-0/terrain_land_dirt_1.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        Assets.loadTexture("assets/textures-layer-0/terrain_land_grass_0.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        Assets.loadTexture("assets/textures-layer-0/terrain_land_grass_1.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        Assets.loadTexture("assets/textures-layer-0/terrain_land_grass_2.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        Assets.loadTexture("assets/textures-layer-0/terrain_land_road_0.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        Assets.loadTexture("assets/textures-layer-0/terrain_land_rocks_0.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        Assets.loadTexture("assets/textures-layer-0/terrain_land_sand_0.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        Assets.loadTexture("assets/textures-layer-0/terrain_land_stone_0.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        Assets.loadTexture("assets/textures-layer-0/terrain_land_stone_1.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        Assets.loadTexture("assets/textures-layer-0/terrain_land_parchment_0.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        Assets.loadTexture("assets/textures-layer-0/terrain_land_parchment_1.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        Assets.loadTexture("assets/textures-layer-0/terrain_liquid_water_0.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        Assets.loadTexture("assets/textures-layer-0/terrain_liquid_water_1.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        Assets.loadTexture("assets/textures-layer-0/terrain_liquid_water_2.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        Assets.loadTexture("assets/textures-layer-0/terrain_liquid_water_3.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        Assets.loadTexture("assets/textures-layer-0/terrain_liquid_water_4.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        Assets.loadTexture("assets/textures-layer-0/terrain_material_rock.jpg", Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
-        // tokens - TODO: remove the layer_3
-        //Assets.loadTexturePack("assets/texture-packs/tokens.yml", Texture.FilterMag.NEAREST, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, 4);
-        Assets.loadTexturePack("assets/texture-packs/layer_3.yml", Texture.FilterMag.NEAREST, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, 4);
+        // load terrain brushes
+        Array<String> terrain_brush_paths = Assets.getDirectoryFiles("assets/textures-map-terrain", true);
+        terrain_brush_paths.removeIf(path -> !path.startsWith("assets/textures-map-terrain/brush"));
+        for (final String path : terrain_brush_paths) {
+            Assets.loadTexture(path, Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.CLAMP_TO_EDGE, Texture.Wrap.CLAMP_TO_EDGE, 1);
+        }
+        // load terrain textures
+        Array<String> terrain_surfaces_paths = Assets.getDirectoryFiles("assets/textures-map-terrain", true);
+        terrain_surfaces_paths.removeIf(path -> !path.startsWith("assets/textures-map-terrain/terrain"));
+        for (final String path : terrain_surfaces_paths) {
+            Assets.loadTexture(path, Texture.FilterMag.LINEAR, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, Texture.Wrap.MIRRORED_REPEAT, Texture.Wrap.MIRRORED_REPEAT, 1);
+        }
+        Assets.loadTexturePack("assets/texture-packs/map-tokens.yml", Texture.FilterMag.NEAREST, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, 4);
+        //Assets.loadTexturePack("assets/texture-packs/layer_3.yml", Texture.FilterMag.NEAREST, Texture.FilterMin.LINEAR_MIPMAP_LINEAR, 4);
         // user-interface
         Assets.loadTexturePack("assets/texture-packs/user-interface-icons.yml");
         Assets.loadTheme("assets/texture-packs/user-interface-theme.yml");
@@ -151,27 +124,16 @@ public class SceneRPGMapMakerMain implements Scene, SceneRPGMapMaker {
             map = new Map(width, height, loadData.ground, loadData.liquid, loadData.blendMap, loadData.tokens, renderer2D);
         }
 
-        // user - interface
-        /*
-        WidgetNodeActionsBar actionsBar = new WidgetNodeActionsBar();
-        WidgetNodeStatisticsBar statisticsBar = new WidgetNodeStatisticsBar(this);
-        toolbar = new WidgetNodeToolbar(this);
-        toolSettings = new WidgetNodeToolSettings();
-        widgetStatisticsBar.addNode(statisticsBar);
-        widgetActionsBar.addNodes(actionsBar);
-        widgetTools.addNodes(toolSettings, toolbar);
-        */
+
         camera.update();
 
-        //Tools.initTools(this);
         // init tools
-        tools[0] = new Tool_1_Terrain_old(this);
-        tools[1] = new Tool_2_Nature(this);
-        tools[2] = new Tool_3_Geology(this);
-        tools[3] = new Tool_4_Props(this);
-        tools[4] = new Tool_5_Architecture(this);
-        tools[5] = new Tool_6_Decorations_old(this);
-        tools[activeToolIndex].activate();
+        tools.add(new Tool_1_Terrain(this));
+        //...
+        selectTool(0);
+        for (Tool tool : tools) {
+            Input.registerEventHandler(tool);
+        }
 
         Theme theme = Assets.get("assets/texture-packs/user-interface-theme.yml");
         UserInterface.setTheme(theme);
@@ -306,7 +268,7 @@ public class SceneRPGMapMakerMain implements Scene, SceneRPGMapMaker {
         // update tools
         screen.set(Input.mouse.getX(), Input.mouse.getY(), 0);
         camera.unProject(screen);
-        Tool_new activeTool = tools[activeToolIndex];
+        Tool activeTool = tools.get(activeToolIndex);
         activeTool.x = screen.x;
         activeTool.y = screen.y;
         activeTool.update(Graphics.getDeltaTime());
@@ -314,13 +276,8 @@ public class SceneRPGMapMakerMain implements Scene, SceneRPGMapMaker {
 
         // draw tools overlay
         renderer2D.begin(camera);
-        //Tools.renderToolOverlay(renderer2D, screen.x, screen.y);
-        tools[activeToolIndex].renderToolOverlay(renderer2D, screen.x, screen.y);
+        tools.get(activeToolIndex).renderToolOverlay(renderer2D, screen.x, screen.y);
         renderer2D.setShader(null);
-        renderer2D.end();
-
-        renderer2D.begin();
-        tools[activeToolIndex].renderToolText(renderer2D, Input.mouse.getX() - Graphics.getWindowWidth() * 0.5f, Graphics.getWindowHeight() * 0.5f - Input.mouse.getY());
         renderer2D.end();
 
         //UserInterface.update();
@@ -330,9 +287,9 @@ public class SceneRPGMapMakerMain implements Scene, SceneRPGMapMaker {
     }
 
     public void selectTool(int index) {
-        tools[activeToolIndex].deactivate();
-        activeToolIndex = index % tools.length;
-        tools[activeToolIndex].activate();
+        tools.get(activeToolIndex).deactivate();
+        activeToolIndex = index % tools.size;
+        tools.get(activeToolIndex).activate();
     }
 
     @Override
@@ -407,19 +364,7 @@ public class SceneRPGMapMakerMain implements Scene, SceneRPGMapMaker {
 
     @Override
     public boolean keyboardKeysJustPressed(@NotNull Array<Keyboard.Key> keys) {
-        if (keys.contains(Keyboard.Key.END, true)) {
-            saveAs(saveFile);
-            return true;
-        }
-        if (keys.contains(Keyboard.Key.PAGE_UP, true)) {
-            activeLayerIndex++;
-            System.out.println("Layer: " + activeLayerIndex);
-            return true;
-        } else if (keys.contains(Keyboard.Key.PAGE_DOWN, true)) {
-            activeLayerIndex = Math.max(1, --activeLayerIndex);
-            System.out.println("Layer: " + activeLayerIndex);
-            return true;
-        }
+        // tool select
         if (keys.contains(Keyboard.Key.KEY_1, true)) {
             selectTool(0);
         } else if (keys.contains(Keyboard.Key.KEY_2, true)) {
@@ -432,7 +377,27 @@ public class SceneRPGMapMakerMain implements Scene, SceneRPGMapMaker {
             selectTool(4);
         } else if (keys.contains(Keyboard.Key.KEY_6, true)) {
             selectTool(5);
+        } else if (keys.contains(Keyboard.Key.KEY_7, true)) {
+            selectTool(6);
+        } else if (keys.contains(Keyboard.Key.KEY_8, true)) {
+            selectTool(7);
         }
+
+        if (keys.contains(Keyboard.Key.END, true)) {
+            saveAs(saveFile);
+            return true;
+        }
+
+        if (keys.contains(Keyboard.Key.PAGE_UP, true)) {
+            activeLayerIndex++;
+            System.out.println("Layer: " + activeLayerIndex);
+            return true;
+        } else if (keys.contains(Keyboard.Key.PAGE_DOWN, true)) {
+            activeLayerIndex = Math.max(1, --activeLayerIndex);
+            System.out.println("Layer: " + activeLayerIndex);
+            return true;
+        }
+
         return true;
     }
 }

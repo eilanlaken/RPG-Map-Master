@@ -10,6 +10,7 @@ import java.util.Comparator;
 import static org.lwjgl.opengl.GL11.*;
 import static org.lwjgl.opengl.GL11.GL_ONE_MINUS_SRC_ALPHA;
 
+@Deprecated
 public class MapSurface_1_Tokens implements MapSurface {
 
     // DEBUGGING

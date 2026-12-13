@@ -32,7 +32,7 @@ public class UINodeLayersBlock extends UIGroup {
         this.selectionIndicator.color = Color.CLEAR_WHITE.toFloatBits();
         this.selectionIndicator.color = Color.valueOf("0075FF").toFloatBits();
         this.layerImage = new UIGraphics(75,75);
-        Texture image = Assets.get("assets/textures-layer-0/terrain_land_grass_0.jpg");
+        Texture image = Assets.get("assets/textures-map-terrain/terrain_land_grass_0.jpg");
         this.layerImage.color = color.toFloatBits();
         this.layerImage.setImage(image);
 
